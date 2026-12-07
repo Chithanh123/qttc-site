@@ -56,8 +56,8 @@
           <div class="field">
             <label>Bản nội dung</label>
             <select id="genTier">
-              <option value="core">V3 — Hiệu đính (cơ bản)</option>
-              <option value="critical">V4 — Duy vật biện chứng (mở cả V3)</option>
+              <option value="core">Mặc định (bản chuẩn)</option>
+              <option value="critical">Critical — Phân tích phê phán (mở cả mặc định)</option>
             </select>
           </div>
           <div class="field">
@@ -66,7 +66,7 @@
           </div>
           <div class="field">
             <label>Mã tự chọn (tùy chọn)</label>
-            <input id="genCustom" type="text" placeholder="VD: LOPTRUONG-V4">
+            <input id="genCustom" type="text" placeholder="VD: LOPTRUONG-CRIT">
             <span class="hint">4–32 kí tự: chữ không dấu, số, - hoặc _</span>
           </div>
           <div class="field">
@@ -110,8 +110,8 @@
         <input id="codeFilter" type="text" placeholder="🔍 Tìm theo mã hoặc ghi nhãn…">
         <select id="tierFilter" style="border-radius:99px;border:2.5px solid var(--line);background:var(--card);padding:0 14px">
           <option value="">Mọi bản</option>
-          <option value="core">V3</option>
-          <option value="critical">V4</option>
+          <option value="core">Mặc định</option>
+          <option value="critical">Critical</option>
         </select>
         <select id="statusFilter" style="border-radius:99px;border:2.5px solid var(--line);background:var(--card);padding:0 14px">
           <option value="">Mọi trạng thái</option>

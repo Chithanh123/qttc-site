@@ -1,6 +1,6 @@
-"""Build content JSON files for the website from the V3 and V4 docx sources.
+"""Build content JSON files for the website from the default and critical docx sources.
 
-Usage:  python -I -X utf8 tools/build_content.py <v3.docx> <v4.docx> [content_dir]
+Usage:  python -I -X utf8 tools/build_content.py <default.docx> <critical.docx> [content_dir]
 
 Both documents share one skeleton:
   cover -> info table -> grading criteria -> strategy steps -> 5 propositions
@@ -9,7 +9,7 @@ Both documents share one skeleton:
            | conclusion | follow-up Q&A
   -> appendix (3 sections)
 
-Output: <outdir>/v3.json and <outdir>/v4.json with runs kept as
+Output: <outdir>/core.json and <outdir>/critical.json with runs kept as
 [text, bold, italic, href] tuples so the site can render rich text losslessly.
 """
 import json
@@ -242,9 +242,7 @@ def parse(docx_path):
             doc["quickref"] = [dict(zip(["num", "focus", "case"],
                                         [clean_cell(c) for c in row]))
                                for row in b["rows"][1:]]
-    doc["version_label"] = "V3" if "V3" in doc["title"] or "HOÀN CHỈNH" in doc["title"] else "V4"
-    if "DUY VẬT BIỆN CHỨNG" in doc["title"]:
-        doc["version_label"] = "V4"
+    doc["version_label"] = "critical" if "DUY VẬT BIỆN CHỨNG" in doc["title"] else "default"
 
     # ---- questions ----------------------------------------------------
     questions = {}
@@ -349,9 +347,9 @@ def count_chars(doc):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
-    v3p, v4p = sys.argv[1:3]
+    core_path, critical_path = sys.argv[1:3]
     outdir = sys.argv[3] if len(sys.argv) > 3 else "content"
-    for path, name in ((v3p, "core"), (v4p, "critical")):
+    for path, name in ((core_path, "core"), (critical_path, "critical")):
         doc = parse(path)
         txt_path = sys.argv[4] if len(sys.argv) > 4 else None
         sanity(doc, 0)

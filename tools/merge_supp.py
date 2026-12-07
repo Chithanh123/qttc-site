@@ -2,9 +2,9 @@
 
 Usage:  python -I -X utf8 tools/merge_supp.py [src_dir] [out_file]
 
-src_dir holds one JSON file per authored chunk named <version>_<anything>.json
-(e.g. v3_part1.json). Question blocks are merged by question id; the "appendix"
-quiz block is kept under the key "appendix"; match_pairs are concatenated.
+src_dir holds one JSON file per authored chunk named <tier>_<anything>.json
+(e.g. core_part1.json, critical_part1.json). Question blocks are merged by
+question id; match_pairs are concatenated.
 """
 import glob
 import json
@@ -20,7 +20,7 @@ def main():
         version = os.path.basename(path).split("_", 1)[0]
         data = json.load(open(path, encoding="utf-8"))
         version = data.get("version", version)
-        bucket = result.setdefault("critical" if version == "v4" else "core", {"questions": {}, "match_pairs": []})
+        bucket = result.setdefault("critical" if version == "critical" else "core", {"questions": {}, "match_pairs": []})
         for qid, block in data.get("questions", {}).items():
             bucket["questions"].setdefault(qid, {"quiz": [], "timeline": [], "numbers": [], "concepts": []})
             for key, items in block.items():

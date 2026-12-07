@@ -74,8 +74,8 @@
     const ov = await api("GET", "/api/admin/overview");
     const cards = [
       { n: ov.codes.total, l: "Tổng số mã" },
-      { n: ov.codes.core, l: "Mã V3" },
-      { n: ov.codes.critical, l: "Mã V4" },
+      { n: ov.codes.core, l: "Mã mặc định" },
+      { n: ov.codes.critical, l: "Mã Critical" },
       { n: ov.codes.active, l: "Còn hiệu lực" },
       { n: ov.codes.exhausted, l: "Hết lượt" },
       { n: ov.sessions.active, l: "Phiên đang mở" },
@@ -88,7 +88,7 @@
       `<i title="${d.day}: ${d.redemptions} kích hoạt, ${d.failed} nhập sai" style="height:${Math.round((d.redemptions / max) * 100)}%"></i>` +
       `<i class="f" title="${d.day}: ${d.failed} nhập sai" style="height:${Math.round((d.failed / max) * 100)}%"></i>`).join("");
     $("#sparkCap").innerHTML = `<span>${esc(ov.redemptions[0].day)}</span><span>${esc(ov.redemptions[ov.redemptions.length - 1].day)}</span>`;
-    $("#sessInfo").textContent = `${ov.sessions.active} phiên (V3: ${ov.sessions.core}, V3+V4: ${ov.sessions.critical}) — mỗi phiên là một thiết bị đã nhập mã, không lưu dữ liệu cá nhân.`;
+    $("#sessInfo").textContent = `${ov.sessions.active} phiên (Mặc định: ${ov.sessions.core}, Critical: ${ov.sessions.critical}) — mỗi phiên là một thiết bị đã nhập mã, không lưu dữ liệu cá nhân.`;
   }
 
   async function loadCodes() {
@@ -103,7 +103,7 @@
     $("#codesBody").innerHTML = codes.length ? codes.map((c) => `
       <tr data-id="${esc(c.id)}">
         <td class="code-mono">${esc(c.code)}</td>
-        <td>${c.tier === "critical" ? "V4" : "V3"}</td>
+        <td>${c.tier === "critical" ? "Critical" : "Mặc định"}</td>
         <td><span class="badge-st ${esc(c.status)}">${esc(stLabel[c.status] || c.status)}</span></td>
         <td>${c.uses}${c.maxUses ? "/" + c.maxUses : " (không giới hạn)"}</td>
         <td>${c.activeSessions}${c.maxSessions ? "/" + c.maxSessions : ""}</td>

@@ -1,7 +1,7 @@
 # QTTC · Ôn tập vấn đáp Quản trị Toàn cầu (IR.032.03)
 
 Web app ôn tập vấn đáp tương tác bằng Node.js thuần (không phụ thuộc gói ngoài),
-tích hợp cổng mã mời phân tầng V3 / V4, phòng thi thử và bảng quản trị cấp mã.
+tích hợp cổng mã mời phân tầng (bản mặc định & bản Phê phán), phòng thi thử và bảng quản trị cấp mã.
 
 Cách chạy nhanh:
   node server.js                 Khởi động máy chủ (mặc định http://127.0.0.1:3000)
@@ -21,12 +21,12 @@ Biến môi trường:
 ## Tính năng chính
 
 - **Hai tầng nội dung sau mã mời (không thu thập dữ liệu cá nhân):**
-  - **V3 (`core.json`):** Toàn bộ 14 câu trọng tâm (Câu 1–15, bỏ Câu 4 theo đề lớp), mở đầu, chiến lược, 5 mệnh đề, bảng tra cứu nhanh và 3 phụ lục.
-  - **V4 (`critical.json`):** Cổng mã mời thứ hai mở bản phân tích duy vật biện chứng – kinh tế chính trị Mác – Lênin & tư tưởng Hồ Chí Minh (kèm bộ flashcard khái niệm riêng và tư liệu V4).
+  - **Bản mặc định (`core.json`):** Toàn bộ 14 câu trọng tâm (Câu 1–15, bỏ Câu 4 theo đề lớp), mở đầu, chiến lược, 5 mệnh đề, bảng tra cứu nhanh và 3 phụ lục.
+  - **Bản Phê phán / Critical (`critical.json`):** Cổng mã mời thứ hai mở bản phân tích duy vật biện chứng – kinh tế chính trị Mác – Lênin & tư tưởng Hồ Chí Minh (kèm bộ flashcard khái niệm riêng và tư liệu bổ sung).
   - Nội dung JSON nằm ngoài `public/`, chỉ trả về qua `/api/content/*` sau khi xác thực cookie `HttpOnly`.
 - **Tương tác học chủ động:**
   - Đường học đánh số theo từng câu (`step-path`), đồng hồ tự nói 30 giây cho luận điểm, trình tập nói 45 giây từng ý (Speaking Map), câu hỏi phụ phản biện mở/đóng.
-  - **148 câu trắc nghiệm** (78 câu V3 + 70 câu V4), **dòng thời gian tương tác**, **thẻ số liệu**, **28 flashcard khái niệm V4**, **bài tập che từ khóa (cloze)**, **13 bộ trò chơi nối cặp**, **phòng thi thử 3–5 phút** và đánh dấu tiến độ 14 câu.
+  - **148 câu trắc nghiệm** (78 câu bản mặc định + 70 câu bản Phê phán), **dòng thời gian tương tác**, **thẻ số liệu**, **28 flashcard khái niệm bản Phê phán**, **bài tập che từ khóa (cloze)**, **13 bộ trò chơi nối cặp**, **phòng thi thử 3–5 phút** và đánh dấu tiến độ 14 câu.
   - **44 video YouTube** (`youtube-nocookie.com`) và **20 ảnh Wikimedia Commons** (CC BY / CC BY-SA / Public Domain) gắn đúng ngữ cảnh từng câu.
 - **Trang quản trị `/admin`:**
   - Tạo mã mời ngẫu nhiên (`QTTC-XXXX-XXXX`) hoặc tự chọn, giới hạn số lượt kích hoạt (`maxUses`), số thiết bị song song (`maxSessions`), thời hạn phiên (`sessionDays`) và hạn mã (`expiresInDays`).
@@ -88,6 +88,6 @@ Project có sẵn `Dockerfile`. Trên VPS (Ubuntu + Caddy/Nginx):
 ## Xây lại nội dung từ file `.docx` (tuỳ chọn)
 
 ```bash
-python -I -X utf8 tools/build_content.py <v3.docx> <v4.docx> content
+python -I -X utf8 tools/build_content.py <default.docx> <critical.docx> content
 python -I -X utf8 tools/merge_supp.py
 ```

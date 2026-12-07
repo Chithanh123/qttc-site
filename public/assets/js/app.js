@@ -102,45 +102,45 @@
     }
   }
 
-  /* ---------------- V4 wall modal ---------------- */
-  function v4Wall() {
+  /* ---------------- Critical wall modal ---------------- */
+  function criticalWall() {
     const slot = $("#modalSlot");
     slot.innerHTML = `
       <div class="modal" role="dialog" aria-modal="true">
         <div class="modal-card">
-          <h3>🔒 Bản V4 — Phân tích duy vật biện chứng</h3>
-          <p>Bản <b>V4</b> là bộ đáp án hiệu đính lại toàn diện 14 câu theo phép biện chứng duy vật và kinh tế chính trị
+          <h3>🔒 Bản Phê phán (Critical) — Phân tích duy vật biện chứng</h3>
+          <p>Bản <b>Phê phán (Critical)</b> hiệu đính lại toàn diện 14 câu theo phép biện chứng duy vật và kinh tế chính trị
           (cơ sở hạ tầng – kiến trúc thượng tầng, bản chất giai cấp của nhà nước, tiêu chuẩn kép đế quốc…).
-          Bạn cần <b>một mã mời V4</b> riêng để mở. Nhập mã mời V3 trước đó sẽ không mở được bản này.</p>
-          <form id="v4Form">
-            <input id="v4Code" type="text" autocomplete="off" spellcheck="false" placeholder="Mã mời bản V4" aria-label="Mã mời V4">
-            <div class="modal-err" id="v4Err" role="alert"></div>
+          Bạn cần <b>một mã mời Critical</b> riêng để mở. Mã mời mặc định sẽ không mở được bản này.</p>
+          <form id="criticalForm">
+            <input id="criticalCode" type="text" autocomplete="off" spellcheck="false" placeholder="Mã mời bản Phê phán" aria-label="Mã mời bản Phê phán">
+            <div class="modal-err" id="criticalErr" role="alert"></div>
             <div class="modal-actions">
-              <button type="button" class="btn btn-ghost" id="v4Cancel">Để sau</button>
-              <button type="submit" class="btn btn-pink" id="v4Btn">Mở bản V4</button>
+              <button type="button" class="btn btn-ghost" id="criticalCancel">Để sau</button>
+              <button type="submit" class="btn btn-pink" id="criticalBtn">Mở bản Phê phán</button>
             </div>
           </form>
         </div>
       </div>`;
-    $("#v4Cancel").onclick = () => { slot.innerHTML = ""; };
+    $("#criticalCancel").onclick = () => { slot.innerHTML = ""; };
     slot.querySelector(".modal").addEventListener("click", (e) => { if (e.target.classList.contains("modal")) slot.innerHTML = ""; });
-    $("#v4Form").onsubmit = async (ev) => {
+    $("#criticalForm").onsubmit = async (ev) => {
       ev.preventDefault();
-      const btn = $("#v4Btn");
+      const btn = $("#criticalBtn");
       btn.disabled = true;
-      $("#v4Err").textContent = "";
+      $("#criticalErr").textContent = "";
       try {
-        const out = await api("POST", "/api/session", { code: $("#v4Code").value.trim() });
+        const out = await api("POST", "/api/session", { code: $("#criticalCode").value.trim() });
         slot.innerHTML = "";
-        if (out.tier === "critical") { state.justUpgraded = true; await boot(); cheer("🎉 Đã mở bản V4 — phân tích duy vật biện chứng!"); }
-        else { $("#v4Err").textContent = "Mã này không mở được bản V4. Hãy kiểm tra lại."; }
+        if (out.tier === "critical") { state.justUpgraded = true; await boot(); cheer("🎉 Đã mở bản Phê phán — phân tích duy vật biện chứng!"); }
+        else { $("#criticalErr").textContent = "Mã này không mở được bản Phê phán. Hãy kiểm tra lại."; }
       } catch (e) {
-        $("#v4Err").textContent = e.message;
+        $("#criticalErr").textContent = e.message;
       } finally {
         btn.disabled = false;
       }
     };
-    $("#v4Code").focus();
+    $("#criticalCode").focus();
   }
 
   /* ---------------- media lookup ---------------- */
@@ -231,7 +231,7 @@
     return words.map((w, i) => (picks.includes(i) ? `⟦${w}⟧` : w)).join(" ");
   }
 
-  const tierKey = (qid) => `${state.session && state.session.tier === "critical" ? "v4:" : ""}${qid}`;
+  const tierKey = (qid) => `${state.session && state.session.tier === "critical" ? "critical:" : ""}${qid}`;
 
   function clozeHtml(qid, source, label) {
     const key = `${tierKey(qid)}:${norm(label).slice(0, 24)}`;
@@ -448,22 +448,21 @@
   /* ---------------- render app ---------------- */
   function renderDoc() {
     const d = state.doc;
-    const isV4 = state.session.tier === "critical";
-    document.body.classList.toggle("tier-v4", isV4);
+    const isCritical = state.session.tier === "critical";
+    document.body.classList.toggle("tier-critical", isCritical);
 
     // cover
     $("#coverTitle").textContent = d.title;
     $("#coverSub").textContent = d.subtitle + " — " + d.tagline;
-    $("#coverBadges").innerHTML = [
-      `Bản ${isV4 ? "V4 · Duy vật biện chứng" : "V3 · Hiệu đính"}`,
-      "Thi vấn đáp · 3–5 phút/câu",
-      `${d.questions.length} câu hỏi trọng tâm`,
-    ].map((b) => `<span class="badge">${esc(b)}</span>`).join("");
+    $("#coverBadges").innerHTML = (isCritical
+      ? ["Bản Phê phán · Duy vật biện chứng", "Thi vấn đáp · 3–5 phút/câu", `${d.questions.length} câu hỏi trọng tâm`]
+      : ["Thi vấn đáp · 3–5 phút/câu", `${d.questions.length} câu hỏi trọng tâm`, "5 nghiên cứu tình huống"]
+    ).map((b) => `<span class="badge">${esc(b)}</span>`).join("");
 
     // tier chip
     const chip = $("#tierChip");
-    chip.textContent = isV4 ? "🔓 Bản V3 + V4" : "🔓 Bản V3";
-    chip.classList.toggle("tier-v4", isV4);
+    chip.textContent = isCritical ? "🔓 Bản Phê phán (Critical)" : "🔓 Đã mở khóa";
+    chip.classList.toggle("tier-critical", isCritical);
 
     // top nav
     const nav = [
@@ -477,7 +476,7 @@
       { n: d.questions.length, l: "Câu hỏi trọng tâm" },
       { n: 5, l: "Nghiên cứu tình huống" },
       { n: 5, l: "Khoảng trống quản trị" },
-      { n: isV4 ? "V3+V4" : "V3", l: "Bản đang mở" },
+      isCritical ? { n: "Critical", l: "Bản Phê phán" } : { n: "3–5 phút", l: "Thời lượng mỗi câu" },
     ].map((s) => `<div class="stat"><div class="n">${esc(String(s.n))}</div><div class="l">${esc(s.l)}</div></div>`).join("");
 
     // info cards
@@ -508,26 +507,26 @@
         <td><b>${esc(r.num)}</b></td><td>${esc(r.focus)}</td><td>${esc(r.case)}</td></tr>`;
     }).join("");
 
-    // V4 banner
-    $("#v4banner-slot").innerHTML = isV4 ? `
-      <div class="v4-banner reveal" id="part-v4">
-        <div class="v4-gate-teaser">
+    // Critical banner
+    $("#criticalBannerSlot").innerHTML = isCritical ? `
+      <div class="critical-banner reveal" id="part-critical">
+        <div class="critical-gate-teaser">
           <div>
-            <h3>⚖️ Bản V4 đã mở — Phân tích duy vật biện chứng</h3>
-            <div class="rich">Toàn bộ 14 câu bên dưới là nội dung bản V4: mỗi câu được đọc lại qua <b>cơ sở hạ tầng – kiến trúc thượng tầng</b>,
+            <h3>⚖️ Bản Phê phán (Critical) đã mở — Phân tích duy vật biện chứng</h3>
+            <div class="rich">Toàn bộ 14 câu bên dưới là nội dung phân tích phê phán: mỗi câu được đọc lại qua <b>cơ sở hạ tầng – kiến trúc thượng tầng</b>,
             <b>bản chất giai cấp của nhà nước</b> và <b>tiêu chuẩn kép của chủ nghĩa đế quốc</b>, kèm flashcard khái niệm riêng.</div>
           </div>
         </div>
-        ${mediaStripHtml(["v4"])}
+        ${mediaStripHtml(["critical"])}
       </div>` : `
-      <div class="v4-banner reveal">
-        <div class="v4-gate-teaser">
+      <div class="critical-banner reveal">
+        <div class="critical-gate-teaser">
           <div>
-            <h3>⚖️ Đã có bản V4 — phân tích duy vật biện chứng?</h3>
-            <p>Bản V4 đọc lại toàn bộ 14 câu qua lăng kính kinh tế chính trị Mác – Lênin và tư tưởng Hồ Chí Minh.
-            Bạn đang xem bản V3; để mở V4 cần một mã mời khác.</p>
+            <h3>⚖️ Đã có bản Phê phán (Critical) — phân tích duy vật biện chứng?</h3>
+            <p>Bản Phê phán đọc lại toàn bộ 14 câu qua lăng kính kinh tế chính trị Mác – Lênin và tư tưởng Hồ Chí Minh.
+            Để mở bản Phê phán cần một mã mời riêng.</p>
           </div>
-          <button class="btn btn-pink v4-btn" id="v4OpenBtn">🔓 Nhập mã mời V4</button>
+          <button class="btn btn-pink critical-btn" id="criticalOpenBtn">🔓 Nhập mã mời Critical</button>
         </div>
       </div>`;
 
@@ -791,9 +790,9 @@
     $("#rndBtn").onclick = pickRandom;
     $("#fRnd").onclick = pickRandom;
 
-    // V4 button
-    const v4Open = $("#v4OpenBtn");
-    if (v4Open) v4Open.onclick = v4Wall;
+    // Critical button
+    const criticalOpen = $("#criticalOpenBtn");
+    if (criticalOpen) criticalOpen.onclick = criticalWall;
 
     // nav spy
     spyLinks();

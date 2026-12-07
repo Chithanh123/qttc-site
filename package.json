@@ -1,7 +1,7 @@
 {
   "name": "qttc-site",
   "version": "1.0.0",
-  "description": "Trang ôn tập vấn đáp tương tác học phần Quản trị Toàn cầu (IR.032.03) — xác thực bằng mã mời V3/V4 và quản trị cấp mã",
+  "description": "Trang ôn tập vấn đáp tương tác học phần Quản trị Toàn cầu (IR.032.03) — xác thực bằng mã mời (mặc định & bản Phê phán) và quản trị cấp mã",
   "main": "server.js",
   "private": true,
   "engines": {

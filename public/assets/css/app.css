@@ -61,8 +61,8 @@ body.dark .brand{color:#FFB3DC}
 .chip{font-size:.72rem;font-weight:700;padding:5px 12px;border-radius:99px;white-space:nowrap;
   background:rgba(242,62,150,.12);color:var(--pink-dark);border:2px solid rgba(242,62,150,.3)}
 body.dark .chip{color:#FFB3DC}
-.chip.tier-v4{background:rgba(123,92,255,.14);color:var(--violet-dark);border-color:rgba(123,92,255,.4)}
-body.dark .chip.tier-v4{color:#C9B8FF}
+.chip.tier-critical{background:rgba(123,92,255,.14);color:var(--violet-dark);border-color:rgba(123,92,255,.4)}
+body.dark .chip.tier-critical{color:#C9B8FF}
 .topbar nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;max-width:60vw}
 .topbar nav a{font-size:.78rem;font-weight:600;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:99px;white-space:nowrap;transition:.2s}
 .topbar nav a:hover{background:rgba(242,62,150,.12);color:var(--pink-dark)}
@@ -330,7 +330,7 @@ body.dark .toc-group .tg-title{color:#FFB3DC}
 #cheer.on{transform:translate(-50%,0);opacity:1}
 body.dark #cheer{background:var(--card);color:var(--ink)}
 
-/* ---------- modal (V4 wall) ---------- */
+/* ---------- modal (Critical wall) ---------- */
 .modal{position:fixed;inset:0;z-index:1200;background:rgba(58,30,74,.55);display:flex;align-items:center;justify-content:center;padding:20px}
 .modal .modal-card{background:var(--card);border:3px solid #fff;border-radius:22px;box-shadow:var(--pop);max-width:480px;width:100%;padding:28px}
 .modal h3{color:var(--deep);margin-bottom:8px}
@@ -341,14 +341,14 @@ body.dark .modal h3{color:#FFB3DC}
 body.dark .modal .modal-err{color:#FF9CCB}
 .modal .modal-actions{display:flex;gap:10px;justify-content:flex-end;margin-top:6px}
 
-/* ---------- V4 banner ---------- */
-.v4-banner{background:linear-gradient(135deg,#5A3BDB,#B28CFF);color:#fff;border-radius:18px;padding:18px 22px;margin:20px 0;border:3px solid #fff;box-shadow:var(--pop)}
-.v4-banner h3{color:#fff}
-.v4-banner p{color:#F1EBFF;font-size:.9rem}
-.v4-banner .rich b,.v4-banner .rich i{color:var(--butter)}
-.v4-gate-teaser{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-body.tier-v4 .q-card::before{background:linear-gradient(90deg,#7B5CFF,#8CF0D0,var(--sky),var(--butter))}
-body.tier-v4 .q-tag{background:linear-gradient(135deg,#5A3BDB,#F23E96)}
+/* ---------- Critical banner ---------- */
+.critical-banner{background:linear-gradient(135deg,#5A3BDB,#B28CFF);color:#fff;border-radius:18px;padding:18px 22px;margin:20px 0;border:3px solid #fff;box-shadow:var(--pop)}
+.critical-banner h3{color:#fff}
+.critical-banner p{color:#F1EBFF;font-size:.9rem}
+.critical-banner .rich b,.critical-banner .rich i{color:var(--butter)}
+.critical-gate-teaser{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+body.tier-critical .q-card::before{background:linear-gradient(90deg,#7B5CFF,#8CF0D0,var(--sky),var(--butter))}
+body.tier-critical .q-tag{background:linear-gradient(135deg,#5A3BDB,#F23E96)}
 
 /* ---------- footer ---------- */
 footer.doc-foot{margin-top:60px;padding-top:22px;border-top:2px solid var(--line);text-align:center;color:var(--muted);font-size:.8rem;line-height:1.8}
@@ -399,7 +399,7 @@ body.dark .new-codes .nc-code{background:var(--bg);color:#FFB3DC}
 
 @media(max-width:720px){:root{--r:18px}.card{padding:20px 18px}.cover{padding:52px 18px 46px}}
 @media print{
-  .topbar,.float-toc,#cheer,.tools,.track,.smap-tools,.drill-tools,.search-row,.v4-banner .v4-btn,.btn{display:none!important}
+  .topbar,.float-toc,#cheer,.tools,.track,.smap-tools,.drill-tools,.search-row,.critical-banner .critical-btn,.btn{display:none!important}
   body{background:#fff}
   .card,.part,.tbl-wrap,.quiz,.qa,.drill{break-inside:avoid;box-shadow:none;border-width:1px}
   .qa-item .aa{max-height:none!important;opacity:1!important}

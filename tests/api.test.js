@@ -35,10 +35,10 @@ test.before(async () => {
   const content = path.join(tmp, "content"), pub = path.join(tmp, "public");
   fs.mkdirSync(content); fs.mkdirSync(path.join(pub, "assets"), { recursive: true });
   fs.writeFileSync(path.join(content, "core.json"), JSON.stringify({ v: "core", secret: "CORE-ONLY" }));
-  fs.writeFileSync(path.join(content, "critical.json"), JSON.stringify({ v: "critical", secret: "V4-ONLY" }));
+  fs.writeFileSync(path.join(content, "critical.json"), JSON.stringify({ v: "critical", secret: "CRITICAL-ONLY" }));
   fs.writeFileSync(path.join(content, "supplements.json"), JSON.stringify({ core: { a: 1 }, critical: { b: 2 } }));
   fs.writeFileSync(path.join(content, "media.json"), JSON.stringify({
-    videos: [{ yt: "aaaaaaaaaaa", topics: ["q1"] }, { yt: "bbbbbbbbbbb", topics: ["v4"] }], photos: [],
+    videos: [{ yt: "aaaaaaaaaaa", topics: ["q1"] }, { yt: "bbbbbbbbbbb", topics: ["critical"] }], photos: [],
   }));
   fs.writeFileSync(path.join(pub, "index.html"), "<!doctype html><title>t</title><h1>hi</h1>");
   fs.writeFileSync(path.join(pub, "admin.html"), "<!doctype html><title>admin</title>");
@@ -119,9 +119,9 @@ test("learner redeems a single-use code: core only, then exhausted", async () =>
   assert.equal((await call("GET", "/api/content/core", { cookie })).json.v, "core");
   assert.equal((await call("GET", "/api/content/critical", { cookie })).status, 403);
   const sup = await call("GET", "/api/content/supplements", { cookie });
-  assert.ok(sup.json.core && !sup.json.critical, "core tier must not receive V4 supplements");
+  assert.ok(sup.json.core && !sup.json.critical, "core tier must not receive critical supplements");
   const media = await call("GET", "/api/media", { cookie });
-  assert.equal(media.json.videos.length, 1, "V4 media hidden from core tier");
+  assert.equal(media.json.videos.length, 1, "critical media hidden from core tier");
   const again = await call("POST", "/api/session", { body: { code } });
   assert.equal(again.status, 410);
   assert.equal(again.json.error, "exhausted");
@@ -138,14 +138,14 @@ test("device limit kicks the oldest session; unlimited uses", async () => {
   const c = await call("GET", "/api/content/critical", { cookie: b.cookie });
   assert.equal(c.status, 200);
   const sup = await call("GET", "/api/content/supplements", { cookie: b.cookie });
-  assert.ok(sup.json.critical, "critical tier receives V4 supplements");
+  assert.ok(sup.json.critical, "critical tier receives critical supplements");
   assert.equal((await call("GET", "/api/media", { cookie: b.cookie })).json.videos.length, 2);
   const list = await call("GET", "/api/admin/codes?q=" + code, { cookie: adminCookie });
   const rec = list.json.codes[0];
   assert.equal(rec.uses, 2); assert.equal(rec.remaining, null); assert.equal(rec.activeSessions, 1);
 });
 
-test("upgrade from core to critical with a V4 code; downgrade is refused without burning a use", async () => {
+test("upgrade from core to critical with a critical code; downgrade is refused without burning a use", async () => {
   const core = (await call("POST", "/api/admin/codes", { cookie: adminCookie, body: { tier: "core", maxUses: 5 } })).json.codes[0].code;
   const crit = (await call("POST", "/api/admin/codes", { cookie: adminCookie, body: { tier: "critical", maxUses: 5 } })).json.codes[0].code;
   const s1 = await call("POST", "/api/session", { body: { code: core } });
@@ -187,20 +187,20 @@ test("revoke kills live sessions; expiry blocks redemption; patch extends uses",
 
 test("custom code, CSV export, overview, logout", async () => {
   const c = await call("POST", "/api/admin/codes", { cookie: adminCookie,
-    body: { tier: "critical", custom: "loptruong-v4", maxUses: 2, expiresInDays: 10 } });
+    body: { tier: "critical", custom: "loptruong-crit", maxUses: 2, expiresInDays: 10 } });
   assert.equal(c.status, 201);
-  assert.equal(c.json.codes[0].code, "LOPTRUONG-V4");
+  assert.equal(c.json.codes[0].code, "LOPTRUONG-CRIT");
   assert.ok(c.json.codes[0].expiresAt);
-  assert.equal((await call("POST", "/api/admin/codes", { cookie: adminCookie, body: { tier: "core", custom: "loptruong-v4" } })).status, 409);
-  const login = await call("POST", "/api/session", { body: { code: "LOPTRUONG-V4" } });
+  assert.equal((await call("POST", "/api/admin/codes", { cookie: adminCookie, body: { tier: "core", custom: "loptruong-crit" } })).status, 409);
+  const login = await call("POST", "/api/session", { body: { code: "LOPTRUONG-CRIT" } });
   assert.equal(login.status, 200);
-  const c8 = await call("POST", "/api/admin/codes", { cookie: adminCookie, body: { tier: "core", custom: "QA-V3-CODE", maxUses: 1 } });
+  const c8 = await call("POST", "/api/admin/codes", { cookie: adminCookie, body: { tier: "core", custom: "QA-DF-CODE", maxUses: 1 } });
   assert.equal(c8.status, 201);
-  assert.equal((await call("POST", "/api/session", { body: { code: "qa-v3-code" } })).status, 200, "8-char custom code must redeem");
+  assert.equal((await call("POST", "/api/session", { body: { code: "qa-df-code" } })).status, 200, "8-char custom code must redeem");
   const csv = await call("GET", "/api/admin/codes.csv", { cookie: adminCookie });
   assert.equal(csv.status, 200);
-  { const bytes = new Uint8Array(await (await fetch(base + '/api/admin/codes.csv', { headers: { Cookie: adminCookie } })).arrayBuffer()); assert.ok(bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf, 'CSV has BOM'); assert.match(new TextDecoder().decode(bytes), /LOPTRUONG-V4/); }
-  assert.match(csv.text, /LOPTRUONG-V4/);
+  { const bytes = new Uint8Array(await (await fetch(base + '/api/admin/codes.csv', { headers: { Cookie: adminCookie } })).arrayBuffer()); assert.ok(bytes[0] === 0xef && bytes[1] === 0xbb && bytes[2] === 0xbf, 'CSV has BOM'); assert.match(new TextDecoder().decode(bytes), /LOPTRUONG-CRIT/); }
+  assert.match(csv.text, /LOPTRUONG-CRIT/);
   const ov = await call("GET", "/api/admin/overview", { cookie: adminCookie });
   assert.equal(ov.json.codes.critical > 0, true);
   assert.equal(ov.json.redemptions.length, 14);

@@ -481,9 +481,9 @@
    "note": "Nước đang phát triển phản đối cam kết tài chính không được giữ — khác biệt nguồn lực."
   },
   {
-   "key": "v4-dm",
+   "key": "critical-dm",
    "topics": [
-    "v4"
+    "critical"
    ],
    "yt": "bGPSKZgFH70",
    "title": "Ask Prof Wolff: Defining Historical and Dialectical Materialism",
@@ -493,40 +493,40 @@
    "note": "Giáo sư Richard Wolff định nghĩa duy vật biện chứng & duy vật lịch sử."
   },
   {
-   "key": "v4-base",
+   "key": "critical-base",
    "topics": [
-    "v4"
+    "critical"
    ],
    "yt": "UCSGGATWiQc",
    "title": "Base and Superstructure: The Marxist Analysis of Society",
    "channel": "Marxism Today",
    "lang": "en",
    "duration_min": 11,
-   "note": "Cơ sở hạ tầng – kiến trúc thượng tầng: khung phân tích xuyên suốt bản V4."
+   "note": "Cơ sở hạ tầng – kiến trúc thượng tầng: khung phân tích xuyên suốt bản Phê phán."
   },
   {
-   "key": "v4-lenin",
+   "key": "critical-lenin",
    "topics": [
-    "v4"
+    "critical"
    ],
    "yt": "Hp9S3xmFaf0",
    "title": "\"The State and Revolution\" (Lenin) in 15 Minutes",
    "channel": "The Left Library",
    "lang": "en",
    "duration_min": 15,
-   "note": "Lênin về bản chất giai cấp của nhà nước — nền tảng Câu 7, Câu 13, Câu 14 bản V4."
+   "note": "Lênin về bản chất giai cấp của nhà nước — nền tảng Câu 7, Câu 13, Câu 14 bản Phê phán."
   },
   {
-   "key": "v4-hcm",
+   "key": "critical-hcm",
    "topics": [
-    "v4"
+    "critical"
    ],
    "yt": "WrU8_Wez5nI",
    "title": "TƯ TƯỞNG HỒ CHÍ MINH | Chương 1. Đối tượng, phương pháp nghiên cứu",
    "channel": "Giáo trình Tư tưởng Hồ Chí Minh",
    "lang": "vi",
    "duration_min": 14,
-   "note": "Bài giảng tiếng Việt về môn Tư tưởng Hồ Chí Minh — phục vụ phần biện chứng V4."
+   "note": "Bài giảng tiếng Việt về môn Tư tưởng Hồ Chí Minh — phục vụ phần biện chứng Critical."
   }
  ],
  "photos": [
@@ -724,37 +724,37 @@
    "page": "https://commons.wikimedia.org/wiki/File:COP_22_High_Level_Segment_Opening_Session_Prime_Minister_Sheikh_Hasina_Marrakech_Morocco_2016-11-15.jpg"
   },
   {
-   "key": "v4_marx",
+   "key": "critical_marx",
    "topics": [
-    "v4"
+    "critical"
    ],
-   "file": "v4_marx.jpg",
+   "file": "critical_marx.jpg",
    "title_vi": "Karl Marx (ảnh chụp 1875)",
-   "caption_vi": "Karl Marx — người đặt nền lí luận duy vật lịch sử mà bản V4 dùng để đọc lại 5 khoảng trống quản trị.",
+   "caption_vi": "Karl Marx — người đặt nền lí luận duy vật lịch sử mà bản Phê phán dùng để đọc lại 5 khoảng trống quản trị.",
    "author": "John Jabez Edwin Mayall",
    "license": "Public domain",
    "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx_001.jpg"
   },
   {
-   "key": "v4_lenin",
+   "key": "critical_lenin",
    "topics": [
-    "v4"
+    "critical"
    ],
-   "file": "v4_lenin.jpg",
+   "file": "critical_lenin.jpg",
    "title_vi": "V.I. Lênin (1920)",
-   "caption_vi": "V.I. Lênin — 'Nhà nước và cách mạng' là chìa khóa V4 dùng để bóc tách bản chất giai cấp của chủ quyền và 'lợi ích quốc gia'.",
+   "caption_vi": "V.I. Lênin — 'Nhà nước và cách mạng' là chìa khóa bản Phê phán dùng để bóc tách bản chất giai cấp của chủ quyền và 'lợi ích quốc gia'.",
    "author": "Pavel Zhukov",
    "license": "Public domain",
    "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Lenin_in_July_1920_by_Pavel_Zhukov.jpg"
   },
   {
-   "key": "v4_hcm",
+   "key": "critical_hcm",
    "topics": [
-    "v4"
+    "critical"
    ],
-   "file": "v4_hcm.jpg",
+   "file": "critical_hcm.jpg",
    "title_vi": "Chủ tịch Hồ Chí Minh (1946)",
-   "caption_vi": "Chủ tịch Hồ Chí Minh — tư tưởng về độc lập dân tộc và nhân quyền được bản V4 vận dụng để vạch trần tiêu chuẩn kép.",
+   "caption_vi": "Chủ tịch Hồ Chí Minh — tư tưởng về độc lập dân tộc và nhân quyền được bản Phê phán vận dụng để vạch trần tiêu chuẩn kép.",
    "author": "Unknown author",
    "license": "Public domain",
    "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946_and_signature_(cropped).jpg"

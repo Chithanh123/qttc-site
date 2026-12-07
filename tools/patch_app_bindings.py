@@ -29,7 +29,7 @@ reps = [
     ('        t30.classList.toggle("hidden");', '        t30.classList.remove("hidden");'),
     ('    $("#rndBtn").addEventListener("click", pickRandom);', '    $("#rndBtn").onclick = pickRandom;'),
     ('    $("#fRnd").addEventListener("click", pickRandom);', '    $("#fRnd").onclick = pickRandom;'),
-    ('    if (v4Open) v4Open.addEventListener("click", v4Wall);', '    if (v4Open) v4Open.onclick = v4Wall;'),
+    ('    if (criticalOpen) criticalOpen.addEventListener("click", criticalWall);', '    if (criticalOpen) criticalOpen.onclick = criticalWall;'),
     ('    addEventListener("scroll", spy, { passive: true });',
      '    if (!spyLinks.done) { addEventListener("scroll", spy, { passive: true }); spyLinks.done = true; }'),
     ('    const qf = $("#qFilter");\n    qf.oninput =', '    const qf = $("#qFilter");\n    qf.oninput ='),

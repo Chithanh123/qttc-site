@@ -22,7 +22,7 @@ const TOPICS = {
   q13: ["US withdrawal Iran nuclear deal JCPOA 2018", "treaty withdrawal international law sovereignty"],
   q14: ["vaccine nationalism COVID explained", "COVAX vaccine apartheid", "vaccine equity global cooperation"],
   q15: ["G8 Gleneagles promise Africa", "climate finance promises unmet", "COVAX funding Germany"],
-  v4: ["dialectical materialism explained", "historical materialism base superstructure", "Lenin theory of state explained", "tu tuong Ho Chi Minh ve nhan quyen"],
+  critical: ["dialectical materialism explained", "historical materialism base superstructure", "Lenin theory of state explained", "tu tuong Ho Chi Minh ve nhan quyen"],
 };
 
 function fetch(url, redirects = 0) {
