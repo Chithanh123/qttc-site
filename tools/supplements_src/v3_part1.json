@@ -1,0 +1,688 @@
+{
+ "version": "v3",
+ "questions": {
+  "q1": {
+   "quiz": [
+    {
+     "q": "Điểm nào làm nên 'bản chất' của toàn cầu hóa hiện đại, phân biệt nó với giao thương xuyên biên giới cổ đại như Con đường Tơ lụa?",
+     "options": [
+      "Tốc độ lan truyền tức thời và cường độ tương tác dày đặc của hệ quả",
+      "Quy mô thương mại hàng hóa tăng gấp nhiều lần",
+      "Sự tham gia của các công ti đa quốc gia lớn",
+      "Việc dùng chung một loại tiền tệ toàn cầu"
+     ],
+     "answer": 0,
+     "why": "Giao thương đã tồn tại hàng nghìn năm; điều mới là cường độ tương tác dày đặc và tốc độ lan truyền tức thời của hệ quả vượt khỏi tầm kiểm soát biên giới.",
+     "evidence": "Điều làm nên toàn cầu hóa hiện đại là **cường độ tương tác dày đặc** và **tốc độ lan truyền tức thời của hệ quả**"
+    },
+    {
+     "q": "Trong ba động lực của toàn cầu hóa, vì sao công nghệ chỉ là 'điều kiện cần' chứ không phải 'điều kiện đủ'?",
+     "options": [
+      "Vì công nghệ chỉ tạo khả năng kĩ thuật, chưa tự quyết định mức độ liên kết",
+      "Vì công nghệ luôn do các nước nghèo phát triển trước",
+      "Vì công nghệ không ảnh hưởng tới chi phí giao dịch",
+      "Vì công nghệ chỉ tác động tới lĩnh vực tài chính"
+     ],
+     "answer": 0,
+     "why": "Giai đoạn 1914-1945 có công nghệ vượt trội thế kỉ XIX nhưng thương mại vẫn co hẹp do chiến tranh và bảo hộ — chứng minh chính sách mới là điều kiện đủ.",
+     "evidence": "Giai đoạn 1914-1945 có trình độ công nghệ cao hơn thế kỉ XIX, nhưng thương mại thế giới lại co hẹp mạnh do chiến tranh và chủ nghĩa bảo hộ."
+    },
+    {
+     "q": "Tổ chức quốc tế nào ra đời năm 1865 và thường được dùng làm mốc mở đầu cho hợp tác quốc tế có thể chế?",
+     "options": [
+      "Liên minh Điện báo quốc tế (ITU)",
+      "Tổ chức Thương mại thế giới (WTO)",
+      "Liên hợp quốc (UN)",
+      "Quỹ Tiền tệ quốc tế (IMF)"
+     ],
+     "answer": 0,
+     "why": "ITU (ngày 17/5/1865) là mắt xích đầu tiên của chuỗi thể chế giảm chi phí giao dịch ITU 1865 → GATT 1947 → WTO 1995.",
+     "evidence": "Thành lập Liên minh Điện báo quốc tế (ITU, ngày 17 tháng 5 năm 1865)"
+    },
+    {
+     "q": "Sự kiện nào chứng minh mạnh nhất rằng toàn cầu hóa có thể 'đi lùi'?",
+     "options": [
+      "Suy giảm liên kết giai đoạn 1914-1945 do chiến tranh và bảo hộ",
+      "Khủng hoảng tài chính châu Á năm 1997",
+      "Đại dịch COVID-19 cấm xuất khẩu vắc-xin",
+      "Anh rời Liên minh châu Âu năm 2020"
+     ],
+     "answer": 0,
+     "why": "Tài liệu gọi giai đoạn 1914-1945 là bằng chứng lịch sử quan trọng nhất: toàn cầu hóa có thể dừng lại và đi lùi khi lựa chọn chính trị thay đổi.",
+     "evidence": "Bằng chứng lịch sử quan trọng nhất: toàn cầu hóa có thể dừng lại và đi lùi khi lựa chọn chính trị thay đổi."
+    },
+    {
+     "q": "Tổ chức Thương mại quốc tế (ITO) theo Hiến chương Havana có số phận thế nào?",
+     "options": [
+      "Bị chính phủ Mỹ gác lại năm 1950, GATT trở thành khuôn khổ tạm thời",
+      "Được thành lập năm 1950 với trụ sở tại Havana",
+      "Hợp nhất với IMF năm 1947",
+      "Đổi tên thành WTO ngay năm 1948"
+     ],
+     "answer": 0,
+     "why": "ITO chưa bao giờ ra đời; GATT (1947) hoạt động thay thế cho tới khi WTO thành lập năm 1995.",
+     "evidence": "Hiến chương Havana lập Tổ chức Thương mại quốc tế (ITO) bị chính phủ Mỹ gác lại năm 1950"
+    },
+    {
+     "q": "Mốc nào được tài liệu dùng làm dấu hiệu của xu hướng 'chững lại và phân mảnh' sau năm 2008?",
+     "options": [
+      "Cơ quan Phúc thẩm WTO thiếu túc số từ 11/12/2019",
+      "Chiến tranh Lạnh kết thúc năm 1991",
+      "WTO ra đời năm 1995",
+      "ITU thành lập năm 1865"
+     ],
+     "answer": 0,
+     "why": "Từ khủng hoảng 2008, COVID-19 và cạnh tranh nước lớn xuất hiện xu hướng phân mảnh; dấu hiệu thể chế cụ thể là AB WTO thiếu túc số từ 11/12/2019.",
+     "evidence": "xuất hiện xu hướng chững lại và phân mảnh (Cơ quan Phúc thẩm WTO thiếu túc số từ ngày 11 tháng 12 năm 2019)"
+    }
+   ],
+   "timeline": [
+    {
+     "year": 1865,
+     "month": 5,
+     "day": 17,
+     "label": "Thành lập ITU",
+     "event": "Liên minh Điện báo quốc tế thành lập ngày 17/5/1865 — thể chế quốc tế đầu tiên trong chuỗi giảm chi phí giao dịch.",
+     "evidence": "Thành lập Liên minh Điện báo quốc tế (ITU, ngày 17 tháng 5 năm 1865)"
+    },
+    {
+     "year": 1874,
+     "label": "Liên minh Bưu chính thế giới",
+     "event": "Liên minh Bưu chính thế giới ra đời, mở rộng hợp tác kĩ thuật sang bưu chính.",
+     "evidence": "và Liên minh Bưu chính thế giới (năm 1874)"
+    },
+    {
+     "year": 1945,
+     "label": "UN và Bretton Woods",
+     "event": "Liên hợp quốc thành lập; IMF và WB chính thức lập 12/1945.",
+     "evidence": "Thành lập Liên hợp quốc (UN, năm 1945), hệ thống Bretton Woods (Quỹ Tiền tệ quốc tế IMF và Ngân hàng Thế giới WB chính thức thành lập 12/1945"
+    },
+    {
+     "year": 1947,
+     "label": "Kí GATT",
+     "event": "GATT được kí tháng 10/1947, hiệu lực tháng 01/1948.",
+     "evidence": "GATT (kí tháng 10 năm 1947, hiệu lực tháng 01 năm 1948)"
+    },
+    {
+     "year": 1950,
+     "label": "ITO bị gác lại",
+     "event": "Hiến chương Havana lập ITO bị chính phủ Mỹ gác lại.",
+     "evidence": "Hiến chương Havana lập Tổ chức Thương mại quốc tế (ITO) bị chính phủ Mỹ gác lại năm 1950"
+    },
+    {
+     "year": 1995,
+     "label": "WTO ra đời",
+     "event": "WTO chính thức hoạt động ngày 01/01/1995.",
+     "evidence": "WTO ra đời (ngày 01 tháng 01 năm 1995)"
+    },
+    {
+     "year": 2008,
+     "label": "Khủng hoảng và chững lại",
+     "event": "Từ khủng hoảng 2008, COVID-19 và cạnh tranh nước lớn, toàn cầu hóa chững lại và phân mảnh.",
+     "evidence": "Từ khủng hoảng năm 2008, đại dịch COVID-19 và cạnh tranh nước lớn, xuất hiện xu hướng chững lại và phân mảnh"
+    },
+    {
+     "year": 2019,
+     "label": "AB WTO thiếu túc số",
+     "event": "Cơ quan Phúc thẩm WTO thiếu túc số từ ngày 11/12/2019.",
+     "evidence": "Cơ quan Phúc thẩm WTO thiếu túc số từ ngày 11 tháng 12 năm 2019"
+    }
+   ],
+   "numbers": [
+    {
+     "value": "74%",
+     "meaning": "Tỉ lệ dân số thế giới dùng Internet năm 2025 (6 tỉ người) theo ITU.",
+     "evidence": "thế giới có 6 tỉ người dùng Internet (74% dân số, tăng từ 60% năm 2020)"
+    },
+    {
+     "value": "21,6 lần",
+     "meaning": "Tỉ số GDP bình quân đầu người OECD/LIC năm 1990 (16.685 so với 771 USD-PPP).",
+     "evidence": "thu nhập nhóm nước OECD gấp **21,6 lần** nhóm nước thu nhập thấp (LIC) năm 1990"
+    },
+    {
+     "value": "24,7 lần",
+     "meaning": "Tỉ số OECD/LIC năm 2022 (55.672 so với 2.256 USD-PPP) — khoảng cách giãn rộng.",
+     "evidence": "và tăng lên **24,7 lần** năm 2022 (55.672 so với 2.256 USD-PPP)"
+    }
+   ]
+  },
+  "q2": {
+   "quiz": [
+    {
+     "q": "Theo Stephen Krasner (1999), đặc điểm 'số hóa và phi lãnh thổ hóa' ảnh hưởng tới chủ quyền thế nào?",
+     "options": [
+      "Chủ quyền pháp lí còn, nhưng 'chủ quyền phụ thuộc lẫn nhau' suy giảm",
+      "Cả chủ quyền pháp lí và kiểm soát đều mất hoàn toàn",
+      "Chủ quyền tăng lên nhờ thuế số và GDPR",
+      "Chủ quyền không bị tác động gì"
+     ],
+     "answer": 0,
+     "why": "Nhà nước giữ chủ quyền pháp lí quốc tế nhưng năng lực kiểm soát dòng chảy xuyên biên giới suy giảm, sinh khoảng trống luật thuế số, dữ liệu, AI.",
+     "evidence": "Chủ quyền pháp lí quốc tế vẫn thuộc nhà nước, nhưng năng lực kiểm soát dòng chảy xuyên biên giới (\"chủ quyền phụ thuộc lẫn nhau\", *interdependence sovereignty* theo Stephen Krasner năm 1999) suy giảm"
+    },
+    {
+     "q": "Bộ số liệu ITU 2025 cho thấy điều gì về tính 'không đồng đều' của toàn cầu hóa?",
+     "options": [
+      "74% dân số có Internet; nước thu nhập cao đạt 94% so với 23% ở nước thu nhập thấp",
+      "100% dân số thành thị đã có Internet",
+      "Nước giàu và nghèo đã bằng nhau về kết nối",
+      "Chỉ 20% dân số thế giới dùng Internet"
+     ],
+     "answer": 0,
+     "why": "6 tỉ người (74%) dùng Internet nhưng chênh lệch 94% so với 23%; 96% số 2,2 tỉ người chưa kết nối ở nước thu nhập thấp và trung bình.",
+     "evidence": "thế giới có 6 tỉ người dùng Internet (74% dân số, tăng từ 60% năm 2020). Tuy nhiên, nhóm nước thu nhập cao đạt 94%, nhóm nước thu nhập thấp chỉ đạt 23%"
+    },
+    {
+     "q": "Vì sao chuỗi giá trị toàn cầu (GVC) được xem là 'tăng hiệu quả nhưng khuếch đại tính dễ tổn thương'?",
+     "options": [
+      "Cú sốc cục bộ lan dây chuyền và nút thắt chiến lược có thể bị vũ khí hóa",
+      "Vì GVC làm giảm tổng mức thương mại",
+      "Vì GVC chỉ tồn tại ở châu Âu",
+      "Vì GVC bắt buộc các nước đóng cửa thị trường"
+     ],
+     "answer": 0,
+     "why": "Khủng hoảng châu Á 1997, COVID-19 cho thấy cú sốc lan chuỗi; nước nắm bán dẫn, đất hiếm, thanh toán quốc tế có thể vũ khí hóa sự phụ thuộc.",
+     "evidence": "Nước nắm công nghệ lõi hoặc nút thắt chiến lược (bán dẫn, đất hiếm, thanh toán quốc tế) có thể vũ khí hóa sự phụ thuộc."
+    },
+    {
+     "q": "Khái niệm 'glocalization' trong Câu 2 nghĩa là gì?",
+     "options": [
+      "Dòng chảy toàn cầu được chọn lọc, điều chỉnh theo bối cảnh bản địa",
+      "Thị trường địa phương sáp nhập thành thị trường toàn cầu",
+      "Doanh nghiệp toàn cầu ép buộc đồng nhất văn hóa",
+      "Mạng Internet thay thế hoàn toàn giao tiếp địa phương"
+     ],
+     "answer": 0,
+     "why": "Toàn cầu hóa không đồng nhất một chiều mà song hành với khẳng định bản sắc: doanh nghiệp địa phương hóa sản phẩm, văn hóa lai ghép.",
+     "evidence": "Toàn cầu hóa không tạo ra đồng nhất hóa một chiều mà song hành với xu hướng khẳng định bản sắc và đa dạng văn hóa."
+    },
+    {
+     "q": "Số thành viên Liên hợp quốc tăng từ bao nhiêu lên bao nhiêu — dẫn chứng cho tính 'đa chiều, đa lĩnh vực'?",
+     "options": [
+      "Từ 51 nước (1945) lên 193 nước",
+      "Từ 30 nước (1945) lên 150 nước",
+      "Từ 51 nước (1945) lên 210 nước",
+      "Từ 100 nước (1945) lên 193 nước"
+     ],
+     "answer": 0,
+     "why": "Tài liệu dẫn số thành viên UN tăng từ 51 (1945) lên 193 như biểu hiện mở rộng của toàn cầu hóa chính trị.",
+     "evidence": "chính trị (số thành viên UN tăng từ 51 nước năm 1945 lên 193 nước)"
+    },
+    {
+     "q": "Độ lệch tốc độ giữa toàn cầu hóa và quản trị toàn cầu sinh ra điều gì?",
+     "options": [
+      "Năm khoảng trống quản trị toàn cầu",
+      "Một chính phủ thế giới mới",
+      "Sự sụp đổ của các tổ chức quốc tế",
+      "Sự đồng nhất lợi ích các quốc gia"
+     ],
+     "answer": 0,
+     "why": "Toàn cầu hóa đi nhanh nhờ công nghệ-thị trường; quản trị chậm vì cần đồng thuận và phê chuẩn nội địa — độ lệch trực tiếp tạo 5 khoảng trống.",
+     "evidence": "Độ lệch này trực tiếp tạo ra khoảng trống quản trị."
+    }
+   ],
+   "numbers": [
+    {
+     "value": "74%",
+     "meaning": "Tỉ lệ dân số thế giới dùng Internet 2025 (6 tỉ người).",
+     "evidence": "thế giới có 6 tỉ người dùng Internet (74% dân số, tăng từ 60% năm 2020)"
+    },
+    {
+     "value": "94%",
+     "meaning": "Tỉ lệ dùng Internet của nhóm nước thu nhập cao.",
+     "evidence": "nhóm nước thu nhập cao đạt 94%, nhóm nước thu nhập thấp chỉ đạt 23%"
+    },
+    {
+     "value": "96%",
+     "meaning": "Tỉ lệ số 2,2 tỉ người chưa kết nối sống ở nước thu nhập thấp và trung bình.",
+     "evidence": "96% trong số 2,2 tỉ người chưa kết nối sống ở nước thu nhập thấp và trung bình"
+    }
+   ]
+  },
+  "q3": {
+   "quiz": [
+    {
+     "q": "Theo Lí thuyết hệ thống thế giới của Immanuel Wallerstein, các nước đang phát triển bị xếp vào vị trí nào?",
+     "options": [
+      "Ngoại vi (periphery) — gia công thâm dụng lao động và xuất khẩu tài nguyên thô",
+      "Trung tâm (core) — nắm R&D và tài chính",
+      "Bán trung tâm (semi-periphery) — nắm thương hiệu",
+      "Không nằm trong hệ thống phân công"
+     ],
+     "answer": 0,
+     "why": "Nước trung tâm nắm R&D, thương hiệu, tài chính; nước ngoại vi chuyên gia công rẻ và tài nguyên — lợi nhuận chảy về trung tâm.",
+     "evidence": "nhiều nước đang phát triển bị trói vào vị trí ngoại vi (*periphery*), chuyên gia công thâm dụng lao động rẻ và xuất khẩu tài nguyên thô"
+    },
+    {
+     "q": "Bộ số liệu UNDP (HDR 1999) cho chênh lệch thu nhập 20% giàu nhất so với 20% nghèo nhất diễn biến thế nào?",
+     "options": [
+      "Tăng 30:1 (1960) → 60:1 (1990) → 74:1 (1997)",
+      "Giảm 74:1 xuống 30:1",
+      "Giữ nguyên 60:1 suốt giai đoạn",
+      "Tăng 10:1 lên 20:1"
+     ],
+     "answer": 0,
+     "why": "Chuỗi 30:1 → 60:1 → 74:1 là bằng chứng định lượng cho xu hướng giãn khoảng cách cấu trúc.",
+     "evidence": "tăng từ **30:1** (năm 1960) lên **60:1** (năm 1990) và **74:1** (năm 1997)"
+    },
+    {
+     "q": "Điều kiện nào khiến nhóm nước 'bứt phá' thành công (Nhật Bản, NIC, Trung Quốc) khác phần lớn nước đi sau?",
+     "options": [
+      "Hội tụ chiến lược công nghiệp hóa chủ động của nhà nước kiến tạo phát triển",
+      "Nhận viện trợ không hoàn lại lớn nhất",
+      "Có trữ lượng dầu mỏ lớn nhất",
+      "Tham gia nhiều FTA nhất"
+     ],
+     "answer": 0,
+     "why": "Các nước thành công đều có developmental state, đầu tư mạnh giáo dục-hạ tầng và nâng cấp lên công nghệ cao.",
+     "evidence": "Các nước thành công đều hội tụ chiến lược công nghiệp hóa chủ động của nhà nước kiến tạo phát triển (developmental state)"
+    },
+    {
+     "q": "Vì sao 'giảm nghèo tuyệt đối' không mâu thuẫn với 'khoảng cách phát triển giãn rộng'?",
+     "options": [
+      "Vì bất bình đẳng tương đối đo tốc độ tích lũy vốn-công nghệ, có thể tăng dù mức sống tuyệt đối cùng tăng",
+      "Vì giảm nghèo chỉ xảy ra ở nước giàu",
+      "Vì hai khái niệm dùng chung một đơn vị đo",
+      "Vì thống kê nghèo của UN sai"
+     ],
+     "answer": 0,
+     "why": "Mức sống tuyệt đối có thể cùng tăng nhưng nước phát triển tích lũy nhanh hơn nên tỉ số OECD/LIC vẫn giãn 21,6 → 24,7 lần.",
+     "evidence": "Mức sống tuyệt đối có thể cùng tăng, nhưng tốc độ tích lũy công nghệ lõi và vốn ở nước phát triển nhanh hơn"
+    },
+    {
+     "q": "Cơ chế nào khiến nước đi sau dễ 'chịu tổn thương ngoại sinh' trong toàn cầu hóa?",
+     "options": [
+      "Nhận ngành công nghiệp gây ô nhiễm và phụ thuộc chuỗi cung ứng dễ đứt gãy",
+      "Không được phép xuất khẩu tài nguyên",
+      "Bị cấm tham gia các tổ chức quốc tế",
+      "Mất quyền biểu quyết tại UN"
+     ],
+     "answer": 0,
+     "why": "MNC chuyển ngành ô nhiễm sang nước có tiêu chuẩn thấp; nước đi sau chịu rủi ro khi chuỗi cung ứng đứt gãy hoặc vốn đảo chiều.",
+     "evidence": "Nhiều MNC chuyển ngành công nghiệp gây ô nhiễm, tiêu tốn năng lượng sang nước đang phát triển để tận dụng tiêu chuẩn môi trường thấp"
+    },
+    {
+     "q": "Với Việt Nam, rủi ro lớn nhất theo câu hỏi phụ của tài liệu là gì?",
+     "options": [
+      "Mắc kẹt ở phân khúc gia công giá trị gia tăng thấp (bẫy thu nhập trung bình)",
+      "Bị EU loại khỏi các FTA",
+      "Mất hoàn toàn dòng vốn FDI",
+      "Không thể tham gia chuỗi giá trị toàn cầu"
+     ],
+     "answer": 0,
+     "why": "Việt Nam tận dụng tốt FDI và FTA nhưng đối mặt bẫy thu nhập trung bình và áp lực tiêu chuẩn xanh (CBAM) nếu chậm nâng cấp công nghệ.",
+     "evidence": "đối mặt nguy cơ mắc kẹt ở phân khúc gia công giá trị gia tăng thấp (bẫy thu nhập trung bình)"
+    }
+   ],
+   "numbers": [
+    {
+     "value": "30:1",
+     "meaning": "Chênh lệch thu nhập 20% giàu nhất/20% nghèo nhất năm 1960 (UNDP HDR 1999).",
+     "evidence": "tăng từ **30:1** (năm 1960) lên **60:1** (năm 1990) và **74:1** (năm 1997)"
+    },
+    {
+     "value": "74:1",
+     "meaning": "Mức chênh lệch năm 1997 — gấp hơn đôi so với 1960.",
+     "evidence": "lên **60:1** (năm 1990) và **74:1** (năm 1997);"
+    },
+    {
+     "value": "21,6 lần",
+     "meaning": "Tỉ số GDP/người OECD so với LIC năm 1990 (16.685 vs 771 USD-PPP).",
+     "evidence": "gấp **21,6 lần** nhóm nước thu nhập thấp (LIC) năm 1990 (16.685 so với 771 USD-PPP)"
+    },
+    {
+     "value": "24,7 lần",
+     "meaning": "Tỉ số OECD/LIC năm 2022 (55.672 vs 2.256 USD-PPP).",
+     "evidence": "và tăng lên **24,7 lần** năm 2022 (55.672 so với 2.256 USD-PPP)"
+    }
+   ]
+  },
+  "q5": {
+   "quiz": [
+    {
+     "q": "Khung phân tích 5 khoảng trống của Weiss và Thakur có giá trị phương pháp luận chính là gì?",
+     "options": [
+      "Chẩn đoán chính xác mắt xích đứt gãy thay vì phán xét chung 'thành công/thất bại'",
+      "Đo đếm chính xác mức tăng trưởng kinh tế",
+      "Thay thế hoàn toàn các lí thuyết QHQT",
+      "Xếp hạng các tổ chức quốc tế theo hiệu quả"
+     ],
+     "answer": 0,
+     "why": "Khung là công cụ chẩn đoán theo tiến trình: nhận thức → chuẩn mực → chính sách → thể chế → tuân thủ.",
+     "evidence": "là công cụ chẩn đoán theo tiến trình, giúp xác định chính xác nỗ lực giải quyết một vấn đề toàn cầu đang đứt gãy ở mắt xích nào"
+    },
+    {
+     "q": "Trình tự đúng của 5 thành tố trong khung là gì?",
+     "options": [
+      "Nhận thức → Chuẩn mực → Chính sách → Thể chế → Tuân thủ",
+      "Chuẩn mực → Nhận thức → Thể chế → Chính sách → Tuân thủ",
+      "Nhận thức → Chính sách → Chuẩn mực → Tuân thủ → Thể chế",
+      "Thể chế → Tuân thủ → Nhận thức → Chuẩn mực → Chính sách"
+     ],
+     "answer": 0,
+     "why": "Đây là 'mô hình phân tích lí tưởng'; thực tế các khâu có thể đan xen, nhảy bước hoặc lặp vòng.",
+     "evidence": "Thứ tự 1 đến 5 là mô hình phân tích lí tưởng (analytical model). Trong thực tế, các khâu thường đan xen, nhảy bước hoặc lặp vòng."
+    },
+    {
+     "q": "Một quốc gia nội luật hóa điều ước đầy đủ nhưng vi phạm vẫn tràn lan — rơi vào khoảng trống nào?",
+     "options": [
+      "Khoảng trống tuân thủ (compliance gap)",
+      "Khoảng trống nhận thức (knowledge gap)",
+      "Khoảng trống chuẩn mực (normative gap)",
+      "Khoảng trống chính sách (policy gap)"
+     ],
+     "answer": 0,
+     "why": "Đã hoàn thành thực thi (implementation) về pháp lí nhưng hành vi thực tế không khớp — đó là compliance gap.",
+     "evidence": "Quốc gia đó đã hoàn thành bước **thực thi (*implementation*)** về mặt pháp lí, nhưng vẫn tồn tại **khoảng trống tuân thủ (*compliance gap*)**"
+    },
+    {
+     "q": "Tỉ lệ tuân thủ rất cao (trên 90%) vẫn có thể đi kèm 'tính hiệu quả' thấp vì sao?",
+     "options": [
+      "Vì chính sách ban đầu hạ chuẩn nghĩa vụ xuống mức quá lỏng để gom đủ đồng thuận",
+      "Vì số liệu thống kê luôn sai lệch",
+      "Vì hiệu quả chỉ đo bằng tăng trưởng kinh tế",
+      "Vì tuân thủ cao kéo theo chi phí cưỡng chế lớn"
+     ],
+     "answer": 0,
+     "why": "Quy tắc quá mềm dễ đạt tuân thủ cao nhưng không giải quyết vấn đề thực chất — song đề độ rộng tham gia vs độ sâu ràng buộc.",
+     "evidence": "Tỉ lệ **tuân thủ** rất cao (trên 90%) vẫn đi kèm **tính hiệu quả** thấp nếu chính sách ban đầu hạ chuẩn nghĩa vụ xuống mức quá lỏng lẻo để gom đủ đồng thuận."
+    },
+    {
+     "q": "Chiều ngược (feedback loop) trong khung diễn ra thế nào khi tuân thủ thấp?",
+     "options": [
+      "Thể chế suy uy tín → khó nâng cấp luật cứng → rà soát lại chuẩn mực và nhận thức",
+      "Tự động tăng ngân sách thể chế",
+      "Các nước rút khỏi điều ước ngay lập tức",
+      "Nhận thức bị xóa bỏ hoàn toàn"
+     ],
+     "answer": 0,
+     "why": "Tuân thủ thấp làm thể chế suy giảm uy tín; đàm phán khó nâng lên luật cứng; buộc rà soát chuẩn mực và nhận thức ban đầu.",
+     "evidence": "Khi mức độ tuân thủ thấp, thể chế suy giảm uy tín và thẩm quyền; hệ quả là tiến trình đàm phán chính sách khó nâng cấp lên luật cứng"
+    },
+    {
+     "q": "Weiss cảnh báo tư duy 'lấp khoảng trống' dễ dẫn tới điều gì?",
+     "options": [
+      "Điều chỉnh cục bộ và duy trì nguyên trạng thay vì cải cách cấu trúc",
+      "Thành lập chính phủ thế giới",
+      "Xóa bỏ hoàn toàn các khoảng trống",
+      "Cưỡng chế quân sự các nước vi phạm"
+     ],
+     "answer": 0,
+     "why": "Cách gọi 'khoảng trống' gợi ý hệ thống về cơ bản đã đúng, chỉ cần vá — bỏ qua câu hỏi của lí thuyết phê phán về cấu trúc quyền lực.",
+     "evidence": "chính Weiss cảnh báo tư duy \"lấp khoảng trống\" dễ khuyến khích điều chỉnh cục bộ và duy trì nguyên trạng thay vì cải cách cấu trúc sâu rộng."
+    }
+   ],
+   "numbers": [
+    {
+     "value": "trên 90%",
+     "meaning": "Mức tuân thủ vẫn có thể đi kèm hiệu quả thấp khi nghĩa vụ quá lỏng.",
+     "evidence": "Tỉ lệ **tuân thủ** rất cao (trên 90%) vẫn đi kèm **tính hiệu quả** thấp"
+    }
+   ]
+  },
+  "q6": {
+   "quiz": [
+    {
+     "q": "James Rosenau gọi đặc trưng của quản trị toàn cầu là gì?",
+     "options": [
+      "'Quản trị không có chính phủ' (governance without government)",
+      "'Chính phủ toàn cầu đang hình thành'",
+      "'Hệ thống phân cấp đơn trung tâm'",
+      "'Đế quốc tự do'"
+     ],
+     "answer": 0,
+     "why": "Từ nguyên Hy Lạp kybernán: cầm lái giữ hướng con thuyền ngay cả khi không ai nắm quyền ra lệnh.",
+     "evidence": "Theo James Rosenau, đó là \"quản trị không có chính phủ\" (*governance without government*)"
+    },
+    {
+     "q": "Quy luật xuyên suốt 7 đặc điểm của quản trị toàn cầu là gì?",
+     "options": [
+      "Mỗi đặc điểm đồng thời là một điểm yếu",
+      "Mỗi đặc điểm đều dẫn tới chiến tranh",
+      "Mỗi đặc điểm đều cần chính phủ thế giới",
+      "Mỗi đặc điểm chỉ có ưu điểm"
+     ],
+     "answer": 0,
+     "why": "Cơ chế giúp hệ thống linh hoạt cũng chính là yếu tố khiến nó phân mảnh và mong manh.",
+     "evidence": "**mỗi đặc điểm đồng thời là một điểm yếu**, cơ chế giúp hệ thống linh hoạt cũng chính là yếu tố khiến nó phân mảnh và mong manh."
+    },
+    {
+     "q": "Hiện tượng các cơ chế chồng lấn không thứ bậc, cho phép 'lựa chọn diễn đàn có lợi' (forum shopping) thuộc đặc điểm nào?",
+     "options": [
+      "Đa lĩnh vực và phân mảnh (regime complex)",
+      "Đa tầng (multi-level)",
+      "Thay đổi nhanh chóng",
+      "Năng lực cưỡng chế yếu"
+     ],
+     "answer": 0,
+     "why": "Y tế tràn sang thương mại, sáng chế, tài chính tạo phức hợp thể chế; nhiều kênh dự phòng nhưng sinh quy tắc mâu thuẫn.",
+     "evidence": "tạo thành phức hợp thể chế (*regime complex*) chồng lấn không có thứ bậc"
+    },
+    {
+     "q": "Hiệp định về Đại dịch của WHO (WHO Pandemic Agreement) được thông qua khi nào?",
+     "options": [
+      "Tháng 5 năm 2025 tại WHA78",
+      "Tháng 3 năm 2020 sau khi COVID bùng phát",
+      "Tháng 12 năm 2019",
+      "Chưa được thông qua"
+     ],
+     "answer": 0,
+     "why": "Đàm phán từ 2021, thông qua tại Đại hội đồng Y tế Thế giới lần thứ 78 (WHA78) tháng 5/2025 — dẫn chứng đặc điểm 'thay đổi nhanh chóng'.",
+     "evidence": "**Hiệp định về Đại dịch của WHO (WHO Pandemic Agreement)** đàm phán từ năm 2021 và được thông qua tại Đại hội đồng Y tế Thế giới lần thứ 78 (WHA78) vào **tháng 5 năm 2025**"
+    },
+    {
+     "q": "Vì sao WHO không ngăn được việc đóng cửa biên giới hay tích trữ vắc-xin trong COVID-19?",
+     "options": [
+      "Năng lực cưỡng chế yếu — tuân thủ dựa vào đồng thuận, uy tín và lợi ích tự thân",
+      "Vì WHO từ chối giám sát y tế",
+      "Vì điều lệ WHO cấm can thiệp dịch bệnh",
+      "Vì các nước đã rút khỏi WHO"
+     ],
+     "answer": 0,
+     "why": "Không có quân đội cưỡng chế thường trực; quyết định đóng biên giới chạm an ninh sinh mạng cử tri nội địa.",
+     "evidence": "WHO không ngăn được việc đóng cửa biên giới hay tích trữ vắc xin."
+    },
+    {
+     "q": "Vì sao các nước chấp nhận luật thương mại ràng buộc chặt (WTO) nhưng luật y tế lỏng (WHO)?",
+     "options": [
+      "Vì lợi ích có đi có lại và chi phí chủ quyền khác nhau giữa hai lĩnh vực",
+      "Vì WTO có quân đội cưỡng chế",
+      "Vì WHO không có thành viên nào",
+      "Vì luật y tế không cần tuân thủ"
+     ],
+     "answer": 0,
+     "why": "Trả đũa thuế quan mang lợi ích kinh tế đo lường được; đóng biên giới/phân bổ vắc-xin chạm an ninh sinh mạng nên nước giữ quyền tự quyết.",
+     "evidence": "Trong thương mại, cơ chế trả đũa thuế quan mang lại lợi ích kinh tế trực tiếp và đo lường được."
+    }
+   ]
+  },
+  "q7": {
+   "quiz": [
+    {
+     "q": "Điểm đột phá của lí thuyết Avant, Finnemore và Sell (2010) về 'người quản trị toàn cầu' là gì?",
+     "options": [
+      "Năm cơ sở thẩm quyền vận hành đối xứng trên cả nhà nước lẫn phi nhà nước",
+      "Chỉ nhà nước mới có thẩm quyền chính đáng",
+      "Chỉ phi nhà nước mới quản trị hiệu quả",
+      "Thẩm quyền không thể đo lường"
+     ],
+     "answer": 0,
+     "why": "Thẩm quyền không phân chia độc quyền cho một nhóm: cả hai nhóm dùng đối xứng 5 cơ sở nhưng mạnh yếu ở các chiều khác nhau.",
+     "evidence": "là chứng minh rằng năm cơ sở thẩm quyền không phân chia độc quyền cho riêng nhà nước hay phi nhà nước, mà **vận hành đối xứng trên cả hai nhóm chủ thể**"
+    },
+    {
+     "q": "Loại thẩm quyền nào được coi là mong manh nhất và vì sao?",
+     "options": [
+      "Thẩm quyền chuyên môn — vì dựa vào sự tin cậy, suy giảm ngay khi bị chính trị hóa",
+      "Thẩm quyền thể chế — vì điều lệ luôn đổi",
+      "Thẩm quyền năng lực — vì vốn luôn khan hiếm",
+      "Thẩm quyền ủy quyền — vì cử tri thay đổi"
+     ],
+     "answer": 0,
+     "why": "Dựa hoàn toàn vào tính khách quan khoa học; tranh cãi nguồn gốc COVID-19 hay phủ nhận biến đổi khí hậu lập tức làm suy giảm uy tín.",
+     "evidence": "Thẩm quyền chuyên môn (*expert authority*) là loại mong manh nhất, vì nó dựa hoàn toàn vào sự tin cậy của công chúng và chính phủ vào tính khách quan khoa học."
+    },
+    {
+     "q": "Thomas Weiss gọi tổ chức liên chính phủ (IGO) là gì trong quản trị toàn cầu?",
+     "options": [
+      "'Mắt xích yếu nhất' (weakest link)",
+      "'Viên ngọc quý' (crown jewel)",
+      "'Trụ cột trung tâm'",
+      "'Siêu quốc gia'"
+     ],
+     "answer": 0,
+     "why": "IGO điều phối chuyên môn nhưng lệ thuộc ngân sách và ý chí nước thành viên — khoảng trống năng lực tạo dư địa cho chủ thể tư nhân.",
+     "evidence": "Thomas Weiss gọi các IGO là \"mắt xích yếu nhất\" (*weakest link*) của quản trị toàn cầu"
+    },
+    {
+     "q": "Chiến dịch Quốc tế Cấm mìn thúc đẩy Công ước Ottawa năm 1997 là dẫn chứng cho vai trò của nhóm chủ thể nào?",
+     "options": [
+      "INGO và xã hội dân sự kiến tạo chuẩn mực đạo đức",
+      "Công ti đa quốc gia cung cấp vốn",
+      "Quân đội các nước cưỡng chế",
+      "Cơ quan lập pháp liên quốc gia"
+     ],
+     "answer": 0,
+     "why": "INGO kiến tạo chuẩn mực, cung cấp thông tin thực địa và tạo sức ép dư luận — ví dụ thứ hai là ICRC cứu trợ nhân đạo.",
+     "evidence": "(ví dụ: Chiến dịch Quốc tế Cấm mìn thúc đẩy Công ước Ottawa năm 1997; hoạt động cứu trợ nhân đạo của ICRC)"
+    },
+    {
+     "q": "Theo bảng so sánh 4 tiêu chí, khác biệt cơ bản về 'công cụ điều tiết' giữa nhà nước và phi nhà nước là gì?",
+     "options": [
+      "Nhà nước ban hành luật cứng có chế tài; phi nhà nước dùng luật mềm và đòn bẩy thị trường",
+      "Nhà nước dùng đòn bẩy thị trường; phi nhà nước ban hành luật cứng",
+      "Cả hai đều kí điều ước quốc tế",
+      "Cả hai đều không có công cụ nào"
+     ],
+     "answer": 0,
+     "why": "Phi nhà nước xây luật mềm, tiêu chuẩn tự nguyện, vận động, áp lực dư luận; nhưng không kí được điều ước ràng buộc.",
+     "evidence": "Xây dựng luật mềm, tiêu chuẩn kĩ thuật tự nguyện, vận động hành lang, áp lực dư luận và đòn bẩy thị trường."
+    },
+    {
+     "q": "Quyền phủ quyết của nhóm P5 tại Hội đồng Bảo an là mặt trái của vai trò nào?",
+     "options": [
+      "Chủ thể nhà nước: cạnh tranh nước lớn có thể tê liệt tiến trình đa phương",
+      "IGO: thiếu ngân sách",
+      "MNC: lũng đoạn thị trường",
+      "Cộng đồng tri thức: bị chính trị hóa"
+     ],
+     "answer": 0,
+     "why": "Nhà nước lập ra luật cứng và IGO nhưng cạnh tranh nước lớn và quyền phủ quyết làm tê liệt đa phương.",
+     "evidence": "nhưng cạnh tranh nước lớn và quyền phủ quyết (như nhóm P5 tại Hội đồng Bảo an Liên hợp quốc) cũng có thể làm tê liệt tiến trình đa phương."
+    }
+   ]
+  }
+ },
+ "match_pairs": [
+  {
+   "title": "4 chặng lịch sử của toàn cầu hóa (Câu 1)",
+   "pairs": [
+    {
+     "left": "Đến năm 1914",
+     "right": "ITU thành lập ngày 17/5/1865; hợp tác kĩ thuật có lợi ích trùng khớp",
+     "evidence": "Thành lập Liên minh Điện báo quốc tế (ITU, ngày 17 tháng 5 năm 1865)"
+    },
+    {
+     "left": "1914-1945",
+     "right": "Chiến tranh và bảo hộ làm thương mại co hẹp — toàn cầu hóa đảo chiều",
+     "evidence": "Hai cuộc Chiến tranh thế giới, Đại khủng hoảng năm 1929 và làn sóng bảo hộ thuế quan làm thương mại và dòng vốn thu hẹp mạnh."
+    },
+    {
+     "left": "1945-1990",
+     "right": "Bretton Woods, GATT 1947; liên kết mang tính khối do Chiến tranh Lạnh",
+     "evidence": "Liên kết mang tính khối và khu vực do chia cắt Chiến tranh Lạnh, chưa đạt quy mô toàn cầu thống nhất."
+    },
+    {
+     "left": "Từ năm 1990",
+     "right": "WTO 1995, Internet bùng nổ; chững lại và phân mảnh từ khủng hoảng 2008",
+     "evidence": "Từ khủng hoảng năm 2008, đại dịch COVID-19 và cạnh tranh nước lớn, xuất hiện xu hướng chững lại và phân mảnh"
+    }
+   ]
+  },
+  {
+   "title": "3 động lực của toàn cầu hóa (Câu 1)",
+   "pairs": [
+    {
+     "left": "Công nghệ",
+     "right": "Điều kiện cần — tạo khả năng kĩ thuật kết nối",
+     "evidence": "**▪ Động lực công nghệ (điều kiện cần):** Mỗi bước tiến về giao thông"
+    },
+    {
+     "left": "Chính sách",
+     "right": "Điều kiện đủ — quyết định mở/đóng cửa thị trường",
+     "evidence": "**▪ Động lực chính sách (điều kiện đủ):** Các quốc gia chủ động mở cửa"
+    },
+    {
+     "left": "Thể chế",
+     "right": "Điều kiện duy trì — giảm chi phí giao dịch và bất định",
+     "evidence": "**▪ Động lực thể chế (điều kiện duy trì):** Luật lệ và tổ chức quốc tế cắt giảm chi phí giao dịch"
+    },
+    {
+     "left": "Bằng chứng chính sách là điều kiện đủ",
+     "right": "1914-1945 co hẹp dù công nghệ cao hơn thế kỉ XIX",
+     "evidence": "Giai đoạn 1914-1945 có trình độ công nghệ cao hơn thế kỉ XIX, nhưng thương mại thế giới lại co hẹp mạnh do chiến tranh và chủ nghĩa bảo hộ."
+    }
+   ]
+  },
+  {
+   "title": "5 cơ sở thẩm quyền của 'người quản trị toàn cầu' (Câu 7)",
+   "pairs": [
+    {
+     "left": "Thẩm quyền thể chế",
+     "right": "Từ vị trí/quy tắc hiến định — chính phủ, Tổng giám đốc WTO",
+     "evidence": "Bắt nguồn từ vị trí và quy tắc hiến định trong bộ máy nhà nước"
+    },
+    {
+     "left": "Thẩm quyền ủy quyền",
+     "right": "Từ cử tri/quốc hội hoặc nước thành viên — Ủy ban châu Âu, IAEA",
+     "evidence": "Các IGO nhận ủy quyền từ quốc gia thành viên (Hội đồng Bảo an UN"
+    },
+    {
+     "left": "Thẩm quyền chuyên môn",
+     "right": "Từ tri thức khách quan — IPCC, CDC, viện nghiên cứu",
+     "evidence": "Cộng đồng tri thức chuyên môn (*epistemic communities* như Ủy ban Liên chính phủ về Biến đổi Khí hậu IPCC)"
+    },
+    {
+     "left": "Thẩm quyền nguyên tắc",
+     "right": "Từ giá trị đạo đức phổ quát — ICRC, Ân xá Quốc tế",
+     "evidence": "Các INGO (Ủy ban Chữ thập đỏ quốc tế ICRC, Tổ chức Ân xá Quốc tế"
+    },
+    {
+     "left": "Thẩm quyền năng lực",
+     "right": "Từ tiềm lực tài chính-công nghệ — Quỹ Gates, GAVI, MNC",
+     "evidence": "quỹ từ thiện tư nhân lớn (Quỹ Gates, liên minh GAVI) kiểm soát vốn"
+    }
+   ]
+  },
+  {
+   "title": "5 khoảng trống và câu hỏi cốt lõi (Câu 5)",
+   "pairs": [
+    {
+     "left": "Nhận thức — Vấn đề là gì?",
+     "right": "Thiếu dữ liệu tin cậy, tri thức bị chính trị hóa",
+     "evidence": "**Khoảng trống nhận thức (*knowledge gap*):** Thiếu dữ liệu tin cậy"
+    },
+    {
+     "left": "Chuẩn mực — Nên làm gì?",
+     "right": "Chưa có đồng thuận giá trị, vênh giữa tuyên bố và hành vi",
+     "evidence": "**Khoảng trống chuẩn mực (*normative gap*):** Chưa có đồng thuận giá trị toàn cầu"
+    },
+    {
+     "left": "Chính sách — Giải quyết thế nào?",
+     "right": "Cam kết thấp hơn tham vọng, đàm phán bế tắc",
+     "evidence": "**Khoảng trống chính sách (*policy gap*):** Mâu thuẫn lợi ích và thiếu ý chí chính trị"
+    },
+    {
+     "left": "Thể chế — Ai vận hành?",
+     "right": "Thiếu năng lực, phân mảnh, chồng lấn thẩm quyền",
+     "evidence": "**Khoảng trống thể chế (*institutional gap*):** Thiếu hụt năng lực và nguồn lực"
+    },
+    {
+     "left": "Tuân thủ — Hành xử đúng không?",
+     "right": "Tuân thủ chọn lọc, thiếu chế tài ràng buộc",
+     "evidence": "Tuân thủ có chọn lọc, thiếu chế tài ràng buộc"
+    }
+   ]
+  }
+ ]
+}

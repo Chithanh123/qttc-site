@@ -1,0 +1,257 @@
+{
+  "version": "v3",
+  "questions": {
+    "q10": {
+      "quiz": [
+        {"q": "Theo Kenneth Abbott và Duncan Snidal (2000), phổ luật mềm – luật cứng được đo theo ba trục nào?",
+         "options": ["Nghĩa vụ, độ chính xác và ủy quyền", "Quyền lực, lợi ích và nguồn lực", "Nhận thức, chuẩn mực và tuân thủ", "Độ rộng, độ sâu và tính linh hoạt"],
+         "answer": 0,
+         "why": "Thiết kế chính sách được đo theo ba trục: nghĩa vụ (obligation), độ chính xác (precision) và ủy quyền (delegation).",
+         "evidence": "Thiết kế chính sách được đo theo ba trục: nghĩa vụ (obligation, ràng buộc pháp lí hay tuyên bố chính trị), độ chính xác (precision, quy định rõ hành vi hay để ngỏ diễn giải) và ủy quyền"},
+        {"q": "Theo số liệu FAO, tổng trợ cấp nghề cá toàn cầu mỗi năm là bao nhiêu và phần có hại (OCOF) chiếm bao nhiêu?",
+         "options": ["35,4 tỉ USD mỗi năm, trong đó 22,2 tỉ USD là trợ cấp có hại", "22,2 tỉ USD mỗi năm, trong đó 10 tỉ USD là trợ cấp có hại", "14,6 tỉ USD mỗi năm, trong đó 6 tỉ USD là trợ cấp có hại", "61 tỉ USD mỗi năm, trong đó 37,6 tỉ USD là trợ cấp có hại"],
+         "answer": 0,
+         "why": "Mỗi năm thế giới chi khoảng 35,4 tỉ USD trợ cấp nghề cá, trong đó 22,2 tỉ USD làm tăng năng lực đánh bắt có hại.",
+         "evidence": "nguyên nhân trực tiếp là khoảng 35,4 tỉ USD mỗi năm tiền trợ cấp nghề cá toàn cầu, trong đó 22,2 tỉ USD là trợ cấp làm tăng năng lực đánh bắt có hại (overcapacity and overfishing, OCOF)."},
+        {"q": "Điều khoản hoàng hôn (sunset clause) tại Điều 12 của Hiệp định Fish 1 quy định điều gì?",
+         "options": ["Nếu đến ngày 15 tháng 9 năm 2029 không thông qua được Fish 2 thì toàn bộ Fish 1 sẽ tự chấm dứt hiệu lực", "Fish 2 tự động có hiệu lực vào năm 2029 ngay cả khi chưa đủ nước phê chuẩn", "Cấm toàn bộ đánh bắt xa bờ trong vùng EEZ 200 hải lí từ năm 2026", "Gia hạn miễn trừ SDT 25 năm cho tất cả thành viên WTO"],
+         "answer": 0,
+         "why": "Nếu trong 4 năm từ khi Fish 1 có hiệu lực (15/9/2025) không đạt được Fish 2 thì Fish 1 tự chấm dứt hiệu lực.",
+         "evidence": "Điều khoản hoàng hôn (sunset clause) tại Điều 12 của Fish 1: nếu trong 4 năm từ khi Fish 1 có hiệu lực (hạn chót ngày 15 tháng 9 năm 2029) mà không thông qua được Fish 2, toàn bộ Fish 1 sẽ tự chấm dứt hiệu lực"},
+        {"q": "Trong đàm phán Fish 2, ai hưởng lợi nhất từ ngoại lệ 'quản lí bền vững sinh học'?",
+         "options": ["Các cường quốc trợ cấp lớn và đánh bắt xa bờ sẵn dữ liệu nghiên cứu biển", "Các đảo quốc nhỏ dễ tổn thương (SIDS)", "Ngư dân thủ công quy mô nhỏ ở nước đang phát triển", "Ban Thư kí FAO và các INGO môi trường"],
+         "answer": 0,
+         "why": "Nước giàu có đủ ngân sách và viện nghiên cứu biển để tự chứng minh bền vững nhằm giữ lại trợ cấp OCOF.",
+         "evidence": "nước trợ cấp lớn vẫn được trợ cấp OCOF (kể cả đánh bắt xa bờ) nếu tự chứng minh đàn cá được quản lí bền vững sinh học, tạo lợi thế cho nước giàu sẵn dữ liệu nghiên cứu biển."},
+        {"q": "Nguyên nhân gốc rễ khiến đàm phán Fish 2 liên tiếp bế tắc qua MC13 và MC14 là gì?",
+         "options": ["Song đề độ rộng và độ sâu (Breadth – Depth) dưới cơ chế đồng thuận tuyệt đối 166 thành viên WTO", "Hiệp định Fish 1 chưa từng có hiệu lực pháp lí", "FAO chưa công bố số liệu về trữ lượng cá biển", "Mọi thành viên WTO đều phản đối SDG 14.6"],
+         "answer": 0,
+         "why": "Cơ chế đồng thuận 166 thành viên buộc phải đánh đổi giữa độ rộng tham gia và độ sâu ràng buộc trong phân bổ chi phí.",
+         "evidence": "Nguyên nhân gốc là song đề Breadth và Depth dưới cơ chế đồng thuận tuyệt đối 166 thành viên WTO, bất đồng Bắc - Nam về trách nhiệm lịch sử và vận động hành lang ngành thủy sản nội địa."}
+      ],
+      "timeline": [
+        {"year": 1974, "label": "Mốc trữ lượng 10%", "event": "Tỉ lệ trữ lượng cá biển bị đánh bắt quá mức ở mức 10% (năm 1974) trước khi tăng hơn ba lần.", "evidence": "tỉ lệ trữ lượng cá biển bị đánh bắt quá mức đã tăng hơn ba lần từ 10% (năm 1974) lên khoảng 37,6%-37,7%"},
+        {"year": 2022, "label": "Thông qua Fish 1 tại MC12", "event": "WTO thông qua Hiệp định Trợ cấp Nghề cá Giai đoạn 1 (Fish 1) cấm trợ cấp IUU và đàn cá kiệt quệ.", "evidence": "WTO thông qua Hiệp định Giai đoạn 1 (Fish 1 tại MC12 năm 2022, có hiệu lực từ ngày 15 tháng 9 năm 2025)"},
+        {"year": 2024, "label": "Bế tắc tại MC13 Abu Dhabi", "event": "Phần cốt lõi cấm trợ cấp OCOF (Fish 2) bế tắc tại Hội nghị Bộ trưởng WTO lần thứ 13.", "evidence": "phần cốt lõi cấm trợ cấp OCOF (Fish 2) liên tiếp bế tắc tại MC13 Abu Dhabi (tháng 02 năm 2024) và MC14 Yaoundé (tháng 3 năm 2026)."},
+        {"year": 2025, "label": "Fish 1 có hiệu lực", "event": "Hiệp định Fish 1 chính thức có hiệu lực từ ngày 15 tháng 9 năm 2025, kích hoạt đồng hồ 4 năm của Điều 12.", "evidence": "Fish 1 tại MC12 năm 2022, có hiệu lực từ ngày 15 tháng 9 năm 2025"},
+        {"year": 2026, "label": "Tiếp tục kẹt tại MC14 Yaoundé", "event": "Đàm phán Fish 2 tiếp tục chưa chốt được tại MC14 Yaoundé tháng 3 năm 2026.", "evidence": "liên tiếp bế tắc tại MC13 Abu Dhabi (tháng 02 năm 2024) và MC14 Yaoundé (tháng 3 năm 2026)."},
+        {"year": 2029, "label": "Hạn chót Điều khoản hoàng hôn", "event": "Ngày 15 tháng 9 năm 2029 là hạn chót 4 năm để hoàn tất Fish 2 trước khi Fish 1 tự chấm dứt hiệu lực.", "evidence": "hạn chót ngày 15 tháng 9 năm 2029) mà không thông qua được Fish 2, toàn bộ Fish 1 sẽ tự chấm dứt hiệu lực"}
+      ],
+      "numbers": [
+        {"value": "37,6%", "meaning": "Tỉ lệ trữ lượng cá biển toàn cầu bị khai thác quá mức (tăng từ 10% năm 1974).", "evidence": "tài nguyên chung CPR: 37,6% trữ lượng bị khai thác quá mức; 35,4 tỉ USD trợ cấp mỗi năm"},
+        {"value": "35,4 tỉ USD", "meaning": "Tổng trợ cấp nghề cá toàn cầu mỗi năm theo số liệu FAO.", "evidence": "khoảng 35,4 tỉ USD mỗi năm tiền trợ cấp nghề cá toàn cầu, trong đó 22,2 tỉ USD là trợ cấp làm tăng năng lực đánh bắt có hại"},
+        {"value": "22,2 tỉ USD", "meaning": "Phần trợ cấp làm tăng năng lực đánh bắt có hại (OCOF) hằng năm.", "evidence": "trong đó 22,2 tỉ USD là trợ cấp làm tăng năng lực đánh bắt có hại (overcapacity and overfishing, OCOF)."},
+        {"value": "166 thành viên", "meaning": "Số thành viên WTO vận hành dưới cơ chế đồng thuận tuyệt đối.", "evidence": "Nguyên nhân gốc là song đề Breadth và Depth dưới cơ chế đồng thuận tuyệt đối 166 thành viên WTO"}
+      ]
+    },
+    "q11": {
+      "quiz": [
+        {"q": "Theo Bài 6, sự khác biệt cốt lõi giữa 'thể chế' và 'tổ chức' là gì?",
+         "options": ["Thể chế là 'luật chơi' (quy tắc), còn tổ chức là 'bộ máy' (trụ sở, nhân sự, ngân sách)", "Thể chế chỉ là luật mềm, còn tổ chức là luật cứng", "Thể chế luôn có trụ sở riêng, còn tổ chức thì không", "Thể chế do phi nhà nước lập, còn tổ chức do nhà nước lập"],
+         "answer": 0,
+         "why": "Thể chế là hệ thống quy tắc chính thức và phi chính thức; tổ chức là bộ máy cụ thể vận hành quy tắc đó.",
+         "evidence": "Thể chế là \"luật chơi\" (quy tắc chính thức và phi chính thức điều chỉnh hành vi và cấu thành chủ thể, ví dụ bộ quy tắc Tối huệ quốc MFN, chủ quyền); tổ chức là \"bộ máy\" (chủ thể có trụ sở, nhân sự, ngân sách vận hành quy tắc đó)."},
+        {"q": "Hiện tượng 'khoảng trống ảo' (virtual gap) tại Cơ quan Phúc thẩm WTO thể hiện qua thực tế nào?",
+         "options": ["Bộ máy vẫn tồn tại nhưng mất túc số từ ngày 11/12/2019 nên bên thua kiện 'kháng cáo vào khoảng không' để treo phán quyết", "WTO không có trụ sở và Ban Thư kí tại Geneva", "Toàn bộ 437 RTA đã thay thế hoàn toàn Hiệp định GATT", "Mỹ đã rút khỏi tư cách thành viên WTO từ năm 2017"],
+         "answer": 0,
+         "why": "Khi AB thiếu túc số tối thiểu 3 thành viên, hơn 32 phán quyết sơ thẩm bị treo vô thời hạn khi bị kháng cáo.",
+         "evidence": "hiện tượng kháng cáo vào khoảng không (appealing into the void): bên thua kiện chỉ cần kháng cáo lên AB đang tê liệt để treo vô thời hạn phán quyết sơ thẩm; tính đến đầu năm 2026 có hơn 32 phán quyết sơ thẩm rơi vào trạng thái vô hiệu lực"},
+        {"q": "Độ vênh thiết kế thủ tục nào trong DSU đã tạo điều kiện cho một thành viên đơn lẻ làm tê liệt Cơ quan Phúc thẩm WTO?",
+         "options": ["Thông qua phán quyết bằng đồng thuận nghịch nhưng bổ nhiệm thẩm phán AB bằng đồng thuận dương", "Cho phép Tổng Giám đốc WTO tự bổ nhiệm thẩm phán mà không cần bỏ phiếu", "Không quy định số lượng thẩm phán tối thiểu cho một phiên phúc thẩm", "Trao quyền phủ quyết riêng cho năm nước thường trực HĐBA"],
+         "answer": 0,
+         "why": "Điều 2.4 và 17.2 DSU đòi hỏi đồng thuận dương để bổ nhiệm thẩm phán AB nên chỉ một phiếu phủ quyết của Mỹ đủ chặn toàn bộ.",
+         "evidence": "độ vênh thiết kế thể chế (phán quyết theo đồng thuận nghịch nhưng bổ nhiệm thẩm phán AB tại Điều 2.4 và 17.2 DSU lại cần đồng thuận dương)"},
+        {"q": "Các nước tầm trung và EU đã lập cơ chế dự phòng nào theo Điều 25 DSU để duy trì phúc thẩm tạm thời?",
+         "options": ["Thỏa thuận Trọng tài phúc thẩm tạm thời đa bên (MPIA) với 61–62 thành viên", "Tòa án Trọng tài thường trực của USMCA", "Cơ chế giải quyết tranh chấp AfCFTA", "Ủy ban Pháp lí số của DEPA"],
+         "answer": 0,
+         "why": "MPIA theo Điều 25 DSU đạt 61-62 thành viên đến tháng 3/2026 nhằm thay thế tạm thời phúc thẩm AB giữa các bên tham gia.",
+         "evidence": "Thỏa thuận Trọng tài phúc thẩm tạm thời đa bên (MPIA theo Điều 25 Quy tắc và Thủ tục Giải quyết tranh chấp DSU, đạt 61-62 thành viên tính đến tháng 3 năm 2026 nhưng thiếu Mỹ và Ấn Độ)"},
+        {"q": "Nguy cơ 'hệ thống thương mại hai tầng' (two-tiered trading system) tác động nặng nhất tới nhóm nước nào?",
+         "options": ["Các nước thu nhập thấp, trung bình thấp và LDC thiếu quy mô thị trường để tham gia siêu RTA", "Các nước thành viên sáng lập G7", "Các nền kinh tế lớn tham gia đồng thời CPTPP và RCEP", "Các nước xuất khẩu dịch vụ số trong DEPA"],
+         "answer": 0,
+         "why": "Nước thu nhập thấp không đủ sức đàm phán siêu RTA nên mắc kẹt trong một WTO bị tê liệt.",
+         "evidence": "tầng dưới gồm các nước thu nhập thấp, trung bình thấp và nước kém phát triển nhất (LDC) không đủ quy mô thị trường để đàm phán siêu RTA nên mắc kẹt trong một WTO tê liệt."}
+      ],
+      "timeline": [
+        {"year": 1995, "label": "WTO ra đời với tòa hai cấp", "event": "WTO thay thế GATT năm 1995 với Ban hội thẩm và Cơ quan Phúc thẩm (7 thẩm phán) cùng quy tắc đồng thuận nghịch.", "evidence": "Khi thay thế GATT năm 1995, WTO tạo bước ngoặt với tòa hai cấp (Ban hội thẩm sơ thẩm và AB gồm 7 thẩm phán)"},
+        {"year": 2017, "label": "Mỹ chặn bổ nhiệm thẩm phán AB", "event": "Mỹ bắt đầu phủ quyết nhất quán việc bổ nhiệm thẩm phán Cơ quan Phúc thẩm WTO.", "evidence": "Mỹ phủ quyết từ năm 2017, AB mất túc số từ ngày 11 tháng 12 năm 2019"},
+        {"year": 2019, "label": "AB mất túc số ngày 11/12", "event": "Cơ quan Phúc thẩm WTO tê liệt hoàn toàn từ ngày 11 tháng 12 năm 2019 vì dưới mức tối thiểu 3 thành viên.", "evidence": "đã bị tê liệt hoàn toàn từ ngày 11 tháng 12 năm 2019 đến nay."},
+        {"year": 2025, "label": "Làn sóng thuế quan mới và chương số", "event": "Làn sóng thuế quan diện rộng năm 2025 song hành chương thương mại số EU – Hàn Quốc (tháng 3/2025).", "evidence": "làn sóng thuế quan diện rộng năm 2025 đối với thép, bán dẫn và xe điện"},
+        {"year": 2026, "label": "Hơn 32 án treo và bế tắc MC14", "event": "Đầu năm 2026 có hơn 32 phán quyết kháng cáo vào khoảng không; MC14 Yaoundé tháng 3/2026 tiếp tục chưa mở lại AB.", "evidence": "tính đến đầu năm 2026 có hơn 32 phán quyết sơ thẩm rơi vào trạng thái vô hiệu lực này."}
+      ],
+      "numbers": [
+        {"value": "32 phán quyết", "meaning": "Số phán quyết sơ thẩm bị treo vô thời hạn ('kháng cáo vào khoảng không') đến đầu năm 2026.", "evidence": "tính đến đầu năm 2026 có hơn 32 phán quyết sơ thẩm rơi vào trạng thái vô hiệu lực này."},
+        {"value": "437 RTA", "meaning": "Số hiệp định thương mại khu vực đang có hiệu lực hoạt động như cơ chế thay thế chức năng.", "evidence": "mạng lưới 437 RTA hiệu lực (376 đã thông báo, 61 chưa thông báo) hoạt động như \"cơ chế thay thế chức năng\""},
+        {"value": "61-62 thành viên", "meaning": "Số thành viên tham gia Thỏa thuận Trọng tài phúc thẩm tạm thời đa bên (MPIA) tính đến tháng 3/2026.", "evidence": "đạt 61-62 thành viên tính đến tháng 3 năm 2026 nhưng thiếu Mỹ và Ấn Độ"}
+      ]
+    },
+    "q12": {
+      "quiz": [
+        {"q": "Theo Bài 7, sự khác nhau giữa 'tuân thủ' (compliance), 'thực thi' (implementation) và 'tính hiệu quả' (effectiveness) là gì?",
+         "options": ["Tuân thủ là hành vi khớp quy tắc; thực thi là nội luật hóa; tính hiệu quả là mức độ vấn đề được giải quyết", "Tuân thủ và thực thi là một, đều chỉ việc kí điều ước", "Tính hiệu quả chỉ đo bằng số lượng luật được ban hành", "Thực thi luôn xảy ra sau tính hiệu quả"],
+         "answer": 0,
+         "why": "Ba nấc tách biệt: nội luật hóa (implementation), hành vi khớp quy tắc (compliance) và giải quyết vấn đề thực tế (effectiveness).",
+         "evidence": "Tuân thủ (compliance) là mức độ hành vi thực tế khớp với quy tắc đã thỏa thuận; thực thi (implementation) là đưa quy tắc vào luật và bộ máy nội địa; tính hiệu quả (effectiveness) là mức độ vấn đề toàn cầu thực sự được giải quyết."},
+        {"q": "Vụ Novartis v. Union of India (năm 2013) minh họa cho kiểu hành vi nào trong Hiệp định TRIPS?",
+         "options": ["Tuân thủ tối thiểu có chiến lược dựa trên Mục 3(d) để ngăn tái xanh hóa bằng sáng chế", "Vi phạm trực diện toàn bộ Hiệp định TRIPS", "Rút lui theo thủ tục khỏi WTO", "Áp dụng chuẩn TRIPS-plus vượt mức yêu cầu"],
+         "answer": 0,
+         "why": "Ấn Độ khai thác quyền định nghĩa tiêu chuẩn sáng tạo trong TRIPS để bảo vệ nguồn cung thuốc gốc giá rẻ.",
+         "evidence": "Thứ hai là tuân thủ tối thiểu có chiến lược (strategic compliance) thông qua khai thác các điều khoản linh hoạt tại Điều 27, 30 và 31 TRIPS để chống độc quyền kéo dài: điển hình là Ấn Độ"},
+        {"q": "Bước chuyển của Trung Quốc từ bị chỉ trích vi phạm sang tự nguyện siết chặt thực thi SHTT gắn với dấu mốc số liệu nào?",
+         "options": ["Đạt 837.817 đơn sáng chế năm 2014 (tăng 10 lần và vượt 509.521 đơn của Mỹ)", "Giảm đơn sáng chế xuống dưới 100.000 đơn năm 2014", "Từ bỏ hoàn toàn Công ước Paris và Berne của WIPO", "Áp dụng Báo cáo Đặc biệt 301 lên toàn bộ EU"],
+         "answer": 0,
+         "why": "Khi doanh nghiệp nội địa trở thành chủ thể sở hữu sáng chế hàng đầu (5G, xe điện, AI), lợi ích tự chuyển sang ủng hộ thực thi.",
+         "evidence": "đến năm 2014 tổng số đơn sáng chế tại Trung Quốc đạt 837.817 đơn (tăng gấp 10 lần sau một thập kỉ và vượt xa mức 509.521 đơn của Mỹ), đi kèm hệ thống tòa án SHTT chuyên trách"},
+        {"q": "Theo Robert Keohane (1986), chủ nghĩa tân tự do giải thích tuân thủ dựa trên cơ chế nào?",
+         "options": ["Tuân thủ có điều kiện dựa trên có đi có lại cụ thể hoặc lan tỏa", "Nội tại hóa chuẩn mực thành bản sắc đạo đức vô điều kiện", "Chỉ tuân thủ khi có quân đội thường trực cưỡng chế", "Bác bỏ mọi tính toán lợi ích vật chất"],
+         "answer": 0,
+         "why": "Chủ nghĩa tân tự do nhấn mạnh tính có đi có lại (specific & diffuse reciprocity), như việc Iran chỉ giảm cam kết sau khi Mỹ rút JCPOA.",
+         "evidence": "Chủ nghĩa tân tự do: tuân thủ có điều kiện dựa trên có đi có lại cụ thể hoặc lan tỏa (Robert Keohane năm 1986; Iran chỉ giảm cam kết sau khi Mỹ rút JCPOA)"},
+        {"q": "Bốn điều kiện giúp tuân thủ dễ dàng (khi so sánh Nghị định thư Montreal và Kyoto) bao gồm yếu tố nào sau đây?",
+         "options": ["Có giải pháp thay thế chi phí hợp lí và bên trả giá cũng là bên hưởng lợi", "Có thật nhiều chủ thể phải thay đổi hành vi cùng lúc", "Không cần đồng thuận nhận thức về nguyên nhân và hậu quả", "Cấm hoàn toàn gia hạn thời gian chuyển tiếp cho nước đang phát triển"],
+         "answer": 0,
+         "why": "Montreal thành công nhờ có đồng thuận nhận thức, ít chủ thể phải thay đổi, có chất thay thế hợp lí và bên trả giá cũng hưởng lợi.",
+         "evidence": "Tuân thủ thuận lợi khi có đồng thuận nhận thức về nguyên nhân và hậu quả, ít chủ thể phải thay đổi, có giải pháp thay thế chi phí hợp lí, và bên trả giá cũng là bên hưởng lợi."}
+      ],
+      "timeline": [
+        {"year": 1883, "label": "Công ước Paris (WIPO)", "event": "Khởi đầu hài hòa hóa sở hữu công nghiệp quốc tế nhưng thiếu cơ chế cưỡng chế thương mại.", "evidence": "khởi đầu từ Công ước Paris năm 1883 (176 thành viên) và Công ước Berne năm 1886 (168 thành viên)"},
+        {"year": 1994, "label": "Hiệp định TRIPS (WTO)", "event": "Gắn quyền SHTT vào cơ chế trả đũa thương mại chéo của WTO.", "evidence": "gắn SHTT vào thương mại thông qua Hiệp định TRIPS (năm 1994) thuộc WTO với cơ chế trả đũa thương mại chéo"},
+        {"year": 2001, "label": "Tuyên bố Doha về Sức khỏe", "event": "Tái khẳng định quyền ưu tiên y tế công cộng và linh hoạt cấp phép bắt buộc trong TRIPS.", "evidence": "Tuyên bố Doha về TRIPS và Sức khỏe cộng đồng (năm 2001), Quỹ Bằng sáng chế thuốc (MPP từ năm 2010)"},
+        {"year": 2013, "label": "Án lệ Novartis & Marrakesh", "event": "Tòa tối cao Ấn Độ bác đơn sáng chế Glivec; WIPO thông qua Hiệp ước Marrakesh cho người khiếm thị.", "evidence": "vụ Novartis v. Union of India (năm 2013) bác đơn xin cấp bằng sáng chế cho thuốc trị ung thư Glivec"},
+        {"year": 2014, "label": "Trung Quốc đạt 837.817 đơn", "event": "Tổng số đơn sáng chế tại Trung Quốc vượt Mỹ (837.817 so với 509.521 đơn), tạo bước ngoặt lợi ích thực thi.", "evidence": "đến năm 2014 tổng số đơn sáng chế tại Trung Quốc đạt 837.817 đơn (tăng gấp 10 lần sau một thập kỉ và vượt xa mức 509.521 đơn của Mỹ)"},
+        {"year": 2022, "label": "Miễn trừ vắc xin COVID-19", "event": "WTO thông qua quyết định miễn trừ hạn chế TRIPS cho vắc xin COVID-19 tại MC12.", "evidence": "và quyết định miễn trừ TRIPS cho vắc xin COVID-19 tại MC12 (năm 2022)."}
+      ],
+      "numbers": [
+        {"value": "837.817 đơn", "meaning": "Số đơn sáng chế tại Trung Quốc năm 2014 (tăng gấp 10 lần sau một thập kỉ, vượt Mỹ).", "evidence": "đến năm 2014 tổng số đơn sáng chế tại Trung Quốc đạt 837.817 đơn (tăng gấp 10 lần sau một thập kỉ và vượt xa mức 509.521 đơn của Mỹ)"},
+        {"value": "509.521 đơn", "meaning": "Số đơn sáng chế của Mỹ năm 2014 (thấp hơn Trung Quốc cùng năm).", "evidence": "và vượt xa mức 509.521 đơn của Mỹ"},
+        {"value": "75%", "meaning": "Tỉ lệ hơn 75% đơn sáng chế tại Ấn Độ thuộc về chủ thể nước ngoài — nguồn gốc bất đối xứng chi phí.", "evidence": "nước đang phát triển gánh ngay chi phí thuốc đắt và phí bản quyền cao trong khi hơn 75% đơn sáng chế tại Ấn Độ thuộc về chủ thể nước ngoài"}
+      ]
+    },
+    "q13": {
+      "quiz": [
+        {"q": "Vì sao chủ quyền quốc gia được ví như 'nền tảng thực thi' không thể thiếu của quản trị toàn cầu?",
+         "options": ["Nhà nước là chủ thể duy nhất kí điều ước và nắm quyền cưỡng chế hợp pháp trong lãnh thổ để nội luật hóa", "Nhà nước luôn có ngân sách lớn hơn mọi công ti đa quốc gia", "Chủ quyền ngăn cấm mọi hợp tác quốc tế song phương", "Quốc gia không bao giờ chịu áp lực bầu cử nội bộ"],
+         "answer": 0,
+         "why": "Cam kết khí hậu (NDC) hay thuế quan WTO chỉ có hiệu lực thực tế khi nhà nước nội luật hóa và thực thi.",
+         "evidence": "Nhà nước là chủ thể duy nhất kí được điều ước quốc tế và nắm quyền cưỡng chế hợp pháp trong lãnh thổ để nội luật hóa, cấp ngân sách và vận hành bộ máy thực thi."},
+        {"q": "Tiến trình từ Công ước Viên (1985) đến Nghị định thư Montreal (1987) minh họa cho mặt thuận lợi nào của chủ quyền?",
+         "options": ["Tính chính danh cao từ sự tự nguyện đồng ý theo từng bước giúp đạt 198 bên tham gia", "Khả năng ép buộc đơn phương của một cường quốc duy nhất", "Việc xóa bỏ hoàn toàn ranh giới chủ quyền quốc gia", "Quyền rút lui khỏi cam kết mà không cần lí do"],
+         "answer": 0,
+         "why": "Nghĩa vụ gắn với sự đồng ý tự nguyện theo từng bước tạo tính chính danh cao và tỉ lệ tuân thủ vượt trội.",
+         "evidence": "Tiến trình đi từng bước từ Công ước Viên (năm 1985) lên Nghị định thư Montreal (năm 1987) về bảo vệ tầng ozone đạt 198 bên tham gia và tỉ lệ tuân thủ rất cao."},
+        {"q": "Ví dụ nào trong năm 2025 cho thấy 'quyền rút lui' từ chủ quyền gây trở ngại cho quản trị toàn cầu?",
+         "options": ["Ba Lan, Phần Lan và ba nước Baltic thông báo rút khỏi Công ước Ottawa cấm mìn sát thương", "198 nước cùng rút khỏi Nghị định thư Montreal", "Ấn Độ rút khỏi Công ước Viên năm 1963", "Tất cả thành viên EU rút khỏi WTO"],
+         "answer": 0,
+         "why": "Năm 2025 năm nước châu Âu thông báo rút khỏi Công ước Ottawa vì lí do an ninh, tương tự Mỹ rút JCPOA năm 2018.",
+         "evidence": "Mỹ rút khỏi JCPOA (năm 2018) không chịu chế tài; Ba Lan, Phần Lan và ba nước Baltic thông báo rút khỏi Công ước Ottawa cấm mìn sát thương (năm 2025) vì lí do an ninh."},
+        {"q": "Thomas Weiss tóm tắt nghịch lí giới hạn lãnh thổ của chủ quyền bằng câu nói nào?",
+         "options": ["'Mọi thứ được toàn cầu hóa, trừ chính trị'", "'Thế giới phẳng nhưng luật pháp đứng yên'", "'Chủ quyền là ảo ảnh thời đại số'", "'Kinh tế là hạ tầng, chính trị là ngẫu nhiên'"],
+         "answer": 0,
+         "why": "Vấn đề toàn cầu vượt biên giới tức thời nhưng bầu cử, thuế và quyền cưỡng chế vẫn đóng khung ở cấp quốc gia.",
+         "evidence": "Thomas Weiss gọi đây là nghịch lí \"mọi thứ được toàn cầu hóa, trừ chính trị\", trực tiếp tạo ra độ lệch tốc độ giữa toàn cầu hóa và quản trị."},
+        {"q": "Xu hướng 'chủ quyền gắn với trách nhiệm' (sovereignty as responsibility) gắn với khái niệm nào?",
+         "options": ["Trách nhiệm Bảo vệ (R2P) nhấn mạnh trách nhiệm trước hết của nhà nước bảo vệ người dân trước tội ác diệt chủng", "Quyền phủ quyết vô điều kiện tại mọi diễn đàn quốc tế", "Chủ nghĩa dân tộc vắc xin trong đại dịch", "Việc bãi bỏ toàn bộ điều ước nhân quyền"],
+         "answer": 0,
+         "why": "R2P chuyển hóa chủ quyền từ đặc quyền miễn trừ thành trách nhiệm bảo vệ dân cư.",
+         "evidence": "Khái niệm Trách nhiệm Bảo vệ (R2P) nhấn mạnh trách nhiệm trước hết của nhà nước có chủ quyền trong việc bảo vệ người dân trước tội ác diệt chủng và tội ác chiến tranh."}
+      ],
+      "timeline": [
+        {"year": 1985, "label": "Công ước Viên (Ozone)", "event": "Công ước khung tạo đồng thuận ban đầu về bảo vệ tầng ozone trên cơ sở tự nguyện.", "evidence": "Tiến trình đi từng bước từ Công ước Viên (năm 1985) lên Nghị định thư Montreal (năm 1987)"},
+        {"year": 1987, "label": "Nghị định thư Montreal", "event": "Nâng cấp từ công ước khung lên nghĩa vụ cụ thể, đạt 198 bên tham gia và tuân thủ rất cao.", "evidence": "lên Nghị định thư Montreal (năm 1987) về bảo vệ tầng ozone đạt 198 bên tham gia và tỉ lệ tuân thủ rất cao."},
+        {"year": 2018, "label": "Mỹ rút khỏi JCPOA", "event": "Minh họa quyền rút lui bất đối xứng của cường quốc khi không chịu chế tài trực tiếp.", "evidence": "Mỹ rút khỏi JCPOA (năm 2018) không chịu chế tài;"},
+        {"year": 2025, "label": "Rút khỏi Công ước Ottawa", "event": "Ba Lan, Phần Lan và ba nước Baltic thông báo rút khỏi Công ước cấm mìn sát thương vì lí do an ninh.", "evidence": "Ba Lan, Phần Lan và ba nước Baltic thông báo rút khỏi Công ước Ottawa cấm mìn sát thương (năm 2025) vì lí do an ninh."}
+      ],
+      "numbers": [
+        {"value": "198 bên", "meaning": "Số bên tham gia Nghị định thư Montreal (1987) nhờ thiết kế đi từng bước tôn trọng chủ quyền.", "evidence": "Nghị định thư Montreal (năm 1987) về bảo vệ tầng ozone đạt 198 bên tham gia và tỉ lệ tuân thủ rất cao."}
+      ]
+    },
+    "q14": {
+      "quiz": [
+        {"q": "Mô hình 'Trò chơi hai cấp độ' (two-level game) của Robert Putnam giải thích trục cạnh tranh nào trong đại dịch COVID-19?",
+         "options": ["Chính trị nội bộ thắng khuyến nghị quốc tế (như đóng biên giới trái khuyến nghị ban đầu của WHO)", "Cạnh tranh giữa hai tổ chức WTO và WIPO", "Xung đột giữa hai vòng đàm phán Fish 1 và Fish 2", "Mâu thuẫn giữa Liên minh Điện báo và Liên minh Bưu chính"],
+         "answer": 0,
+         "why": "Lãnh đạo phải mặc cả đồng thời ở bàn cờ trong nước và quốc tế, và áp lực cử tri nội bộ thường lấn át cam kết toàn cầu.",
+         "evidence": "(1) Trò chơi hai cấp độ (two-level game của Robert Putnam): chính trị trong nước thắng khuyến nghị quốc tế (đóng biên giới trái khuyến nghị ban đầu của WHO)"},
+        {"q": "Hành vi 'quốc gia tôi trước' (tích trữ vắc xin) trong bài toán hành động tập thể tự phản tác dụng qua cơ chế nào?",
+         "options": ["Khu vực chưa tiêm sinh biến thể mới có khả năng né miễn dịch quay lại tấn công chính nước tích trữ", "Làm giảm ngay số lượng liều vắc xin sản xuất toàn cầu xuống bằng 0", "Buộc WHO tự giải thể ngay lập tức", "Xóa bỏ toàn bộ quyền sở hữu trí tuệ trên thế giới"],
+         "answer": 0,
+         "why": "Vòng phản hồi dịch tễ (Delta, Omicron) khiến tính toán cục bộ của từng nước tạo kết quả tệ hơn cho tất cả.",
+         "evidence": "mỗi nước tích trữ vắc xin là hợp lí xét riêng lẻ nhưng khiến khu vực chưa tiêm sinh biến thể mới quay lại tấn công chính nước tích trữ (\"quốc gia tôi trước\" tạo kết quả tệ hơn cho tất cả)"},
+        {"q": "Một trong ba thuận lợi của sự khác biệt lợi ích giữa các quốc gia là gì?",
+         "options": ["Buộc các bên thiết kế cơ chế linh hoạt phân biệt nghĩa vụ sát năng lực như NDC trong Hiệp định Paris 2015", "Xóa bỏ hoàn toàn hiện tượng ăn theo (free-riding)", "Bảo đảm mọi thỏa thuận luôn đạt mức ràng buộc cao nhất", "Ngăn chặn hoàn toàn lựa chọn diễn đàn (forum shopping)"],
+         "answer": 0,
+         "why": "Khác biệt lợi ích thúc đẩy sáng tạo cơ chế linh hoạt (như NDC) và tạo động lực cho nước có lợi ích lớn dẫn dắt.",
+         "evidence": "Khác biệt lợi ích buộc các bên thương lượng cơ chế linh hoạt và phân biệt nghĩa vụ theo năng lực, giúp cam kết khả thi hơn áp đặt cào bằng."},
+        {"q": "Khi đánh giá quản trị toàn cầu 'phục vụ ai', hai trường phái lí thuyết nào đối chiếu nhau theo tiêu chí?",
+         "options": ["Chủ nghĩa tự do (xét tổng lượng hàng hóa công) và chủ nghĩa hiện thực / lí thuyết phê phán (xét công bằng phân phối)", "Chủ nghĩa trọng thương và thuyết vị trí địa lí", "Thuyết trò chơi và thuyết hành vi tiêu dùng", "Chủ nghĩa chức năng và chủ nghĩa khu vực mới"],
+         "answer": 0,
+         "why": "Chủ nghĩa tự do có lí khi xét tổng lượng hàng hóa công tạo ra; hiện thực và phê phán thuyết phục hơn khi xét công bằng phân phối.",
+         "evidence": "nếu xét tổng lượng hàng hóa công tạo ra (dữ liệu gen chia sẻ mở, vắc xin ra đời dưới 1 năm, COVAX hỗ trợ nước nghèo), cách nhìn của chủ nghĩa tự do có lí; nếu xét sự công bằng phân phối"},
+        {"q": "Ngay cả khi tăng cường cơ chế cưỡng chế mạnh, hệ quả nào của cạnh tranh lợi ích vẫn tồn tại?",
+         "options": ["Xung đột phân phối và một phần khoảng trống chính danh", "Tình trạng thiếu hoàn toàn dữ liệu khoa học", "Việc ngừng hoạt động của Liên minh Bưu chính 1874", "Sự biến mất của nhà nước có chủ quyền"],
+         "answer": 0,
+         "why": "Xung đột phân phối bắt nguồn từ chênh lệch năng lực kinh tế và công nghệ chứ không chỉ do luật lỏng lẻo.",
+         "evidence": "Xung đột phân phối và một phần khoảng trống chính danh vẫn tồn tại. Lí do là xung đột phân phối bắt nguồn từ chênh lệch năng lực kinh tế, công nghệ và tài chính giữa các nước"}
+      ]
+    },
+    "q15": {
+      "quiz": [
+        {"q": "Trong ba yếu tố cấu trúc (lợi ích, quyền lực, nguồn lực), yếu tố nào tác động trực tiếp mạnh nhất tới khoảng trống chính sách và tuân thủ?",
+         "options": ["Khác biệt về lợi ích", "Khác biệt về ngôn ngữ ngoại giao", "Khác biệt về múi giờ địa lí", "Khác biệt về số lượng cơ quan truyền thông"],
+         "answer": 0,
+         "why": "Khác biệt lợi ích kéo thỏa thuận về mẫu số chung nhỏ nhất và kích thích tâm lí ăn theo khi bên trả giá khác bên hưởng lợi.",
+         "evidence": "Lợi ích (tác động mạnh tới chính sách, tuân thủ); Quyền lực (tác động mạnh tới nhận thức, chuẩn mực, thể chế, tuân thủ); Nguồn lực (tác động mạnh tới thể chế, nhận thức, tuân thủ)."},
+        {"q": "Cặp ví dụ nào minh họa đối chiếu mặt tiêu cực và tích cực của 'khác biệt về quyền lực'?",
+         "options": ["Mỹ rút JCPOA (2018) đối chiếu Thỏa thuận khí hậu Mỹ – Trung (2014)", "Liên minh Điện báo (1865) đối chiếu Liên minh Bưu chính (1874)", "Công ước Paris (1883) đối chiếu Công ước Berne (1886)", "Vụ LaGrand (2001) đối chiếu vụ Avena (2004)"],
+         "answer": 0,
+         "why": "Khi bất đồng, nước lớn rút lui không bị phạt (JCPOA); khi cường quốc chủ chốt đồng thuận, họ mở đường cho Hiệp định Paris 2015.",
+         "evidence": "Tiêu cực: Mỹ rút JCPOA (năm 2018) không bị chế tài; Mỹ, Nga, Trung Quốc đứng ngoài Công ước Ottawa và Tòa án Hình sự quốc tế (ICC); vận động hành lang dầu mỏ Mỹ phủ nhận khoa học khí hậu."},
+        {"q": "Gói tài chính khí hậu khoảng 6 tỉ EUR mỗi năm của Đức minh họa cho cơ chế cộng hưởng nào?",
+         "options": ["Nguồn lực tài chính chuyển hóa thành quyền lực định hình chuẩn mực thương mại xanh (như chuẩn RFNBO của EU)", "Nguồn lực hoàn toàn tách rời khỏi quyền lực và chuẩn mực", "Nước giàu mất hết quyền lực khi tài trợ nước nghèo", "Công nghệ xanh tự động xóa bỏ mọi bất bình đẳng Bắc – Nam"],
+         "answer": 0,
+         "why": "Tài trợ giúp chuyển đổi xanh nhưng đi kèm tiêu chuẩn kỹ thuật xanh cao giúp EU định hình luật chơi toàn cầu.",
+         "evidence": "Nguồn lực tài chính và khoa học chuyển hóa thành quyền lực định hình nhận thức và chuẩn mực (như tài chính khí hậu Đức gắn tiêu chuẩn nhiên liệu tái tạo có nguồn gốc phi sinh học RFNBO của EU)"},
+        {"q": "Lời hứa của nhóm G8 năm 2005 dành cho châu Phi cho thấy khoảng trống nguồn lực thể hiện như thế nào?",
+         "options": ["Hứa 25 tỉ USD nhưng sau 2 năm mới giải ngân khoảng 4 tỉ USD", "Giải ngân vượt gấp đôi cam kết chỉ sau 6 tháng", "Chuyển toàn bộ ngân sách sang Liên minh Bưu chính thế giới", "Áp đặt cơ chế hoàn trả gấp 3 lần trong vòng 1 năm"],
+         "answer": 0,
+         "why": "Khoảng cách giữa cam kết tài chính trên hội nghị thượng đỉnh và giải ngân thực tế làm hàng hóa công thiếu hụt kinh phí.",
+         "evidence": "Nhóm G8 hứa 25 tỉ USD cho châu Phi (năm 2005) nhưng 2 năm sau mới giải ngân khoảng 4 tỉ USD; COVAX thiếu tiền và vắc xin."},
+        {"q": "Theo Câu 15, giải pháp tổng thể nào giúp thu hẹp 5 khoảng trống quản trị toàn cầu?",
+         "options": ["Thiết kế linh hoạt phân tầng nghĩa vụ theo CBDR, tách hỗ trợ năng lực khỏi áp đặt cực đoan và cải cách đại diện", "Loại bỏ hoàn toàn sự tham gia của nước đang phát triển để tăng tốc độ", "Chỉ sử dụng luật mềm không có giám sát tuân thủ", "Chuyển toàn bộ quyền quyết định cho một nhóm nhỏ cường quốc"],
+         "answer": 0,
+         "why": "Cần kết hợp thiết kế hấp dẫn để cường quốc ở lại với hỗ trợ năng lực thực chất và cải thiện đại diện cho nước đang phát triển.",
+         "evidence": "thiết kế chính sách linh hoạt, đi từng bước và phân tầng nghĩa vụ theo nguyên tắc trách nhiệm chung nhưng có phân biệt (CBDR); tách bạch tài trợ nâng cao năng lực thực thi khỏi áp đặt điều kiện chính trị cực đoan"}
+      ],
+      "timeline": [
+        {"year": 1987, "label": "Nghị định thư Montreal", "event": "Thành công nhờ có chất thay thế, bên trả giá cũng hưởng lợi và gia hạn 10 năm cho nước đang phát triển.", "evidence": "Nghị định thư Montreal (năm 1987) thành công vì có chất thay thế, nước trả giá cũng hưởng lợi và cho nước đang phát triển gia hạn 10 năm"},
+        {"year": 1997, "label": "Nghị định thư Kyoto", "event": "Tuân thủ thấp vì chỉ ràng buộc nước phát triển và Mỹ không phê chuẩn.", "evidence": "Nghị định thư Kyoto (năm 1997) tuân thủ thấp vì chỉ ràng buộc nước phát triển, Mỹ không phê chuẩn."},
+        {"year": 2005, "label": "Cam kết G8 cho châu Phi", "event": "G8 hứa 25 tỉ USD cho châu Phi nhưng hai năm sau mới giải ngân khoảng 4 tỉ USD.", "evidence": "Nhóm G8 hứa 25 tỉ USD cho châu Phi (năm 2005) nhưng 2 năm sau mới giải ngân khoảng 4 tỉ USD"},
+        {"year": 2014, "label": "Thỏa thuận Mỹ – Trung", "event": "Thỏa thuận khí hậu Mỹ – Trung năm 2014 tạo lực đẩy chính trị mở đường cho Hiệp định Paris 2015.", "evidence": "Thỏa thuận khí hậu Mỹ - Trung năm 2014 mở đường cho Hiệp định Paris năm 2015."}
+      ],
+      "numbers": [
+        {"value": "25 tỉ USD", "meaning": "Cam kết viện trợ của G8 cho châu Phi năm 2005 (nhưng 2 năm sau mới giải ngân ~4 tỉ USD).", "evidence": "Nhóm G8 hứa 25 tỉ USD cho châu Phi (năm 2005) nhưng 2 năm sau mới giải ngân khoảng 4 tỉ USD"},
+        {"value": "6 tỉ EUR", "meaning": "Mức tài chính khí hậu hằng năm Đức cam kết (qua IKI, KfW, GIZ) đi kèm tiêu chuẩn xanh cao.", "evidence": "Đức cam kết khoảng 6 tỉ EUR mỗi năm tài chính khí hậu (qua IKI, KfW, GIZ), nhưng kèm điều kiện tiêu chuẩn xanh cao"}
+      ]
+    }
+  },
+  "match_pairs": [
+    {"title": "Bài toán hành động tập thể & Thiết kế chính sách (Câu 10)", "pairs": [
+      {"left": "Hàng hóa công (ngọn hải đăng)", "right": "Huy động đóng góp và chia sẻ chi phí", "evidence": "Hàng hóa công (như ngọn hải đăng: không ai muốn trả tiền) đòi hỏi huy động đóng góp và chia sẻ chi phí;"},
+      {"left": "Tài nguyên chung (đàn cá ngoài khơi)", "right": "Đặt hạn mức và giám sát sản lượng", "evidence": "Tài nguyên chung (common-pool resources, CPR, như đàn cá ngoài khơi: dùng đến cạn) đòi hỏi đặt hạn mức và giám sát sản lượng;"},
+      {"left": "Bài toán phối hợp", "right": "Chọn và công bố một chuẩn thống nhất", "evidence": "Bài toán phối hợp (như quy tắc tránh va chạm) cần chọn và công bố một chuẩn thống nhất."},
+      {"left": "Điều khoản hoàng hôn Điều 12 Fish 1", "right": "Tự chấm dứt hiệu lực sau 15/9/2029 nếu thiếu Fish 2", "evidence": "nếu trong 4 năm từ khi Fish 1 có hiệu lực (hạn chót ngày 15 tháng 9 năm 2029) mà không thông qua được Fish 2, toàn bộ Fish 1 sẽ tự chấm dứt hiệu lực"}
+    ]},
+    {"title": "Cơ chế & Giải pháp quanh khủng hoảng WTO (Câu 11 & 12)", "pairs": [
+      {"left": "Đồng thuận dương (Điều 2.4 & 17.2 DSU)", "right": "Nguyên nhân Mỹ chặn được bổ nhiệm thẩm phán AB", "evidence": "độ vênh thiết kế thể chế (phán quyết theo đồng thuận nghịch nhưng bổ nhiệm thẩm phán AB tại Điều 2.4 và 17.2 DSU lại cần đồng thuận dương)"},
+      {"left": "MPIA (Điều 25 DSU)", "right": "Trọng tài phúc thẩm tạm thời 61–62 thành viên", "evidence": "Thỏa thuận Trọng tài phúc thẩm tạm thời đa bên (MPIA theo Điều 25 Quy tắc và Thủ tục Giải quyết tranh chấp DSU, đạt 61-62 thành viên tính đến tháng 3 năm 2026"},
+      {"left": "Án lệ Novartis v. Union of India (2013)", "right": "Chống tái xanh hóa bằng sáng chế bằng Mục 3(d)", "evidence": "vụ Novartis v. Union of India (năm 2013) bác đơn xin cấp bằng sáng chế cho thuốc trị ung thư Glivec nhằm ngăn chặn chiến thuật \"tái xanh hóa bằng sáng chế\""},
+      {"left": "Hiệp ước Marrakesh (2013)", "right": "Ngoại lệ bản quyền bắt buộc cho người khiếm thị", "evidence": "Hiệp ước Marrakesh (năm 2013) tích hợp phép thử ba bước TRIPS để tạo ngoại lệ bản quyền bắt buộc cho người khiếm thị"}
+    ]},
+    {"title": "Ba yếu tố cấu trúc & 5 khoảng trống (Câu 13–15)", "pairs": [
+      {"left": "Trò chơi hai cấp độ (Putnam)", "right": "Chính trị nội bộ thắng khuyến nghị quốc tế", "evidence": "Trò chơi hai cấp độ (two-level game của Robert Putnam): chính trị trong nước thắng khuyến nghị quốc tế"},
+      {"left": "Gộp chủ quyền (pooled sovereignty)", "right": "Tự nguyện chia sẻ quyền quyết định để tăng năng lực", "evidence": "Không hẳn là mất chủ quyền mà là \"tự nguyện chia sẻ hoặc gộp chủ quyền\" (pooled sovereignty)"},
+      {"left": "Khác biệt về lợi ích", "right": "Gây mẫu số chung nhỏ nhất và tâm lí ăn theo", "evidence": "Kéo thỏa thuận về \"mẫu số chung nhỏ nhất\", nghĩa vụ và tham vọng thấp, kích thích tâm lí ăn theo (free-riding)"},
+      {"left": "Khác biệt về nguồn lực", "right": "Hứa 25 tỉ USD nhưng giải ngân chậm, lệ thuộc tài trợ", "evidence": "Nhóm G8 hứa 25 tỉ USD cho châu Phi (năm 2005) nhưng 2 năm sau mới giải ngân khoảng 4 tỉ USD; COVAX thiếu tiền và vắc xin."}
+    ]}
+  ]
+}

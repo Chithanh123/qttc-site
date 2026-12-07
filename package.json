@@ -1,0 +1,21 @@
+{
+  "name": "qttc-site",
+  "version": "1.0.0",
+  "description": "Trang ôn tập vấn đáp tương tác học phần Quản trị Toàn cầu (IR.032.03) — xác thực bằng mã mời V3/V4 và quản trị cấp mã",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/api.test.js",
+    "reset-admin": "node server.js reset-admin"
+  },
+  "keywords": [
+    "qttc",
+    "global-governance",
+    "study-guide",
+    "nodejs"
+  ]
+}

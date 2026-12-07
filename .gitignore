@@ -1,0 +1,14 @@
+# Runtime state, admin password hashes, invite codes, active sessions
+data/
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+node_modules/

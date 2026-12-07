@@ -1,0 +1,112 @@
+{
+  "version": "v3",
+  "questions": {
+    "q8": {
+      "quiz": [
+        {"q": "Theo tài liệu, bế tắc nhiều thập kỉ trong việc định nghĩa 'khủng bố' tại Liên hợp quốc bắt nguồn chủ yếu từ đâu?",
+         "options": ["Các quốc gia cố tình chính trị hóa khái niệm để bảo vệ độc quyền vũ lực và lợi ích chiến lược", "Thiếu hoàn toàn dữ liệu và nghiên cứu khoa học về khủng bố", "Sự khác biệt ngôn ngữ giữa các văn bản pháp lí", "Việc LHQ chưa từng thành lập ủy ban pháp lí nào"],
+         "answer": 0,
+         "why": "Khoảng trống nhận thức ở đây là do chính trị hóa khái niệm, chứ không phải do thiếu dữ liệu kĩ thuật.",
+         "evidence": "để bảo vệ độc quyền vũ lực và lợi ích chiến lược, chứ không phải do thiếu dữ liệu kĩ thuật."},
+        {"q": "Dự thảo Công ước Toàn diện về Chống khủng bố quốc tế (CCIT) được đàm phán từ năm nào và hiện ra sao?",
+         "options": ["Từ năm 1996 và tiếp tục bế tắc tại Ủy ban 6 (Pháp lí) của Đại hội đồng LHQ", "Từ năm 1937 và đã được thông qua năm 2004", "Từ năm 2004 và có hiệu lực từ năm 2023", "Từ năm 2023 và đã có 19 nước phê chuẩn"],
+         "answer": 0,
+         "why": "CCIT đàm phán từ năm 1996 đến nay, tiếp tục bế tắc tại Ủy ban 6 (Pháp lí) và Phiên Thảo luận chung giai đoạn 2025-2026.",
+         "evidence": "đàm phán từ năm 1996 đến nay, tiếp tục bế tắc tại Ủy ban 6 (Pháp lí) của Đại hội đồng Liên hợp quốc"},
+        {"q": "Cộng đồng quốc tế mới chỉ thông qua được bao nhiêu công ước chuyên ngành cấm từng hành vi khủng bố riêng lẻ?",
+         "options": ["19 công ước chuyên ngành", "5 công ước chuyên ngành", "45 công ước chuyên ngành", "Hơn 100 công ước chuyên ngành"],
+         "answer": 0,
+         "why": "Các nước mới thông qua được 19 công ước chuyên ngành (không tặc, bắt con tin, tài trợ khủng bố) thay cho một định nghĩa chung.",
+         "evidence": "các nước mới chỉ thông qua được **19 công ước chuyên ngành** cấm từng hành vi riêng lẻ"},
+        {"q": "Lập trường của nhóm nước đang phát triển và Tổ chức Hợp tác Hồi giáo (OIC) trong đàm phán định nghĩa khủng bố là gì?",
+         "options": ["Loại trừ phong trào giành quyền tự quyết và đưa khủng bố nhà nước vào phạm vi điều chỉnh", "Gói gọn định nghĩa vào chủ thể phi nhà nước và loại trừ quân đội chính quy", "Ủng hộ định nghĩa rộng và mơ hồ trong luật nội địa", "Từ chối mọi công ước chống khủng bố"],
+         "answer": 0,
+         "why": "Nhóm này bảo vệ chính nghĩa đấu tranh giải phóng dân tộc (đặc biệt vấn đề Palestine) và kiềm chế can thiệp vũ trang của nước lớn.",
+         "evidence": "Loại trừ phong trào giành quyền tự quyết khỏi khái niệm khủng bố;"},
+        {"q": "Nhóm chủ thể nào gói gọn định nghĩa khủng bố vào chủ thể phi nhà nước (NSA) và loại trừ lực lượng vũ trang chính quy?",
+         "options": ["Cường quốc (Mỹ, phương Tây, Nga, Trung Quốc) và đồng minh", "Nhóm nước đang phát triển và OIC", "Các INGO nhân quyền", "Liên hợp quốc (UNOCT)"],
+         "answer": 0,
+         "why": "Cường quốc muốn giữ quyền tự chủ tác chiến quân sự, tránh cáo buộc khủng bố nhà nước và hợp thức hóa biện pháp an ninh ngoại lệ.",
+         "evidence": "Gói gọn định nghĩa vào chủ thể phi nhà nước (NSA), loại trừ lực lượng vũ trang chính quy."},
+        {"q": "Vì sao cùng là 'khoảng trống nhận thức' nhưng biến đổi khí hậu hội tụ được tri thức còn định nghĩa khủng bố thì không?",
+         "options": ["Vì khí hậu là hiện tượng vật lí đo lường được, còn khủng bố là khái niệm chính trị phân định tính chính danh của bạo lực", "Vì IPCC có ngân sách lớn hơn Ủy ban 6", "Vì chưa có nhà khoa học nào nghiên cứu khủng bố", "Vì khí hậu không liên quan tới chủ quyền quốc gia"],
+         "answer": 0,
+         "why": "Báo cáo IPCC 2007 tạo hội tụ tri thức về hiện tượng vật lí; khủng bố đụng trực diện vào chủ quyền an ninh nên tranh chấp là tranh chấp quyền lực diễn ngôn.",
+         "evidence": "là hiện tượng vật lí có thể đo lường khách quan (nồng độ khí nhà kính, nhiệt độ toàn cầu) nên báo cáo IPCC năm 2007 tạo được sự hội tụ tri thức"}
+      ],
+      "timeline": [
+        {"year": 1937, "label": "Hội Quốc Liên", "event": "Nỗ lực định nghĩa khủng bố cấp quốc tế bắt đầu từ Hội Quốc Liên năm 1937.", "evidence": "Từ Hội Quốc Liên (năm 1937) tới"},
+        {"year": 1996, "label": "Đàm phán CCIT", "event": "Dự thảo Công ước Toàn diện về Chống khủng bố quốc tế bắt đầu được đàm phán.", "evidence": "đàm phán từ năm 1996 đến nay, tiếp tục bế tắc tại Ủy ban 6"},
+        {"year": 2004, "label": "Ban Công tác Cấp cao LHQ", "event": "Ban Công tác Cấp cao LHQ khái quát mặt hành vi của khủng bố: bạo lực có chủ đích nhắm vào dân thường.", "evidence": "Dù Ban Công tác Cấp cao Liên hợp quốc (năm 2004) đã khái quát rõ mặt hành vi"},
+        {"year": 2023, "label": "Xung đột Israel – Hamas", "event": "Xung đột Israel - Hamas làm phân cực tại Ủy ban 6 (Pháp lí) Đại hội đồng LHQ tăng cao.", "evidence": "xung đột Israel - Hamas từ năm 2023 làm phân cực tại Ủy ban 6"}
+      ],
+      "numbers": [
+        {"value": "19 công ước", "meaning": "Số công ước chuyên ngành cấm từng hành vi khủng bố riêng lẻ đã được thông qua.", "evidence": "các nước mới chỉ thông qua được **19 công ước chuyên ngành** cấm từng hành vi riêng lẻ"}
+      ]
+    },
+    "q9": {
+      "quiz": [
+        {"q": "Theo Martha Finnemore và Kathryn Sikkink (1998), chuẩn mực quốc tế là gì?",
+         "options": ["Tiêu chuẩn về hành vi phù hợp đối với các chủ thể mang một bản sắc nhất định", "Quy tắc pháp lí ràng buộc do tòa án quốc tế cưỡng chế", "Lợi ích quốc gia do các cường quốc mặc cả với nhau", "Tập hợp các điều ước thương mại đa phương"],
+         "answer": 0,
+         "why": "Chuẩn mực gắn hai yếu tố: tính liên chủ thể (được cộng đồng cùng công nhận) và sự đánh giá đạo đức đi kèm (oughtness).",
+         "evidence": "tiêu chuẩn về hành vi phù hợp đối với các chủ thể mang một bản sắc nhất định"},
+        {"q": "Theo Finnemore và Sikkink, điểm bùng phát (tipping point) của một chuẩn mực cần những điều kiện nào?",
+         "options": ["Khoảng 1/3 số quốc gia ủng hộ và có sự tham gia của các quốc gia chủ chốt", "Sự chấp thuận của cả năm nước thường trực HĐBA", "Trên 90% số quốc gia phê chuẩn điều ước", "Phán quyết của Tòa án Công lí quốc tế"],
+         "answer": 0,
+         "why": "Hai điều kiện đồng thời: khối lượng tới hạn (khoảng 1/3) và sự tham gia của các quốc gia chủ chốt (critical states).",
+         "evidence": "vượt điểm bùng phát (*tipping point*) khi đạt khoảng 1/3 số quốc gia và có sự tham gia của các quốc gia chủ chốt"},
+        {"q": "Ba tầng xã hội hóa tiếp nhận chuẩn mực theo Alastair Iain Johnston (2001), theo thứ tự, là gì?",
+         "options": ["Sao chép → Ảnh hưởng xã hội → Thuyết phục", "Khởi đầu → Lan tỏa → Nội tại hóa", "Cưỡng chế → Khuyến khích → Thuyết phục", "Mô phỏng → Cưỡng chế → Nội tại hóa"],
+         "answer": 0,
+         "why": "Sao chép (bắt chước bề mặt) → Ảnh hưởng xã hội (điều chỉnh vì danh tiếng) → Thuyết phục (thay đổi niềm tin từ bên trong).",
+         "evidence": "Tầng sao chép (*mimicking*) là bắt chước bề mặt để giảm bất định; tầng ảnh hưởng xã hội (*social influence*)"},
+        {"q": "Đến cuối năm 2025, số quốc gia xóa bỏ hoàn toàn án tử hình cho mọi tội danh và số quốc gia bãi bỏ trên luật định hoặc thực tế lần lượt là bao nhiêu?",
+         "options": ["113 quốc gia và 145 quốc gia", "92 quốc gia và 113 quốc gia", "145 quốc gia và 193 quốc gia", "50 quốc gia và 92 quốc gia"],
+         "answer": 0,
+         "why": "113 nước xóa bỏ hoàn toàn; 145 nước trên luật định hoặc thực tế (hơn 2/3 thành viên UN); khoảng 50 nước duy trì.",
+         "evidence": "có **113 quốc gia** xóa bỏ hoàn toàn án tử hình cho mọi tội danh (**145 quốc gia** trên luật định hoặc thực tế"},
+        {"q": "Án lệ Soering v. United Kingdom (năm 1989) gắn với cơ chế liên kết xuyên biên giới nào?",
+         "options": ["Bế tắc dẫn độ và tương trợ tư pháp (nguyên tắc non-refoulement)", "Bảo hộ lãnh sự theo Điều 36 Công ước Viên 1963", "Kiểm soát chuỗi cung ứng dược phẩm", "Điều kiện gia nhập Hội đồng châu Âu"],
+         "answer": 0,
+         "why": "Tòa án Nhân quyền châu Âu (ECtHR) tạo nút thắt trong truy bắt tội phạm xuyên quốc gia với Mỹ và châu Á.",
+         "evidence": "Án lệ *Soering v. United Kingdom* (năm 1989) của Tòa án Nhân quyền châu Âu (ECtHR)"},
+        {"q": "Vì sao các INGO phải chuyển sang đóng khung 'rủi ro kết án oan' khi vận động xóa bỏ án tử hình?",
+         "options": ["Vì chuẩn mực này khó khơi gợi đồng cảm công chúng như cấm mìn sát thương", "Vì LHQ cấm các INGO vận động nhân quyền", "Vì án tử hình đã bị bãi bỏ ở mọi quốc gia", "Vì ICJ đã tuyên án tử hình là hợp pháp"],
+         "answer": 0,
+         "why": "Đặc tính nội tại của chuẩn mực: thiếu hình ảnh nạn nhân vô tội rõ rệt nên khó khơi gợi đồng cảm như cấm mìn sát thương.",
+         "evidence": "rõ rệt nên khó khơi gợi đồng cảm công chúng như cấm mìn sát thương, buộc các INGO phải chuyển sang đóng khung rủi ro kết án oan"}
+      ],
+      "timeline": [
+        {"year": 1963, "label": "Công ước Viên về Quan hệ Lãnh sự", "event": "Điều 36 quy định quyền thông báo lãnh sự — cơ sở của các tranh chấp tài phán sau này.", "evidence": "theo Điều 36 Công ước Viên về Quan hệ Lãnh sự năm 1963 lập tức leo thang"},
+        {"year": 1966, "label": "Công ước ICCPR", "event": "Điều 6 ICCPR giới hạn án tử hình vào các tội ác nghiêm trọng nhất.", "evidence": "(Điều 6 ICCPR năm 1966, Nghị định thư OP2-ICCPR năm 1989"},
+        {"year": 1989, "label": "Soering v. UK và OP2", "event": "Án lệ Soering của ECtHR; Nghị định thư không bắt buộc thứ hai (OP2) của ICCPR.", "evidence": "Án lệ *Soering v. United Kingdom* (năm 1989) của Tòa án Nhân quyền châu Âu (ECtHR)"},
+        {"year": 2001, "label": "Vụ LaGrand", "event": "ICJ xử vụ LaGrand (Đức kiện Mỹ) về vi phạm quyền thông báo lãnh sự.", "evidence": "trong vụ *LaGrand* (Đức kiện Mỹ, năm 2001)"},
+        {"year": 2004, "label": "Vụ Avena", "event": "ICJ xử vụ Avena (Mexico kiện Mỹ).", "evidence": "và vụ *Avena* (Mexico kiện Mỹ, năm 2004)"},
+        {"year": 2023, "label": "Malaysia bỏ án tử hình bắt buộc", "event": "Malaysia bỏ án tử hình bắt buộc — cải cách từng bước dưới ảnh hưởng xã hội.", "evidence": "(Malaysia bỏ án tử hình bắt buộc năm 2023; nhiều nước ASEAN thu hẹp số tội danh)"},
+        {"year": 2024, "label": "Nghị quyết 79/179", "event": "Đại hội đồng UN kêu gọi tạm hoãn thi hành án với kỉ lục 130 phiếu thuận.", "evidence": "Nghị quyết 79/179 của Đại hội đồng UN (tháng 12 năm 2024) kêu gọi tạm hoãn thi hành án"},
+        {"year": 2025, "label": "2.707 vụ hành quyết", "event": "Ít nhất 2.707 vụ hành quyết tại 17 quốc gia — mức cao nhất từ năm 1981.", "evidence": "Năm 2025 ghi nhận ít nhất **2.707 vụ hành quyết** tại 17 quốc gia"}
+      ],
+      "numbers": [
+        {"value": "2.707", "meaning": "Số vụ hành quyết năm 2025 tại 17 quốc gia (tăng 78%, cao nhất từ 1981).", "evidence": "Năm 2025 ghi nhận ít nhất **2.707 vụ hành quyết** tại 17 quốc gia"},
+        {"value": "130 phiếu", "meaning": "Số phiếu thuận kỉ lục cho Nghị quyết 79/179 (12/2024) về tạm hoãn thi hành án.", "evidence": "kêu gọi tạm hoãn thi hành án đạt kỉ lục **130 phiếu thuận**"},
+        {"value": "145 quốc gia", "meaning": "Số quốc gia bãi bỏ án tử hình trên luật định hoặc thực tế cuối 2025.", "evidence": "**145 quốc gia** trên luật định hoặc thực tế"},
+        {"value": "78%", "meaning": "Mức tăng số vụ hành quyết năm 2025 so với năm 2024.", "evidence": "tại 17 quốc gia (tăng 78% so với năm 2024, mức cao nhất từ năm 1981"}
+      ]
+    }
+  },
+  "match_pairs": [
+    {"title": "4 cơ chế liên kết xuyên biên giới của án tử hình (Câu 9)", "pairs": [
+      {"left": "Bế tắc dẫn độ và tương trợ tư pháp", "right": "Án lệ Soering v. United Kingdom (1989), nguyên tắc non-refoulement", "evidence": "Án lệ *Soering v. United Kingdom* (năm 1989) của Tòa án Nhân quyền châu Âu (ECtHR)"},
+      {"left": "Bảo hộ lãnh sự và tranh chấp tài phán", "right": "Vụ LaGrand (2001) và Avena (2004) tại ICJ", "evidence": "trong vụ *LaGrand* (Đức kiện Mỹ, năm 2001) và vụ *Avena* (Mexico kiện Mỹ, năm 2004)"},
+      {"left": "Kiểm soát chuỗi cung ứng dược phẩm", "right": "EU cấm xuất khẩu sodium thiopental, pentobarbital sang Mỹ", "evidence": "cấm xuất khẩu hoạt chất gây mê và độc chất (*sodium thiopental*, *pentobarbital*) sang Mỹ"},
+      {"left": "Lan tỏa chuẩn mực và điều kiện hóa đối ngoại", "right": "Điều kiện gia nhập Hội đồng châu Âu và EU (Nghị định thư số 6 và 13 ECHR)", "evidence": "Bãi bỏ án tử hình là điều kiện bắt buộc để gia nhập Hội đồng châu Âu và EU"}
+    ]},
+    {"title": "3 giai đoạn vòng đời chuẩn mực (Câu 9)", "pairs": [
+      {"left": "Khởi đầu (emergence)", "right": "Nhà kiến tạo chuẩn mực đóng khung vấn đề và thuyết phục", "evidence": "các nhà kiến tạo chuẩn mực (*norm entrepreneurs*) dùng nền tảng tổ chức (các INGO, IGO) để đóng khung vấn đề và thuyết phục"},
+      {"left": "Lan tỏa (cascade)", "right": "Xã hội hóa qua khen thưởng, bêu tên và áp lực đồng trang lứa", "evidence": "xã hội hóa diễn ra qua khen thưởng, bêu tên (*naming and shaming*) và áp lực đồng trang lứa"},
+      {"left": "Nội tại hóa (internalization)", "right": "Chuẩn mực trở thành điều hiển nhiên, tuân thủ tự động", "evidence": "chuẩn mực trở thành điều hiển nhiên, tuân thủ tự động."},
+      {"left": "Điểm bùng phát (tipping point)", "right": "Khoảng 1/3 số quốc gia cộng các quốc gia chủ chốt", "evidence": "khi đạt khoảng 1/3 số quốc gia và có sự tham gia của các quốc gia chủ chốt"}
+    ]}
+  ]
+}

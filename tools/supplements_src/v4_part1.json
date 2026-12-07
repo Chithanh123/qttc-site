@@ -1,0 +1,237 @@
+{
+  "version": "v4",
+  "questions": {
+    "q1": {
+      "quiz": [
+        {"q": "Theo bản V4, sự phát triển của công nghệ và chính sách mở cửa tương ứng với hai phạm trù nào của C. Mác?",
+         "options": ["Lực lượng sản xuất (cơ sở vật chất) và kiến trúc thượng tầng chính trị – pháp lí", "Lao động trừu tượng và lao động cụ thể", "Giá trị sử dụng và giá trị trao đổi", "Chuẩn mực điều chỉnh và chuẩn mực kiến tạo"],
+         "answer": 0,
+         "why": "Lực lượng sản xuất (công nghệ) tạo khả năng kĩ thuật, còn chính sách giai cấp cầm quyền và thiết chế thuộc kiến trúc thượng tầng định hình nhịp độ liên kết.",
+         "evidence": "sự phát triển xã hội hóa cao của lực lượng sản xuất (công nghệ) tạo nên cơ sở vật chất, nhưng chính sách mở cửa của giai cấp cầm quyền và thiết chế quốc tế mới là kiến trúc thượng tầng định hình nhịp độ liên kết"},
+        {"q": "Theo V4, vì sao giai đoạn 1914–1945 có công nghệ cao hơn thế kỉ XIX nhưng thương mại thế giới lại co hẹp mạnh?",
+         "options": ["Do chiến tranh đế quốc và chủ nghĩa bảo hộ trong kiến trúc thượng tầng chính trị", "Do sự sụp đổ của ngành vận tải đường sắt và tàu hơi nước", "Do Internet chưa được phát minh vào thời điểm đó", "Do Liên minh Điện báo quốc tế bị giải thể năm 1914"],
+         "answer": 0,
+         "why": "Công nghệ chỉ là điều kiện cần; mâu thuẫn giữa các khối đế quốc dẫn tới chiến tranh và hàng rào bảo hộ làm toàn cầu hóa đảo chiều.",
+         "evidence": "Giai đoạn 1914-1945 có trình độ công nghệ cao hơn thế kỉ XIX, nhưng thương mại thế giới lại co hẹp mạnh do chiến tranh đế quốc và chủ nghĩa bảo hộ."},
+        {"q": "Trong bản V4, giai đoạn từ năm 2008 đến nay (như AB WTO tê liệt ngày 11/12/2019) chứng minh điều gì về luật chơi đa phương tư bản?",
+         "options": ["Luật chơi đa phương tư bản chỉ ổn định khi phục vụ lợi ích bá quyền và dễ phân mảnh khi tương quan sức mạnh dịch chuyển", "Thế giới đã hoàn toàn chuyển sang một chính phủ toàn cầu thống nhất", "Công nghệ số đã xóa bỏ hoàn toàn cạnh tranh địa chính trị", "WTO đã thay thế hoàn toàn quyền quyết định của các nhà nước"],
+         "answer": 0,
+         "why": "Khi tương quan sức mạnh kinh tế dịch chuyển, các cường quốc quay sang bảo hộ và phân mảnh địa chính trị.",
+         "evidence": "Khẳng định luật chơi đa phương tư bản chỉ ổn định khi phục vụ lợi ích bá quyền và bước vào chu kì phân mảnh địa chính trị mới khi tương quan sức mạnh dịch chuyển."},
+        {"q": "Theo V4, các nước đang phát triển cần làm gì thay vì trông chờ vào tự do hóa thuần túy?",
+         "options": ["Xây dựng lực lượng sản xuất độc lập, tự chủ và đấu tranh thiết lập trật tự quốc tế công bằng, bình đẳng", "Đóng cửa hoàn toàn nền kinh tế và rút khỏi mọi thiết chế quốc tế", "Phó mặc toàn bộ công nghiệp hóa cho các tập đoàn đa quốc gia", "Chờ đợi các cường quốc tự nguyện từ bỏ độc quyền công nghệ"],
+         "answer": 0,
+         "why": "Cải cách trong khuôn khổ thể chế tư bản luôn đụng trần cấu trúc nếu thiếu nền tảng lực lượng sản xuất tự chủ.",
+         "evidence": "do đó các nước đang phát triển không thể trông chờ vào tự do hóa thuần túy mà phải xây dựng lực lượng sản xuất độc lập, tự chủ."},
+        {"q": "Vì sao giai đoạn từ năm 2008 đến nay không biến mất toàn cầu hóa hoàn toàn mà chuyển sang trạng thái phân mảnh?",
+         "options": ["Thương mại hàng hóa và công nghệ lõi bị an ninh hóa (de-risking, friend-shoring), nhưng dòng dữ liệu và dịch vụ số vẫn tăng mạnh", "Mọi hàng rào thuế quan đều bị xóa bỏ hoàn toàn sau năm 2020", "Hệ thống Bretton Woods đã giải thể năm 2008", "Không còn quốc gia nào tham gia chuỗi giá trị toàn cầu"],
+         "answer": 0,
+         "why": "Cơ sở kinh tế từng lĩnh vực phân hóa giữa tái cấu trúc chuỗi cung ứng chiến lược và tăng trưởng kinh tế số.",
+         "evidence": "thương mại hàng hóa truyền thống và đầu tư vào công nghệ lõi đang tái cấu trúc theo hướng an ninh hóa (de-risking, friend-shoring) để kiềm chế đối thủ cạnh tranh, nhưng dòng chảy dữ liệu, dịch vụ số và thương mại dịch vụ vẫn tăng mạnh."}
+      ],
+      "timeline": [
+        {"year": 1865, "label": "Liên minh Điện báo quốc tế (ITU)", "event": "Thành lập ITU (17/5/1865) — hợp tác kĩ thuật sớm khi lợi ích trùng khớp và chi phí chủ quyền thấp.", "evidence": "Thành lập Liên minh Điện báo quốc tế (ITU, ngày 17 tháng 5 năm 1865) và Liên minh Bưu chính thế giới (năm 1874)."},
+        {"year": 1929, "label": "Đại khủng hoảng & đảo chiều", "event": "Đại khủng hoảng 1929 cùng hai cuộc chiến tranh đế quốc làm toàn cầu hóa đi lùi.", "evidence": "Hai cuộc Chiến tranh thế giới, Đại khủng hoảng năm 1929 và làn sóng bảo hộ thuế quan làm thương mại và dòng vốn thu hẹp mạnh."},
+        {"year": 1945, "label": "Hệ thống UN & Bretton Woods", "event": "UN và IMF/WB hoạt động (12/1945), thế giới phân đôi hai khối TBCN và XHCN.", "evidence": "Thành lập Liên hợp quốc (UN, năm 1945), hệ thống Bretton Woods (Quỹ Tiền tệ quốc tế IMF và Ngân hàng Thế giới WB hoạt động tháng 12 năm 1945)"},
+        {"year": 1995, "label": "WTO ra đời (1/1/1995)", "event": "Hợp nhất thị trường hậu Chiến tranh Lạnh và thể chế hóa luật chơi thương mại đa phương.", "evidence": "WTO ra đời (ngày 01 tháng 01 năm 1995)."},
+        {"year": 2019, "label": "AB WTO mất túc số", "event": "Cơ quan Phúc thẩm WTO tê liệt từ 11/12/2019 khi tương quan sức mạnh kinh tế dịch chuyển.", "evidence": "(Cơ quan Phúc thẩm WTO thiếu túc số từ ngày 11 tháng 12 năm 2019)."}
+      ],
+      "numbers": [
+        {"value": "1865", "meaning": "Năm thành lập Liên minh Điện báo quốc tế (ITU) — mốc mở đầu hợp tác thể chế kĩ thuật.", "evidence": "Từ mốc Liên minh Điện báo quốc tế (ITU) năm 1865 đến Tổ chức Thương mại thế giới (WTO) năm 1995"},
+        {"value": "1995", "meaning": "Năm Tổ chức Thương mại thế giới (WTO) chính thức hoạt động.", "evidence": "WTO ra đời (ngày 01 tháng 01 năm 1995)."}
+      ],
+      "concepts": [
+        {"term": "Cơ sở hạ tầng & Kiến trúc thượng tầng", "def": "Quy luật của C. Mác: sự phát triển xã hội hóa của lực lượng sản xuất (công nghệ, tư bản) quyết định kiến trúc thượng tầng chính trị – pháp lí (chính sách, thể chế quốc tế).", "evidence": "sự phát triển xã hội hóa cao của lực lượng sản xuất (công nghệ) tạo nên cơ sở vật chất, nhưng chính sách mở cửa của giai cấp cầm quyền và thiết chế quốc tế mới là kiến trúc thượng tầng"},
+        {"term": "An ninh hóa kinh tế (De-risking / Friend-shoring)", "def": "Xu hướng tái cấu trúc thương mại hàng hóa và công nghệ lõi theo trục địa chính trị để kiềm chế đối thủ cạnh tranh.", "evidence": "đang tái cấu trúc theo hướng an ninh hóa (de-risking, friend-shoring) để kiềm chế đối thủ cạnh tranh"}
+      ]
+    },
+    "q2": {
+      "quiz": [
+        {"q": "Số liệu ITU năm 2025 cho thấy nghịch lí bất đối xứng nào trong toàn cầu hóa số?",
+         "options": ["94% dân số nước thu nhập cao dùng Internet nhưng chỉ 23% ở nước thu nhập thấp; 96% người chưa kết nối ở nước thu nhập thấp và trung bình", "94% người chưa kết nối tập trung ở các nước thu nhập cao", "Chỉ có 23% dân số toàn cầu sử dụng Internet vào năm 2025", "Khoảng cách kết nối giữa nước giàu và nước nghèo đã bị xóa bỏ hoàn toàn"],
+         "answer": 0,
+         "why": "Bất chấp tổng số 6 tỉ người dùng (74% toàn cầu), hạ tầng số phân bổ cực kì bất bình đẳng giữa trung tâm và ngoại vi.",
+         "evidence": "94% dân số nước thu nhập cao tiếp cận Internet nhưng chỉ 23% ở nước thu nhập thấp, và 96% trong số 2,2 tỉ người chưa kết nối sống ở các nước thu nhập thấp và trung bình."},
+        {"q": "Theo V4, nguồn gốc thực sự của mâu thuẫn trong quản trị toàn cầu hiện đại là gì?",
+         "options": ["Sự chênh lệch quyền sở hữu hạ tầng, công nghệ lõi và vốn giữa trung tâm và ngoại vi", "Bản thân sự kết nối công nghệ thông tin", "Sự tăng số lượng thành viên Liên hợp quốc lên 193 nước", "Quá trình địa phương hóa sản phẩm của doanh nghiệp"],
+         "answer": 0,
+         "why": "Bên nắm độc quyền hạ tầng và vốn muốn giữ nguyên luật cũ, còn bên chịu thiệt đòi tái phân phối công bằng.",
+         "evidence": "Chính sự chênh lệch quyền sở hữu hạ tầng và vốn (chứ không phải bản thân liên kết) là nguồn gốc mâu thuẫn trong quản trị toàn cầu"},
+        {"q": "Trong V4, 'chủ quyền phụ thuộc lẫn nhau' (interdependence sovereignty, Krasner 1999) suy giảm ở khía cạnh nào?",
+         "options": ["Năng lực kiểm soát dòng chảy dữ liệu, tài chính số và AI vượt biên giới tức thời", "Tư cách kí kết điều ước quốc tế của nhà nước", "Quyền ban hành pháp luật nội địa như GDPR hay Đạo luật AI", "Quyền thành viên trong Đại hội đồng Liên hợp quốc"],
+         "answer": 0,
+         "why": "Nhà nước giữ nguyên chủ quyền pháp lí và lập pháp, nhưng công cụ kiểm soát biên giới vật lí suy giảm hiệu lực trước dòng chảy số.",
+         "evidence": "Số hóa chỉ làm suy giảm hiệu lực của các công cụ kiểm soát biên giới vật lí truyền thống (chủ quyền phụ thuộc lẫn nhau), buộc nhà nước phải chuyển sang hợp tác quốc tế"},
+        {"q": "V4 chỉ ra hạn chế cốt lõi của các tập đoàn công nghệ và tư bản tư nhân (đặc điểm đa dạng hóa chủ thể) là gì?",
+         "options": ["Kiểm soát hạ tầng thông tin, vắc xin và vốn nhưng đặt lợi nhuận độc quyền lên trên trách nhiệm giải trình dân chủ", "Không có bất kì tiềm lực tài chính hay công nghệ nào", "Chịu sự kiểm soát trực tiếp của mọi cử tri toàn cầu", "Có đầy đủ chủ quyền pháp lí để kí điều ước quốc tế thay nhà nước"],
+         "answer": 0,
+         "why": "Các tập đoàn tư nhân nắm quyền sinh sát hạ tầng thiết yếu nhưng không chịu trách nhiệm giải trình công.",
+         "evidence": "Các tập đoàn tư bản tư nhân kiểm soát hạ tầng thông tin, vắc xin và vốn nhưng không có chủ quyền để kí điều ước quốc tế và đặt lợi nhuận độc quyền lên trên trách nhiệm giải trình dân chủ."},
+        {"q": "Vì sao cùng bộ số liệu ITU 2025 lại rút ra được hai kết luận trái ngược giữa cách tiếp cận tự do và phép phân tích duy vật?",
+         "options": ["Cách tiếp cận tự do nhìn tổng lượng (74% dân số), còn phân tích duy vật nhìn phân bổ giai cấp – khu vực (94% so với 23%)", "Do số liệu ITU 2025 có hai phiên bản khác nhau", "Vì cách tiếp cận tự do chỉ tính số liệu năm 2020", "Vì phép phân tích duy vật bác bỏ hoàn toàn số liệu thống kê"],
+         "answer": 0,
+         "why": "Số liệu tự thân chưa mang ý nghĩa nếu tách khỏi cấu trúc phân bổ quyền sở hữu hạ tầng.",
+         "evidence": "Nhìn tổng thể (6 tỉ người, 74% dân số), cách tiếp cận tự do nhấn mạnh tốc độ kết nối chưa từng có. Nhìn phân bổ giai cấp - khu vực (94% ở nước giàu so với 23% ở nước nghèo, 96% người chưa kết nối ở nước thu nhập thấp và trung bình)"}
+      ],
+      "numbers": [
+        {"value": "94%", "meaning": "Tỉ lệ dân số tiếp cận Internet ở nhóm nước thu nhập cao (ITU 2025).", "evidence": "nhóm nước thu nhập cao đạt 94%, nhóm nước thu nhập thấp chỉ đạt 23%"},
+        {"value": "23%", "meaning": "Tỉ lệ dân số tiếp cận Internet ở nhóm nước thu nhập thấp (ITU 2025).", "evidence": "nhóm nước thu nhập cao đạt 94%, nhóm nước thu nhập thấp chỉ đạt 23%"},
+        {"value": "96%", "meaning": "Tỉ lệ trong số 2,2 tỉ người chưa kết nối Internet đang sống ở nước thu nhập thấp và trung bình.", "evidence": "96% trong số 2,2 tỉ người chưa kết nối sống ở nước thu nhập thấp và trung bình."}
+      ],
+      "concepts": [
+        {"term": "Độc quyền hạ tầng số & Vũ khí hóa phụ thuộc", "def": "Nước nắm công nghệ lõi hoặc nút thắt chiến lược (bán dẫn, đất hiếm, thanh toán) có thể biến phụ thuộc chuỗi giá trị thành đòn bẩy chèn ép.", "evidence": "Nước nắm công nghệ lõi hoặc nút thắt chiến lược (bán dẫn, đất hiếm, thanh toán quốc tế) có thể vũ khí hóa sự phụ thuộc để chèn ép nước khác."},
+        {"term": "Độ lệch tốc độ (Cơ sở hạ tầng – Kiến trúc thượng tầng)", "def": "Toàn cầu hóa tiến nhanh theo lực lượng sản xuất và dòng tư bản, còn quản trị chậm do kiến trúc thượng tầng chính trị bị chia cắt bởi lợi ích giai cấp.", "evidence": "Toàn cầu hóa diễn ra nhanh nhờ sự xã hội hóa của lực lượng sản xuất và dòng chảy tư bản, còn quản trị toàn cầu tiến chậm vì kiến trúc thượng tầng chính trị vẫn bị chia cắt"}
+      ]
+    },
+    "q3": {
+      "quiz": [
+        {"q": "Theo số liệu Ngân hàng Thế giới (WB) trong V4, khoảng cách GDP bình quân đầu người (USD-PPP) giữa OECD và nhóm nước thu nhập thấp (LIC) thay đổi ra sao từ 1990 đến 2022?",
+         "options": ["Giãn rộng từ 21,6 lần (1990) lên 24,7 lần (2022)", "Thu hẹp từ 24,7 lần xuống còn 21,6 lần", "Giữ nguyên ở mức 30:1", "Thu hẹp về mức ngang bằng nhau năm 2022"],
+         "answer": 0,
+         "why": "Từ 16.685 so với 771 USD-PPP (21,6 lần) năm 1990 tăng lên 55.672 so với 2.256 USD-PPP (24,7 lần) năm 2022.",
+         "evidence": "thu nhập nhóm nước OECD gấp 21,6 lần nhóm nước thu nhập thấp (LIC) năm 1990 (16.685 so với 771 USD-PPP) và tăng lên 24,7 lần năm 2022 (55.672 so với 2.256 USD-PPP)."},
+        {"q": "Trong Lí thuyết hệ thống thế giới của Immanuel Wallerstein, cơ chế bóc lột giữa trung tâm (core) và ngoại vi (periphery) vận hành thế nào?",
+         "options": ["Trung tâm nắm R&D, sáng chế, tài chính; ngoại vi gia công lao động rẻ, xuất tài nguyên thô khiến giá trị thặng dư chảy về trung tâm", "Ngoại vi nắm toàn bộ bằng sáng chế và thương hiệu toàn cầu", "Cả hai nhóm phân chia ngang bằng giá trị thặng dư từ chuỗi giá trị", "Trung tâm chỉ tập trung khai thác nông nghiệp truyền thống"],
+         "answer": 0,
+         "why": "Phân công lao động quốc tế bất bình đẳng trói nước đi sau vào phân khúc giá trị gia tăng thấp.",
+         "evidence": "Các nước tư bản phát triển giữ vị trí trung tâm (core), nắm khâu nghiên cứu và phát triển (R&D), bằng sáng chế, thương hiệu và tài chính; đa số nước đang phát triển bị trói vào vị trí ngoại vi (periphery)"},
+        {"q": "Vì sao bản V4 khẳng định số nước đi sau bứt phá thu hẹp khoảng cách thành công còn ít?",
+         "options": ["Vì các nước thành công giữ vai trò điều tiết chiến lược của nhà nước thay vì phó mặc cho thị trường kiểu Đồng thuận Washington", "Vì chỉ các nước châu Âu mới được phép thu hút FDI", "Vì Đồng thuận Washington bắt buộc nhà nước sở hữu 100% doanh nghiệp", "Vì các nước thu nhập thấp từ chối tham gia thương mại quốc tế"],
+         "answer": 0,
+         "why": "Trung Quốc định hướng XHCN, Nhật Bản và các NIC đều chủ động đầu tư giáo dục, hạ tầng và nâng cấp công nghệ dưới định hướng nhà nước.",
+         "evidence": "Các nước thành công đều không phó mặc cho thị trường tự do kiểu Đồng thuận Washington, mà giữ vững vai trò điều tiết chiến lược của nhà nước, đầu tư mạnh vào giáo dục và hạ tầng"},
+        {"q": "Rủi ro lớn nhất mà Việt Nam đối mặt trong phân công lao động toàn cầu theo câu hỏi phụ của V4 là gì?",
+         "options": ["Mắc kẹt ở phân khúc gia công giá trị thấp (bẫy thu nhập trung bình) và áp lực hàng rào tiêu chuẩn xanh như CBAM của EU", "Thiếu hoàn toàn dòng vốn FDI từ nước ngoài", "Không tham gia các hiệp định thương mại tự do", "Tỉ lệ nghèo tuyệt đối tăng vọt lên trên 50%"],
+         "answer": 0,
+         "why": "Cần nâng cấp công nghệ nội địa và năng lực tự chủ sản xuất để vượt bẫy gia công và rào cản xanh phương Tây.",
+         "evidence": "đối mặt nguy cơ mắc kẹt ở phân khúc gia công giá trị gia tăng thấp (bẫy thu nhập trung bình) và áp lực từ các hàng rào tiêu chuẩn xanh mới của phương Tây (như Cơ chế điều chỉnh biên giới carbon CBAM của EU)"},
+        {"q": "Khi giải thích vì sao khoảng cách vẫn giãn rộng dù tỉ lệ nghèo tuyệt đối giảm, V4 nhấn mạnh cần phân biệt điều gì?",
+         "options": ["Giảm nghèo tuyệt đối (so với ngưỡng nghèo) với bất bình đẳng tương đối và quyền sở hữu tư liệu sản xuất", "Giảm nghèo thành thị với giảm nghèo nông thôn", "Tỉ giá danh nghĩa với lãi suất liên ngân hàng", "Xuất khẩu nông sản với nhập khẩu năng lượng"],
+         "answer": 0,
+         "why": "Thành tựu giảm nghèo diễn ra chủ đạo nhờ chính sách chủ động của Trung Quốc, trong khi quyền sở hữu công nghệ lõi vẫn tập trung ở OECD.",
+         "evidence": "Cần phân biệt giảm nghèo tuyệt đối (thu nhập tăng so với ngưỡng chuẩn nghèo) với bất bình đẳng tương đối và quyền sở hữu tư liệu sản xuất giữa các quốc gia."}
+      ],
+      "numbers": [
+        {"value": "21,6 lần", "meaning": "Tỉ số GDP bình quân đầu người (USD-PPP) giữa OECD và LIC năm 1990 (16.685 / 771 USD).", "evidence": "thu nhập nhóm nước OECD gấp 21,6 lần nhóm nước thu nhập thấp (LIC) năm 1990 (16.685 so với 771 USD-PPP)"},
+        {"value": "24,7 lần", "meaning": "Tỉ số GDP bình quân đầu người (USD-PPP) giữa OECD và LIC năm 2022 (giãn rộng thêm).", "evidence": "và tăng lên 24,7 lần năm 2022 (55.672 so với 2.256 USD-PPP)."}
+      ],
+      "concepts": [
+        {"term": "Trung tâm & Ngoại vi (Wallerstein)", "def": "Phân công lao động bất bình đẳng: trung tâm giữ R&D, sáng chế, tài chính; ngoại vi gia công lao động rẻ và chịu chuyển dịch ô nhiễm.", "evidence": "Các nước tư bản phát triển giữ vị trí trung tâm (core), nắm khâu nghiên cứu và phát triển (R&D), bằng sáng chế, thương hiệu và tài chính; đa số nước đang phát triển bị trói vào vị trí ngoại vi"},
+        {"term": "Cơ chế điều chỉnh biên giới carbon (CBAM)", "def": "Hàng rào tiêu chuẩn xanh của EU có nguy cơ gây áp lực lên hàng xuất khẩu nếu nước đi sau chậm tự chủ công nghệ sạch.", "evidence": "hàng rào tiêu chuẩn xanh mới của phương Tây (như Cơ chế điều chỉnh biên giới carbon CBAM của EU)"}
+      ]
+    },
+    "q5": {
+      "quiz": [
+        {"q": "Phê phán duy vật biện chứng trong V4 lật ngược cách gọi 'khoảng trống' (gap) của Weiss và Thakur như thế nào?",
+         "options": ["Năm khoảng trống không phải trục trặc kĩ thuật ngẫu nhiên mà là mâu thuẫn nội tại tất yếu của chủ nghĩa tư bản trên kiến trúc thượng tầng", "Năm khoảng trống hoàn toàn không tồn tại trong thực tế quan hệ quốc tế", "Năm khoảng trống chỉ xuất hiện ở các nước đang phát triển", "Chỉ cần thêm ngân sách hành chính cho UN là xóa bỏ vĩnh viễn mọi khoảng trống"],
+         "answer": 0,
+         "why": "Lực lượng sản xuất mang tính xã hội hóa toàn cầu nhưng bị trói bởi quan hệ chiếm hữu tư nhân TBCN và thống trị đế quốc.",
+         "evidence": "năm \"khoảng trống\" đó không phải trục trặc ngẫu nhiên, mà là biểu hiện trên kiến trúc thượng tầng của mâu thuẫn cơ bản và không thể điều hòa trong lòng chủ nghĩa tư bản"},
+        {"q": "Theo V4, lỗi lập luận phổ biến khi phân tích khung 5 khoảng trống là đồng nhất hai khái niệm nào?",
+         "options": ["Đồng nhất Tuân thủ (compliance) với Thực thi (implementation)", "Đồng nhất Nhận thức với Chuẩn mực", "Đồng nhất Nhà nước với Tổ chức phi chính phủ", "Đồng nhất WTO với Hội đồng Bảo an"],
+         "answer": 0,
+         "why": "Thực thi là nội luật hóa điều ước; tuân thủ là hành vi thực tế khớp quy tắc; còn tính hiệu quả là vấn đề được giải quyết thực chất.",
+         "evidence": "Một lỗi lập luận phổ biến khi trình bày khung 5 khoảng trống là đồng nhất tuân thủ (compliance) với thực thi (implementation)."},
+        {"q": "Trong thực tiễn, khi nào tỉ lệ tuân thủ trên 90% vẫn đi kèm 'tính hiệu quả' (effectiveness) thấp?",
+         "options": ["Khi chính sách ban đầu hạ chuẩn nghĩa vụ xuống quá lỏng lẻo để bảo vệ lợi ích nhóm tư bản lớn", "Khi toàn bộ các quốc gia đều bị ép rút khỏi điều ước", "Khi nước kí kết chưa ban hành bất kì văn bản nội luật nào", "Khi không có tổ chức quốc tế nào theo dõi số liệu"],
+         "answer": 0,
+         "why": "Luật quá mềm chỉ hợp thức hóa hành vi vốn có của các tập đoàn mà không giải quyết vấn đề thực tế.",
+         "evidence": "Tỉ lệ tuân thủ rất cao (trên 90%) vẫn đi kèm tính hiệu quả thấp nếu chính sách ban đầu hạ chuẩn nghĩa vụ xuống mức quá lỏng lẻo để bảo vệ lợi ích nhóm tư bản lớn."},
+        {"q": "Tại khâu 'Nhận thức' (Knowledge), câu hỏi cạnh tranh quyền lực giai cấp mà V4 đặt ra là gì?",
+         "options": ["Giai cấp tư sản và các cường quốc nào tài trợ nghiên cứu, nắm dữ liệu và quyền đóng khung vấn đề?", "Có bao nhiêu ngôn ngữ chính thức tại Liên hợp quốc?", "Thời hạn phê chuẩn một công ước mất bao nhiêu tháng?", "Trụ sở cơ quan giám sát đặt ở thành phố nào?"],
+         "answer": 0,
+         "why": "Tri thức không trung lập: chủ thể nắm nguồn lực nghiên cứu có thể chính trị hóa hoặc che giấu trách nhiệm đế quốc.",
+         "evidence": "Giai cấp tư sản và các cường quốc nào tài trợ nghiên cứu, nắm dữ liệu và quyền đóng khung vấn đề?"},
+        {"q": "Nếu một quốc gia đã nội luật hóa đầy đủ điều ước nhưng vi phạm vẫn tràn lan ngoài thực tế, đứt gãy nằm ở đâu?",
+         "options": ["Hoàn thành Thực thi (implementation) về pháp lí nhưng tồn tại khoảng trống Tuân thủ (compliance gap)", "Chưa hoàn thành cả Thực thi lẫn kí kết điều ước", "Không tồn tại bất kì khoảng trống nào trên chuỗi quản trị", "Khoảng trống Nhận thức do thiếu định nghĩa"],
+         "answer": 0,
+         "why": "Ban hành luật trên giấy là thực thi; hành vi ngoài thực tế mới là tuân thủ.",
+         "evidence": "Quốc gia đó đã hoàn thành bước thực thi (implementation) về mặt pháp lí, nhưng vẫn tồn tại khoảng trống tuân thủ (compliance gap) nghiêm trọng trong hành vi thực tế"}
+      ],
+      "concepts": [
+        {"term": "Thực thi vs. Tuân thủ vs. Tính hiệu quả", "def": "Thực thi = nội luật hóa & lập bộ máy; Tuân thủ = hành vi thực tế khớp quy tắc; Tính hiệu quả = mức độ vấn đề được giải quyết ngoài thực tế.", "evidence": "ba khái niệm này đại diện cho ba nấc tách biệt và có thể lệch nhịp nhau"},
+        {"term": "Phê phán tư duy 'vá khoảng trống'", "def": "Weiss & Thakur coi 5 khoảng trống là mảnh ghép thiếu; V4 chỉ ra đó là mâu thuẫn cơ bản giữa LLSX xã hội hóa toàn cầu và chiếm hữu tư nhân TBCN.", "evidence": "Cách gọi \"khoảng trống\" (gap) của Weiss và Thakur ngầm giả định rằng hệ thống quản trị toàn cầu hiện hành về cơ bản là công bằng"}
+      ]
+    },
+    "q6": {
+      "quiz": [
+        {"q": "Từ góc nhìn C. Mác trong V4, 7 đặc điểm phi tập trung của quản trị toàn cầu trên kiến trúc thượng tầng phản ánh điều gì ở cơ sở hạ tầng?",
+         "options": ["Sự phân tán chủ quyền quốc gia và độc quyền tư bản về công nghệ, dược phẩm, tài chính", "Sự bình đẳng tuyệt đối về tiềm lực kinh tế giữa các quốc gia", "Sự biến mất hoàn toàn của các tập đoàn đa quốc gia", "Quá trình phi công nghiệp hóa ở mọi nước phát triển"],
+         "answer": 0,
+         "why": "Cơ sở kinh tế phân bổ bất đối xứng trực tiếp quy định tính phân mảnh, luật mềm và cưỡng chế yếu trên kiến trúc thượng tầng.",
+         "evidence": "bảy đặc điểm phi tập trung của quản trị toàn cầu trên kiến trúc thượng tầng phản ánh trực tiếp sự phân tán chủ quyền quốc gia và độc quyền tư bản về công nghệ, dược phẩm, tài chính ở cơ sở hạ tầng"},
+        {"q": "Trong V4, vì sao các nước tư bản chấp nhận luật thương mại ràng buộc chặt (WTO) nhưng chỉ chấp nhận luật y tế lỏng lẻo (WHO)?",
+         "options": ["Luật WTO bảo hộ thị trường và độc quyền sáng chế cho tập đoàn xuất khẩu, còn y tế chạm trực tiếp lợi nhuận hãng dược và an ninh sinh mạng", "WHO có ngân sách lớn hơn WTO nên không cần luật cứng", "WTO không có cơ chế giải quyết tranh chấp nào", "Vì mọi quốc gia đều đồng ý xóa bỏ hoàn toàn biên giới trong dịch bệnh"],
+         "answer": 0,
+         "why": "Dưới góc độ kinh tế chính trị, luật cứng được ưu tiên ở nơi bảo vệ lợi nhuận tư bản độc quyền.",
+         "evidence": "luật thương mại WTO được thiết kế để mở cửa thị trường và bảo hộ độc quyền sáng chế cho các tập đoàn tư bản xuất khẩu với cơ chế trả đũa thuế quan đo lường được."},
+        {"q": "Đặc điểm 'Thay đổi nhanh chóng' của quản trị toàn cầu được minh họa bằng văn kiện nào thông qua tại WHA78 tháng 5/2025?",
+         "options": ["Hiệp định về Đại dịch của WHO (WHO Pandemic Agreement)", "Công ước Ottawa cấm mìn sát thương", "Hiệp ước Marrakesh về bản quyền", "Hiệp định Trợ cấp Nghề cá Fish 2"],
+         "answer": 0,
+         "why": "COVAX lập năm 2020 và Hiệp định Đại dịch WHO đàm phán từ 2021 được thông qua tại WHA78 tháng 5/2025.",
+         "evidence": "Hiệp định về Đại dịch của WHO (WHO Pandemic Agreement) đàm phán từ năm 2021 và được thông qua tại Đại hội đồng Y tế Thế giới lần thứ 78 (WHA78) vào tháng 5 năm 2025."},
+        {"q": "Điểm yếu giai cấp của đặc điểm 'Đa chủ thể' (Multi-actor) trong đại dịch COVID-19 theo V4 là gì?",
+         "options": ["Tập đoàn dược phẩm tư nhân nắm quyền sinh sát nguồn cung vắc xin mà thiếu trách nhiệm giải trình công", "Các INGO hoàn toàn không được tiếp cận thông tin thực địa", "Bộ Y tế các nước không có quyền ban hành lệnh phong tỏa", "WHO có quân đội riêng nhưng từ chối triển khai"],
+         "answer": 0,
+         "why": "Huy động được vốn và công nghệ tư nhân nhưng lợi nhuận độc quyền lấn át trách nhiệm xã hội.",
+         "evidence": "tập đoàn tư bản tư nhân nắm quyền sinh sát nguồn cung vắc xin mà thiếu trách nhiệm giải trình công."},
+        {"q": "Nếu loại bỏ tình trạng vô chính phủ (tức có chính phủ thế giới thường trực), điều gì thay đổi theo V4?",
+         "options": ["Bài toán tuân thủ tự nguyện, luật mềm và mặc cả đồng thuận biến mất; đối tượng nghiên cứu thành quản lí công toàn cầu", "Số lượng công ti đa quốc gia tăng lên gấp đôi", "Tất cả điều ước quốc tế tự động chuyển thành luật mềm", "Các quốc gia vẫn giữ quyền phủ quyết tuyệt đối như cũ"],
+         "answer": 0,
+         "why": "Vô chính phủ (không có chính phủ thế giới) là điều kiện gốc làm nảy sinh khái niệm quản trị toàn cầu.",
+         "evidence": "Nếu có một chính phủ thế giới với lực lượng cưỡng chế thường trực, bài toán tuân thủ tự nguyện, luật mềm và mặc cả đồng thuận sẽ biến mất"}
+      ],
+      "concepts": [
+        {"term": "Kybernán & Quản trị không có chính phủ", "def": "Từ nguyên Hy Lạp nghĩa là 'cầm lái giữ hướng' con thuyền dù không ai nắm quyền ra lệnh tuyệt đối (James Rosenau).", "evidence": "từ nguyên Hy Lạp kybernán nghĩa là cầm lái giữ hướng con thuyền ngay cả khi không ai nắm quyền ra lệnh."},
+        {"term": "Phức hợp thể chế (Regime Complex)", "def": "Nhiều lĩnh vực (y tế, thương mại, TRIPS) chồng lấn không có thứ bậc, tạo kẽ hở cho nước mạnh lựa chọn diễn đàn có lợi.", "evidence": "tạo thành phức hợp thể chế (regime complex) chồng lấn không có thứ bậc."}
+      ]
+    },
+    "q7": {
+      "quiz": [
+        {"q": "Theo V4, quan hệ thực chất giữa nhà nước tư sản và các công ti đa quốc gia (MNC) nhìn từ cơ sở hạ tầng sở hữu tư liệu sản xuất là gì?",
+         "options": ["Không đối lập tuyệt đối mà gắn kết cộng sinh để bảo vệ lợi ích giai cấp tư sản độc quyền và siêu lợi nhuận", "Hoàn toàn đối lập một mất một còn trên mọi lĩnh vực", "MNC đã thay thế hoàn toàn quyền lập pháp của nhà nước", "Nhà nước tư sản chỉ đại diện cho lợi ích của người lao động nghèo"],
+         "answer": 0,
+         "why": "Nhà nước tư sản bảo hộ quyền SHTT và quyền sở hữu tư bản cho MNC, hướng luật chơi phục vụ lợi nhuận độc quyền.",
+         "evidence": "nhà nước tư sản và các công ti đa quốc gia (MNC) không đối lập tuyệt đối mà gắn kết lợi ích giai cấp tư sản độc quyền"},
+        {"q": "Trong 5 cơ sở thẩm quyền đối xứng của Avant, Finnemore và Sell (2010), loại nào mong manh nhất theo V4?",
+         "options": ["Thẩm quyền chuyên môn (expert authority), vì dễ bị chính trị hóa ngay khi chạm lợi ích tư bản độc quyền", "Thẩm quyền thể chế của nhà nước", "Thẩm quyền năng lực quân sự", "Thẩm quyền cưỡng chế nội địa"],
+         "answer": 0,
+         "why": "Vận động hành lang dầu mỏ phủ nhận khoa học khí hậu hay tranh cãi nguồn gốc dịch bệnh làm suy giảm uy tín chuyên môn.",
+         "evidence": "Thẩm quyền chuyên môn (expert authority) là loại mong manh nhất, vì nó dựa hoàn toàn vào sự tin cậy của công chúng vào tính khách quan khoa học."},
+        {"q": "Thomas Weiss gọi nhóm chủ thể nào là 'mắt xích yếu nhất' (weakest link) của quản trị toàn cầu?",
+         "options": ["Các tổ chức liên chính phủ (IGO) vì lệ thuộc ngân sách và ý chí nước thành viên lớn", "Các công ti đa quốc gia nắm công nghệ lõi", "Các quốc gia nắm quyền phủ quyết P5", "Các tập đoàn nền tảng công nghệ"],
+         "answer": 0,
+         "why": "IGO bị giữ trên 'dây xích ngân sách ngắn', tạo dư địa cho chủ thể tư nhân tham gia sâu hơn.",
+         "evidence": "Thomas Weiss gọi các IGO là \"mắt xích yếu nhất\" (weakest link) của quản trị toàn cầu"},
+        {"q": "Vì sao một tập đoàn công nghệ lớn kiểm soát dữ liệu hàng tỉ người vẫn chưa thể có quyền lực ngang bằng nhà nước?",
+         "options": ["Không có chủ quyền pháp lí để kí điều ước quốc tế, không có bộ máy cưỡng chế vũ trang và vẫn cần nhà nước bảo hộ SHTT", "Vì tập đoàn công nghệ không có thẩm quyền năng lực", "Vì dữ liệu số không vượt qua được biên giới quốc gia", "Vì tập đoàn công nghệ bị cấm tham gia mọi mạng lưới kĩ thuật"],
+         "answer": 0,
+         "why": "Thẩm quyền năng lực thị trường rất lớn nhưng khác bản chất với chủ quyền pháp lí và cưỡng chế hợp pháp của nhà nước.",
+         "evidence": "Thẩm quyền của họ dừng lại ở chỗ họ không có chủ quyền pháp lí để kí điều ước quốc tế, không có bộ máy cưỡng chế vũ trang hợp pháp"},
+        {"q": "Sự khác biệt về 'mục tiêu chi phối' giữa nhà nước tư bản và MNC trong bảng so sánh V4 là gì?",
+         "options": ["Nhà nước bảo vệ chủ quyền và lợi ích giai cấp tư sản độc quyền cầm quyền; MNC tối đa hóa lợi nhuận siêu ngạch", "Nhà nước chỉ lo từ thiện; MNC chỉ lo kí điều ước quốc tế", "Cả hai đều có mục tiêu duy nhất là xóa bỏ lợi nhuận", "MNC chịu trách nhiệm giải trình dân chủ cao hơn nhà nước"],
+         "answer": 0,
+         "why": "Dưới chủ nghĩa tư bản, sự cộng sinh này hướng luật chơi vào bảo vệ lợi nhuận độc quyền hơn phúc lợi công cộng toàn cầu.",
+         "evidence": "Bảo vệ chủ quyền, an ninh quốc gia và lợi ích của giai cấp cầm quyền (ở nhà nước tư bản là giai cấp tư sản độc quyền)."}
+      ],
+      "concepts": [
+        {"term": "Cộng sinh Nhà nước tư sản – MNC", "def": "Nhà nước tư bản bảo hộ SHTT và mở đường thị trường cho MNC; MNC cung cấp vốn, công nghệ và chi phối chính sách qua vận động hành lang.", "evidence": "sự cộng sinh giữa nhà nước tư sản và các tập đoàn đa quốc gia thường hướng luật chơi quốc tế vào việc bảo vệ lợi nhuận độc quyền"},
+        {"term": "5 cơ sở thẩm quyền đối xứng", "def": "Thể chế, Ủy quyền, Chuyên môn, Nguyên tắc và Năng lực — vận hành trên cả chủ thể nhà nước lẫn phi nhà nước (Avant, Finnemore & Sell 2010).", "evidence": "năm cơ sở thẩm quyền không phân chia độc quyền cho riêng nhà nước hay phi nhà nước, mà vận hành đối xứng trên cả hai nhóm chủ thể"}
+      ]
+    }
+  },
+  "match_pairs": [
+    {"title": "Phân tích Duy vật biện chứng: Hạ tầng vs Thượng tầng (V4 Phần I)", "pairs": [
+      {"left": "Công nghệ & Lực lượng sản xuất", "right": "Cơ sở vật chất – điều kiện cần tạo khả năng kết nối", "evidence": "sự phát triển xã hội hóa cao của lực lượng sản xuất (công nghệ) tạo nên cơ sở vật chất"},
+      {"left": "Chính sách mở/đóng & Thiết chế WTO", "right": "Kiến trúc thượng tầng chính trị – pháp lí định hình nhịp độ", "evidence": "chính sách mở cửa của giai cấp cầm quyền và thiết chế quốc tế mới là kiến trúc thượng tầng"},
+      {"left": "Mâu thuẫn cơ bản của CNTB", "right": "LLSX xã hội hóa toàn cầu vs chiếm hữu tư nhân TBCN", "evidence": "giữa tính chất xã hội hóa cao của lực lượng sản xuất toàn cầu với quan hệ chiếm hữu tư nhân tư bản chủ nghĩa"},
+      {"left": "Lối ra bền vững cho nước đang phát triển", "right": "Tự chủ LLSX kết hợp đấu tranh lập trật tự công bằng", "evidence": "xây dựng được lực lượng sản xuất độc lập, tự chủ và đấu tranh thiết lập trật tự quốc tế công bằng, bình đẳng."}
+    ]},
+    {"title": "5 cơ sở thẩm quyền đối xứng (Câu 7 V4)", "pairs": [
+      {"left": "Thẩm quyền thể chế", "right": "Chức vụ, quy tắc hiến định hoặc điều lệ IGO/tập đoàn", "evidence": "Bắt nguồn từ vị trí và quy tắc hiến định trong bộ máy nhà nước"},
+      {"left": "Thẩm quyền chuyên môn", "right": "Cộng đồng tri thức IPCC, dễ suy giảm khi bị chính trị hóa", "evidence": "Cộng đồng tri thức chuyên môn (epistemic communities như Ủy ban Liên chính phủ về Biến đổi Khí hậu IPCC)"},
+      {"left": "Thẩm quyền nguyên tắc", "right": "Cường quốc chuẩn mực (EU) và các INGO (ICRC, Ân xá)", "evidence": "Các INGO (Ủy ban Chữ thập đỏ quốc tế ICRC, Tổ chức Ân xá Quốc tế, Bác sĩ không biên giới)"},
+      {"left": "Thẩm quyền năng lực", "right": "Vốn, công nghệ lõi, viện trợ tài chính và hạ tầng số", "evidence": "Các MNC, tập đoàn công nghệ nền tảng và quỹ từ thiện tư nhân lớn (Quỹ Gates, liên minh GAVI) kiểm soát vốn"}
+    ]}
+  ]
+}

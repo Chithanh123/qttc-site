@@ -1,0 +1,775 @@
+{
+ "videos": [
+  {
+   "key": "q1-imf",
+   "topics": [
+    "q1"
+   ],
+   "yt": "15d818t9UZ0",
+   "title": "What is Globalization?",
+   "channel": "IMF",
+   "lang": "en",
+   "duration_min": 4,
+   "note": "IMF giải thích ngắn gọn toàn cầu hóa là gì và các dòng chảy kinh tế xuyên biên giới."
+  },
+  {
+   "key": "q1-cfr",
+   "topics": [
+    "q1"
+   ],
+   "yt": "wLNp3kgBuuQ",
+   "title": "What Is Globalization? Understand Our Interconnected World",
+   "channel": "CFR Education",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "CFR Education: lịch sử, động lực và hệ quả của thế giới liên kết — đúng tinh thần 'định nghĩa có giá trị giải thích'."
+  },
+  {
+   "key": "q1-itu",
+   "topics": [
+    "q1"
+   ],
+   "yt": "0AyJ4GKaBNQ",
+   "title": "ITU – The Origins of the International Telecommunications Union, the Telegraph (1/5)",
+   "channel": "geneveMonde_ch",
+   "lang": "en",
+   "duration_min": 6,
+   "note": "Lịch sử điện báo và sự ra đời ITU năm 1865 — mốc mở đầu chặng 1 của 4 chặng lịch sử."
+  },
+  {
+   "key": "q1-slow",
+   "topics": [
+    "q1"
+   ],
+   "yt": "niqfuX2GAUA",
+   "title": "Globalization is not slowing down, but will be increasingly virtual",
+   "channel": "CNBC International Live",
+   "lang": "en",
+   "duration_min": 6,
+   "note": "Tranh luận 'slowbalisation' — nối với câu hỏi chững lại hay đảo chiều sau 2008."
+  },
+  {
+   "key": "q2-itu",
+   "topics": [
+    "q2"
+   ],
+   "yt": "f2reVdL3mbE",
+   "title": "2.9 billion people still offline — ITU Facts and Figures 2021",
+   "channel": "ITU",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "ITU: khoảng trống số hóa giữa các nhóm nước — minh chứng 'bất đối xứng và không đồng đều'."
+  },
+  {
+   "key": "q2-digital",
+   "topics": [
+    "q2"
+   ],
+   "yt": "E7EHQ5qplWs",
+   "title": "Digital Globalization",
+   "channel": "Systems Innovation Network",
+   "lang": "en",
+   "duration_min": 5,
+   "note": "Toàn cầu hóa số: dữ liệu, nền tảng và dòng chảy kỹ thuật số phi lãnh thổ."
+  },
+  {
+   "key": "q3-dw",
+   "topics": [
+    "q3"
+   ],
+   "yt": "8LZ6DbLXT_4",
+   "title": "The Truth Behind Global Inequality",
+   "channel": "DW News",
+   "lang": "en",
+   "duration_min": 13,
+   "note": "DW News phân tích bất bình đẳng toàn cầu — hai mặt 'giãn/thu hẹp' của khoảng cách phát triển."
+  },
+  {
+   "key": "q3-cnbc",
+   "topics": [
+    "q3"
+   ],
+   "yt": "41y4c1Oi5Uo",
+   "title": "Why The Inequality Gap Is Growing Between Rich And Poor",
+   "channel": "CNBC",
+   "lang": "en",
+   "duration_min": 8,
+   "note": "Cơ chế tích lũy lợi thế làm giãn khoảng cách giàu–nghèo."
+  },
+  {
+   "key": "q3-ted",
+   "topics": [
+    "q3"
+   ],
+   "yt": "rEnf_CFoyv0",
+   "title": "Is inequality inevitable?",
+   "channel": "TED-Ed",
+   "lang": "en",
+   "duration_min": 8,
+   "note": "TED-Ed: bất bình đẳng có cấu trúc hay không — dùng để mở 'tiêu chí đánh giá'."
+  },
+  {
+   "key": "q5-korczyk",
+   "topics": [
+    "q5"
+   ],
+   "yt": "r4Fn3qU2PQ0",
+   "title": "Global Governance in International Relations explained",
+   "channel": "Korczyk's Class",
+   "lang": "en",
+   "duration_min": 9,
+   "note": "Bài giảng ngắn về quản trị toàn cầu — khung 5 thành tố và các khoảng trống."
+  },
+  {
+   "key": "q5-fao",
+   "topics": [
+    "q5"
+   ],
+   "yt": "CUWiW8RqWSM",
+   "title": "FAO Policy Series: Global Governance",
+   "channel": "FAO",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "FAO: quản trị toàn cầu trong một lĩnh vực cụ thể (lương thực–nông nghiệp)."
+  },
+  {
+   "key": "q5-gigg",
+   "topics": [
+    "q5"
+   ],
+   "yt": "3ENNcpWMfiA",
+   "title": "Global Challenges N°7 | What is at Stake in Current Global Governance?",
+   "channel": "Geneva Graduate Institute",
+   "lang": "en",
+   "duration_min": 6,
+   "note": "Geneva Graduate Institute: những điểm nghẽn hiện nay của quản trị toàn cầu."
+  },
+  {
+   "key": "q6-zerbe",
+   "topics": [
+    "q6"
+   ],
+   "yt": "PnFrkPCQj_Y",
+   "title": "Global Governance and Multilateralism: How the World Works Without a World Government",
+   "channel": "Noah Zerbe",
+   "lang": "en",
+   "duration_min": 19,
+   "note": "'Quản trị không có chính phủ thế giới' — bản chất phi tập trung và đa phương."
+  },
+  {
+   "key": "q6-covid",
+   "topics": [
+    "q6"
+   ],
+   "yt": "VEt2UaJNpnY",
+   "title": "Did Global Health Bodies Fail to Stop COVID-19?",
+   "channel": "TVO Today",
+   "lang": "en",
+   "duration_min": 26,
+   "note": "Tranh luận vai trò WHO trong COVID-19 — minh họa 7 đặc điểm hai mặt."
+  },
+  {
+   "key": "q6-ifc",
+   "topics": [
+    "q6"
+   ],
+   "yt": "OTE4-M55z_Q",
+   "title": "How COVID-19 revealed global inequality and need for cooperation",
+   "channel": "IFC",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "COVID-19 bộc lộ nhu cầu hợp tác và bất bình đẳng — nối với Câu 6 và Câu 14."
+  },
+  {
+   "key": "q7-nsa",
+   "topics": [
+    "q7"
+   ],
+   "yt": "4eYe-cqHjK0",
+   "title": "Non-State Actors in Global Politics",
+   "channel": "Noah Zerbe",
+   "lang": "en",
+   "duration_min": 16,
+   "note": "Chủ thể phi nhà nước: NGO, MNC, IGO và các cơ sở thẩm quyền của họ."
+  },
+  {
+   "key": "q7-state",
+   "topics": [
+    "q7"
+   ],
+   "yt": "PEyat4SEiBg",
+   "title": "State and Non-State Actors in Global Politics",
+   "channel": "Korczyk's Class",
+   "lang": "en",
+   "duration_min": 7,
+   "note": "So sánh nhà nước vs phi nhà nước — nền tảng cho bảng 4 tiêu chí."
+  },
+  {
+   "key": "q7-mnc",
+   "topics": [
+    "q7"
+   ],
+   "yt": "e987-GfIhpc",
+   "title": "Profit & Power: Multinational Corporations in World Politics",
+   "channel": "Noah Zerbe",
+   "lang": "en",
+   "duration_min": 14,
+   "note": "Quyền lực của công ti đa quốc gia — 'người quản trị toàn cầu' giàu có nhất."
+  },
+  {
+   "key": "q8-unctc",
+   "topics": [
+    "q8"
+   ],
+   "yt": "DCzILIGYxlc",
+   "title": "Explainer: What is United Nations Counter-Terrorism Centre?",
+   "channel": "United Nations",
+   "lang": "en",
+   "duration_min": 10,
+   "note": "UN: kiến trúc chống khủng bố của hệ thống LHQ khi chưa có định nghĩa chung."
+  },
+  {
+   "key": "q8-definition",
+   "topics": [
+    "q8"
+   ],
+   "yt": "0u7SmvvCMdI",
+   "title": "Counter Terrorism International Legal Framework: no consensus on a common definition of terrorism",
+   "channel": "Martin BOZZI",
+   "lang": "en",
+   "duration_min": 5,
+   "note": "Vì sao không có định nghĩa 'khủng bố' chung — song đề 'kẻ khủng bố/chiến sĩ tự do'."
+  },
+  {
+   "key": "q9-amnesty",
+   "topics": [
+    "q9"
+   ],
+   "yt": "Tq3apgHeMbw",
+   "title": "Is The Death Penalty on the Rise? Amnesty International Death Penalty Report",
+   "channel": "Amnesty International",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "Amnesty: số liệu án tử trên thế giới — nối với 2.707 vụ hành quyết năm 2025."
+  },
+  {
+   "key": "q9-moratorium",
+   "topics": [
+    "q9"
+   ],
+   "yt": "qq-3XCJfUXA",
+   "title": "India Votes Against UN Death Penalty Moratorium As 133 Nations Back Global Call",
+   "channel": "NewsX Live",
+   "lang": "en",
+   "duration_min": 4,
+   "note": "Bỏ phiếu nghị quyết Đại hội đồng UN về tạm hoãn thi hành án tử — chia rẽ critical states."
+  },
+  {
+   "key": "q10-journey",
+   "topics": [
+    "q10"
+   ],
+   "yt": "HFS45trbhLs",
+   "title": "The Journey of the Agreement on Fisheries Subsidies",
+   "channel": "World Trade Organization",
+   "lang": "en",
+   "duration_min": 4,
+   "note": "WTO: hành trình 21 năm đàm phán trợ cấp nghề cá — bối cảnh Fish 2."
+  },
+  {
+   "key": "q10-mc12",
+   "topics": [
+    "q10"
+   ],
+   "yt": "y07KIrkBi5g",
+   "title": "MC12 outcomes: the Agreement on Fisheries Subsidies",
+   "channel": "World Trade Organization",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "Kết quả MC12 2022 và phần việc còn lại (Giai đoạn 2)."
+  },
+  {
+   "key": "q10-iisd",
+   "topics": [
+    "q10"
+   ],
+   "yt": "VqFzgSHGjC8",
+   "title": "The WTO Agreement on Fisheries Subsidies: What it means and why it matters",
+   "channel": "IISD",
+   "lang": "en",
+   "duration_min": 11,
+   "note": "IISD phân tích điều khoản và ý nghĩa — phụ lục cho phần phân tích chính sách."
+  },
+  {
+   "key": "q11-france24",
+   "topics": [
+    "q11"
+   ],
+   "yt": "qRrxn-uNuKE",
+   "title": "Why is the WTO's dispute settlement system in crisis?",
+   "channel": "FRANCE 24 English",
+   "lang": "en",
+   "duration_min": 5,
+   "note": "FRANCE 24: khủng hoảng Cơ quan Phúc thẩm WTO — case study chính của Câu 11."
+  },
+  {
+   "key": "q11-cepr",
+   "topics": [
+    "q11"
+   ],
+   "yt": "mWC16OQgpCM",
+   "title": "The WTO dispute settlement system. Why it broke, and how to fix it",
+   "channel": "CEPR & VideoVox Economics",
+   "lang": "en",
+   "duration_min": 12,
+   "note": "CEPR: vì sao hệ thống vỡ và các phương án sửa — nguyên nhân gốc rễ."
+  },
+  {
+   "key": "q11-cigi",
+   "topics": [
+    "q11"
+   ],
+   "yt": "USY6WXze9sc",
+   "title": "Moving Forward from the WTO's Dispute Settlement Paralysis",
+   "channel": "CIGI",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "CIGI: MPIA và hướng đi sau tê liệt AB."
+  },
+  {
+   "key": "q12-reuters",
+   "topics": [
+    "q12"
+   ],
+   "yt": "BeAg05gSAeQ",
+   "title": "Vaccine patent waiver will not be enough, WTO chief says",
+   "channel": "Reuters",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "Reuters: tranh luận miễn trừ TRIPS cho vắc-xin COVID-19."
+  },
+  {
+   "key": "q12-nowthis",
+   "topics": [
+    "q12"
+   ],
+   "yt": "vG_KVZg0c9o",
+   "title": "How the TRIPS Agreement is Hindering Equitable Vaccine Distribution",
+   "channel": "NowThis Impact",
+   "lang": "en",
+   "duration_min": 6,
+   "note": "TRIPS và bất bình đẳng tiếp cận vắc-xin — mặt 'bảo hộ lợi nhuận độc quyền'."
+  },
+  {
+   "key": "q12-ho",
+   "topics": [
+    "q12"
+   ],
+   "yt": "UwGyE7Eo6bw",
+   "title": "Access to Medicine: WTO/TRIPS and Beyond",
+   "channel": "Cynthia Ho",
+   "lang": "en",
+   "duration_min": 22,
+   "note": "Bài giảng chuyên sâu TRIPS–y tế: flexibilities, Doha, Novartis."
+  },
+  {
+   "key": "q13-france24",
+   "topics": [
+    "q13"
+   ],
+   "yt": "27__nNI4FO8",
+   "title": "As it happened: Trump announces US withdrawal from Iran nuclear deal",
+   "channel": "FRANCE 24 English",
+   "lang": "en",
+   "duration_min": 11,
+   "note": "Mỹ rút JCPOA 2018 — bằng chứng chủ quyền can thiệp cả chiều 'rút lui'."
+  },
+  {
+   "key": "q13-un",
+   "topics": [
+    "q13"
+   ],
+   "yt": "tKyIlBOPcPE",
+   "title": "US Withdrawal from Iran Nuclear Deal — UN Chief Urges Continued Support",
+   "channel": "United Nations",
+   "lang": "en",
+   "duration_min": 1,
+   "note": "Phản ứng của LHQ trước việc rút khỏi thỏa thuận đa phương."
+  },
+  {
+   "key": "q13-vclt",
+   "topics": [
+    "q13"
+   ],
+   "yt": "Y2-Hav0MkLY",
+   "title": "Vienna Convention Law of Treaties — Treaty termination & Suspension",
+   "channel": "Lex Animata",
+   "lang": "en",
+   "duration_min": 2,
+   "note": "Công ước Viên 1969 về rút/suspend điều ước — nền tảng pháp lí của Câu 13."
+  },
+  {
+   "key": "q13-hrw",
+   "topics": [
+    "q13"
+   ],
+   "yt": "byhx2XTA_rY",
+   "title": "Antipersonnel Landmines | Explainer",
+   "channel": "Human Rights Watch",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "HRW về mìn sát thương và Công ước Ottawa — dẫn chứng rút điều ước 2025."
+  },
+  {
+   "key": "q14-who",
+   "topics": [
+    "q14"
+   ],
+   "yt": "hIS2KOmwxy4",
+   "title": "We need to prevent COVID-19 vaccine nationalism.",
+   "channel": "World Health Organization (WHO)",
+   "lang": "en",
+   "duration_min": 1,
+   "note": "WHO cảnh báo chủ nghĩa dân tộc vắc-xin — trục cạnh tranh 1."
+  },
+  {
+   "key": "q14-apartheid",
+   "topics": [
+    "q14"
+   ],
+   "yt": "Ev9wMBrRcsA",
+   "title": "Coronavirus pandemic: WHO raises concerns of 'vaccine apartheid'",
+   "channel": "FRANCE 24 English",
+   "lang": "en",
+   "duration_min": 3,
+   "note": "'Phân biệt chủng tộc vắc-xin' — minh họa trực tiếp mâu thuẫn lợi ích."
+  },
+  {
+   "key": "q14-covax",
+   "topics": [
+    "q14"
+   ],
+   "yt": "yCLR_-01fYw",
+   "title": "10 days, 20 countries, more than 10 million doses — COVAX rollout",
+   "channel": "WHO",
+   "lang": "en",
+   "duration_min": 1,
+   "note": "COVAX triển khai — giải pháp hợp tác toàn cầu cho hàng hóa công."
+  },
+  {
+   "key": "q15-g8",
+   "topics": [
+    "q15"
+   ],
+   "yt": "qWeaEglsEtE",
+   "title": "Bono and Geldof call on G8 to make good on Africa promises",
+   "channel": "AP Archive",
+   "lang": "en",
+   "duration_min": 4,
+   "note": "AP Archive: áp lực xã hội dân sự đòi G8 Gleneagles 2005 giữ lời hứa."
+  },
+  {
+   "key": "q15-cop",
+   "topics": [
+    "q15"
+   ],
+   "yt": "cqSCqjyy4bU",
+   "title": "India slams developed nations for failing climate finance commitments at COP30",
+   "channel": "DD India",
+   "lang": "en",
+   "duration_min": 6,
+   "note": "Nước đang phát triển phản đối cam kết tài chính không được giữ — khác biệt nguồn lực."
+  },
+  {
+   "key": "v4-dm",
+   "topics": [
+    "v4"
+   ],
+   "yt": "bGPSKZgFH70",
+   "title": "Ask Prof Wolff: Defining Historical and Dialectical Materialism",
+   "channel": "Democracy At Work",
+   "lang": "en",
+   "duration_min": 9,
+   "note": "Giáo sư Richard Wolff định nghĩa duy vật biện chứng & duy vật lịch sử."
+  },
+  {
+   "key": "v4-base",
+   "topics": [
+    "v4"
+   ],
+   "yt": "UCSGGATWiQc",
+   "title": "Base and Superstructure: The Marxist Analysis of Society",
+   "channel": "Marxism Today",
+   "lang": "en",
+   "duration_min": 11,
+   "note": "Cơ sở hạ tầng – kiến trúc thượng tầng: khung phân tích xuyên suốt bản V4."
+  },
+  {
+   "key": "v4-lenin",
+   "topics": [
+    "v4"
+   ],
+   "yt": "Hp9S3xmFaf0",
+   "title": "\"The State and Revolution\" (Lenin) in 15 Minutes",
+   "channel": "The Left Library",
+   "lang": "en",
+   "duration_min": 15,
+   "note": "Lênin về bản chất giai cấp của nhà nước — nền tảng Câu 7, Câu 13, Câu 14 bản V4."
+  },
+  {
+   "key": "v4-hcm",
+   "topics": [
+    "v4"
+   ],
+   "yt": "WrU8_Wez5nI",
+   "title": "TƯ TƯỞNG HỒ CHÍ MINH | Chương 1. Đối tượng, phương pháp nghiên cứu",
+   "channel": "Giáo trình Tư tưởng Hồ Chí Minh",
+   "lang": "vi",
+   "duration_min": 14,
+   "note": "Bài giảng tiếng Việt về môn Tư tưởng Hồ Chí Minh — phục vụ phần biện chứng V4."
+  }
+ ],
+ "photos": [
+  {
+   "key": "q1_port",
+   "topics": [
+    "q1"
+   ],
+   "file": "q1_port.jpg",
+   "title_vi": "Cảng container Los Angeles",
+   "caption_vi": "Cơ-ten-nơ hóa và cảng biển hiện đại — hạ tầng vật chất của thương mại toàn cầu mà Câu 1 gọi là 'điều kiện cần' từ công nghệ giao thông.",
+   "author": "Downtowngal",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Container_ship_NYK_Themis_at_the_Port_of_Los_Angeles.jpg"
+  },
+  {
+   "key": "q1_telegraph",
+   "topics": [
+    "q1"
+   ],
+   "file": "q1_telegraph.jpg",
+   "title_vi": "Trạm điện báo Ấn–Âu 1865 (khắc gỗ)",
+   "caption_vi": "Mạng điện báo thế kỉ XIX — công nghệ mở đầu cho hợp tác kĩ thuật quốc tế, dẫn tới Liên minh Điện báo quốc tế (ITU) ngày 17/5/1865.",
+   "author": "Unidentified engraver",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Indo-European_Telegraph._Mussendom_Station,_Elphinstone_Inlet,_Persian_Gulf_-_ILN_1865.jpg"
+  },
+  {
+   "key": "q2_datacenter",
+   "topics": [
+    "q2"
+   ],
+   "file": "q2_datacenter.jpg",
+   "title_vi": "Trung tâm dữ liệu (server racks)",
+   "caption_vi": "Hạ tầng số — nền tảng của 'số hóa và phi lãnh thổ hóa' và dòng chảy dữ liệu xuyên biên giới trong 7 đặc điểm của Câu 2.",
+   "author": "Carl Lender",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
+  },
+  {
+   "key": "q5_unga",
+   "topics": [
+    "q5",
+    "q15"
+   ],
+   "file": "q5_unga.jpg",
+   "title_vi": "Diễn đàn Đại hội đồng LHQ",
+   "caption_vi": "Hội trường Đại hội đồng Liên hợp quốc — nơi đàm phán các chuẩn mực và nghị quyết toàn cầu gắn với khung 5 khoảng trống.",
+   "author": "内閣官房内閣広報室 (Cabinet Public Affairs Office, Japan)",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_delivered_a_general_debate_speech_during_2022_UNGA_(7).jpg"
+  },
+  {
+   "key": "q6_who",
+   "topics": [
+    "q6"
+   ],
+   "file": "q6_who.jpg",
+   "title_vi": "Trụ sở Tổ chức Y tế thế giới (WHO), Geneva",
+   "caption_vi": "Trụ sở WHO — chủ thể liên chính phủ trung tâm của quản trị y tế toàn cầu, minh họa cho 'đa chủ thể, đa cấp' ở Câu 6.",
+   "author": "Yann Forget",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg"
+  },
+  {
+   "key": "q7_ngo",
+   "topics": [
+    "q7"
+   ],
+   "file": "q7_ngo.jpg",
+   "title_vi": "Biểu tình chống WTO tại Seattle 1999",
+   "caption_vi": "Xã hội dân sự biểu tình bên ngoài Hội nghị Bộ trưởng WTO Seattle 1999 — chủ thể phi nhà nước tạo áp lực định hình chương trình nghị sự.",
+   "author": "Carwil",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:WTO_Protests-Seattle-Marchers-29Nov1999.jpg"
+  },
+  {
+   "key": "q8_unsc",
+   "topics": [
+    "q8"
+   ],
+   "file": "q8_unsc.jpg",
+   "title_vi": "Phiên họp Hội đồng Bảo an LHQ",
+   "caption_vi": "Hội đồng Bảo an họp về chống khủng bố — nơi định nghĩa 'khủng bố' vấp phải bất đồng chính trị của ủy ban 6 và dự thảo CCIT.",
+   "author": "U.S. Department of the Treasury",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Jack_Lew_at_the_United_Nations_Security_Council_(23521420089).jpg"
+  },
+  {
+   "key": "q9_amnesty",
+   "topics": [
+    "q9"
+   ],
+   "file": "q9_amnesty.jpg",
+   "title_vi": "Chiến dịch phá bỏ án tử hình của Amnesty",
+   "caption_vi": "Nhà kiến tạo chuẩn mực (norm entrepreneurs) vận động 'END THE DEATH PENALTY NOW!' — hình ảnh trực tiếp của vòng đời chuẩn mực ở Câu 9.",
+   "author": "Foreign and Commonwealth Office (UK)",
+   "license": "OGL v1.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lewes_Amnesty_Group_(6515359669).jpg"
+  },
+  {
+   "key": "q9_dp",
+   "topics": [
+    "q9"
+   ],
+   "file": "q9_dp.jpg",
+   "title_vi": "Ngày thế giới chống án tử hình",
+   "caption_vi": "Biểu tình 'ABOLISH Death Penalty' nhân Ngày thế giới chống án tử hình 10/10 — áp lực xã hội hóa chuẩn mực qua khen/chê.",
+   "author": "World Coalition Against the Death Penalty",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:NHCADP_Protest_-_World_Day_Against_the_Death_Penalty_-_2937014679.jpg"
+  },
+  {
+   "key": "q10_trawler",
+   "topics": [
+    "q10"
+   ],
+   "file": "q10_trawler.jpg",
+   "title_vi": "Tàu đánh cá công nghiệp",
+   "caption_vi": "Đoàn tàu vét biển công nghiệp — 'đàn cá ngoài khơi' là tài nguyên chung khiến Fish 2 trở thành bài toán hàng hóa công.",
+   "author": "Christian Ferrer",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Two_trawlers_in_S%C3%A8te.jpg"
+  },
+  {
+   "key": "q11_wto",
+   "topics": [
+    "q11"
+   ],
+   "file": "q11_wto.jpg",
+   "title_vi": "Hội nghị Bộ trưởng WTO (MC11, Buenos Aires 2017)",
+   "caption_vi": "Hội nghị Bộ trưởng WTO — cấp cao nhất của thể chế thương mại đang chịu khủng hoảng Cơ quan Phúc thẩm.",
+   "author": "World Trade Organization",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:WTO_Ministerial_Conference_2017_(38106748176).jpg"
+  },
+  {
+   "key": "q11_cwr",
+   "topics": [
+    "q11"
+   ],
+   "file": "q11_cwr.jpg",
+   "title_vi": "Trụ sở WTO — Centre William Rappard, Geneva",
+   "caption_vi": "Trụ sở WTO tại Geneva — 'luật chơi' của thương mại đa phương ra đời và thiếu túc số từ tòa phúc thẩm này.",
+   "author": "Jérémy Toma",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Centre_William-Rappard_1.jpg"
+  },
+  {
+   "key": "q12_vaccine",
+   "topics": [
+    "q12"
+   ],
+   "file": "q12_vaccine.jpg",
+   "title_vi": "Lọ vắc-xin COVID-19 Moderna",
+   "caption_vi": "Vắc-xin gắn bằng sáng chế — bối cảnh tranh luận TRIPS waiver và quyền sở hữu trí tuệ vs quyền sống.",
+   "author": "U.S. Air Force / Anna Nolte",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Moderna_COVID-19_vaccine.jpg"
+  },
+  {
+   "key": "q13_jcpoa",
+   "topics": [
+    "q13"
+   ],
+   "file": "q13_jcpoa.jpg",
+   "title_vi": "Ký kết JCPOA tại Viên (14/7/2015)",
+   "caption_vi": "Ảnh nhóm P5+1 và Iran sau khi đạt thỏa thuận hạt nhân — điều ước đa phương mà Mỹ đơn phương rút năm 2018.",
+   "author": "U.S. Department of State",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Poses_for_a_Group_Photo_With_Fellow_EU,_P5%2B1_Foreign_Ministers_and_Iranian_Foreign_Minister_Zarif_After_Reaching_Iran_Nuclear_Deal.jpg"
+  },
+  {
+   "key": "q14_covax",
+   "topics": [
+    "q14"
+   ],
+   "file": "q14_covax.jpg",
+   "title_vi": "Lô vắc-xin COVAX về Việt Nam",
+   "caption_vi": "Nhân viên UNICEF nhận lô vắc-xin COVAX — hàng hóa công toàn cầu giữa cạnh tranh lợi ích quốc gia.",
+   "author": "Truong Viet Hung",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:UNICEF-Covid-Impstoff-Lieferung_nach_Vietnam_2019.jpg"
+  },
+  {
+   "key": "q15_cop",
+   "topics": [
+    "q15"
+   ],
+   "file": "q15_cop.jpg",
+   "title_vi": "Phiên khai mạc COP22, Marrakech 2016",
+   "caption_vi": "Phiên cấp cao COP22 về biến đổi khí hậu — nơi khác biệt nguồn lực và lợi ích quyết định cam kết.",
+   "author": "Press Information Department (Bangladesh)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:COP_22_High_Level_Segment_Opening_Session_Prime_Minister_Sheikh_Hasina_Marrakech_Morocco_2016-11-15.jpg"
+  },
+  {
+   "key": "v4_marx",
+   "topics": [
+    "v4"
+   ],
+   "file": "v4_marx.jpg",
+   "title_vi": "Karl Marx (ảnh chụp 1875)",
+   "caption_vi": "Karl Marx — người đặt nền lí luận duy vật lịch sử mà bản V4 dùng để đọc lại 5 khoảng trống quản trị.",
+   "author": "John Jabez Edwin Mayall",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Karl_Marx_001.jpg"
+  },
+  {
+   "key": "v4_lenin",
+   "topics": [
+    "v4"
+   ],
+   "file": "v4_lenin.jpg",
+   "title_vi": "V.I. Lênin (1920)",
+   "caption_vi": "V.I. Lênin — 'Nhà nước và cách mạng' là chìa khóa V4 dùng để bóc tách bản chất giai cấp của chủ quyền và 'lợi ích quốc gia'.",
+   "author": "Pavel Zhukov",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Vladimir_Lenin_in_July_1920_by_Pavel_Zhukov.jpg"
+  },
+  {
+   "key": "v4_hcm",
+   "topics": [
+    "v4"
+   ],
+   "file": "v4_hcm.jpg",
+   "title_vi": "Chủ tịch Hồ Chí Minh (1946)",
+   "caption_vi": "Chủ tịch Hồ Chí Minh — tư tưởng về độc lập dân tộc và nhân quyền được bản V4 vận dụng để vạch trần tiêu chuẩn kép.",
+   "author": "Unknown author",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946_and_signature_(cropped).jpg"
+  },
+  {
+   "key": "q2_datacenter",
+   "topics": [
+    "q2"
+   ],
+   "file": "q2_datacenter.jpg",
+   "title_vi": "Trung tâm dữ liệu",
+   "caption_vi": "Hạ tầng số — nền tảng của số hóa, phi lãnh thổ hóa và dòng chảy dữ liệu xuyên biên giới trong 7 đặc điểm ở Câu 2.",
+   "author": "Carl Lender",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
+  }
+ ]
+}

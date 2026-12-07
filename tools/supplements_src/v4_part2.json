@@ -1,0 +1,338 @@
+{
+  "version": "v4",
+  "questions": {
+    "q8": {
+      "quiz": [
+        {"q": "Theo V4, vì sao lí thuyết độc quyền bạo lực hợp pháp của Max Weber chưa đủ giải thích bế tắc định nghĩa 'khủng bố'?",
+         "options": ["Vì bỏ sót bản chất đế quốc: các cường quốc loại trừ 'khủng bố nhà nước' để miễn trừ xâm lược và dán nhãn phong trào giải phóng dân tộc", "Vì Max Weber chưa từng nghiên cứu về nhà nước hiện đại", "Vì Hội Quốc Liên đã thông qua định nghĩa khủng bố hoàn chỉnh năm 1936", "Vì chủ thể phi nhà nước không bao giờ sử dụng bạo lực"],
+         "answer": 0,
+         "why": "Đế quốc dùng định nghĩa như vũ khí diễn ngôn để hợp thức hóa không kích, cấm vận của mình và phi chính danh hóa kháng chiến.",
+         "evidence": "Nếu chỉ dừng lại ở khái niệm độc quyền bạo lực hợp pháp của Max Weber sẽ bỏ sót bản chất đế quốc của cuộc tranh chấp này."},
+        {"q": "Chủ tịch Hồ Chí Minh đã vạch trần thủ đoạn diễn ngôn nào của thực dân phương Tây trong Bản án chế độ thực dân Pháp (1925)?",
+         "options": ["Tự phong là đại diện 'văn minh' và gọi mọi cuộc đấu tranh giành độc lập của nhân dân thuộc địa là 'phiến loạn' hay 'khủng bố'", "Ủng hộ quyền tự quyết vô điều kiện của các dân tộc thuộc địa", "Xóa bỏ hoàn toàn mọi lực lượng vũ trang tại thuộc địa", "Trao quyền định nghĩa khủng bố cho Đại hội đồng Liên hợp quốc"],
+         "answer": 0,
+         "why": "Cùng một thủ đoạn: thực dân – đế quốc nắm quyền đặt tên để bảo vệ bạo lực thống trị và lên án phong trào giải phóng dân tộc.",
+         "evidence": "chúng tự phong mình là đại diện của \"văn minh\" và \"chân lí phổ quát\", trong khi gọi mọi cuộc đấu tranh giành độc lập của nhân dân Việt Nam và Algeria là \"phiến loạn\" hay \"khủng bố\"."},
+        {"q": "Phong trào hay nhân vật giải phóng dân tộc nào từng bị các nước phương Tây dán nhãn 'khủng bố' theo V4?",
+         "options": ["Nelson Mandela (và Đại hội Dân tộc Phi ANC trước đây) cùng các lực lượng kháng chiến Palestine", "Các tập đoàn năng lượng hóa thạch tại Mỹ", "Liên minh Điện báo quốc tế ITU", "Hội đồng Nhân quyền Liên hợp quốc"],
+         "answer": 0,
+         "why": "Trong khi bác bỏ khái niệm khủng bố nhà nước cho chiến tranh xâm lược của mình, đế quốc dán nhãn khủng bố cho kháng chiến.",
+         "evidence": "sẵn sàng dán nhãn \"khủng bố\" cho các phong trào đấu tranh giải phóng dân tộc như Nelson Mandela (và Đại hội Dân tộc Phi ANC trước đây) hay các lực lượng kháng chiến Palestine."},
+        {"q": "Tại sao xung đột tại Gaza từ năm 2023 làm phân cực cao tại Ủy ban 6 (Pháp lí) và đẩy CCIT vào đóng băng?",
+         "options": ["Khoét sâu đối đầu giữa nhóm nước bảo vệ quyền tự quyết với phương Tây muốn loại trừ lực lượng vũ trang chính quy và hưởng lợi từ 'sự mơ hồ có chủ đích'", "Vì Dự thảo CCIT chưa từng được đàm phán từ năm 1996", "Vì UNOCT đã giải thể vào năm 2023", "Vì 19 công ước chuyên ngành đã bị hủy bỏ đồng loạt"],
+         "answer": 0,
+         "why": "Các cường quốc đã có công cụ thực dụng như NQ 1373, FATF và 19 công ước rời rạc nên hưởng lợi từ sự mơ hồ có chủ đích.",
+         "evidence": "xung đột tại Gaza từ năm 2023 làm phân cực tại Ủy ban 6 (Pháp lí) Đại hội đồng UN tăng cao; đồng thời các cường quốc đã có công cụ thực dụng thay thế"},
+        {"q": "Theo V4, nhận thức là quá trình đóng khung mang ba đặc tính nào (gắn quyền lực sản sinh của Barnett và Duvall 2005)?",
+         "options": ["Không trung lập, có tính diễn ngôn và có sức mạnh quy định hành vi", "Hoàn toàn khách quan, phi chính trị và không tạo hệ quả", "Chỉ tồn tại trong phòng thí nghiệm vật lí", "Luôn đạt đồng thuận tuyệt đối trước khi hành động"],
+         "answer": 0,
+         "why": "Chủ thể kiểm soát quyền định nghĩa vấn đề nắm lợi thế áp đặt chuẩn mực và chính sách.",
+         "evidence": "Nhận thức là quá trình đóng khung (framing) và kiến tạo diễn ngôn (discourse), mang ba đặc tính: không trung lập, có tính diễn ngôn và có sức mạnh quy định hành vi"}
+      ],
+      "timeline": [
+        {"year": 1925, "label": "Bản án chế độ thực dân Pháp", "event": "Chủ tịch Hồ Chí Minh vạch trần thủ đoạn thực dân tự xưng 'văn minh' và gọi đấu tranh độc lập là 'phiến loạn'.", "evidence": "(đặc biệt trong tác phẩm Bản án chế độ thực dân Pháp năm 1925), Chủ tịch Hồ Chí Minh đã vạch trần thủ đoạn của chủ nghĩa thực dân phương Tây"},
+        {"year": 1936, "label": "Hội Quốc Liên bàn định nghĩa", "event": "Nỗ lực pháp điển hóa định nghĩa khủng bố ở cấp quốc tế khởi đầu từ năm 1936 nhưng bế tắc.", "evidence": "Từ Hội Quốc Liên (năm 1936) tới Dự thảo Công ước Toàn diện về Chống khủng bố quốc tế (CCIT"},
+        {"year": 1996, "label": "Đàm phán Dự thảo CCIT", "event": "Bắt đầu đàm phán CCIT tại Ủy ban 6 Đại hội đồng UN, kéo dài 30 năm tới 2026 vẫn bế tắc.", "evidence": "Dự thảo Công ước Toàn diện về Chống khủng bố quốc tế (CCIT, đàm phán từ năm 1996 đến nay, tiếp tục bế tắc tại Ủy ban 6"},
+        {"year": 2004, "label": "Ban Công tác Cấp cao UN", "event": "Khái quát mặt hành vi của khủng bố nhưng vẫn không vượt qua được bất đồng về khủng bố nhà nước.", "evidence": "Dù Ban Công tác Cấp cao UN (năm 2004) đã khái quát rõ mặt hành vi"},
+        {"year": 2023, "label": "Xung đột Gaza làm tăng phân cực", "event": "Từ năm 2023 phân cực tại Ủy ban 6 tăng cao giữa các cường quốc NATO/Israel và nhóm OIC/nước đang phát triển.", "evidence": "xung đột tại Gaza từ năm 2023 làm phân cực tại Ủy ban 6 (Pháp lí) Đại hội đồng UN tăng cao"}
+      ],
+      "numbers": [
+        {"value": "19 công ước", "meaning": "Số công ước chuyên ngành rời rạc cấm từng hành vi riêng lẻ thay cho một định nghĩa chung công bằng.", "evidence": "các nước mới chỉ thông qua được 19 công ước chuyên ngành cấm từng hành vi riêng lẻ"}
+      ],
+      "concepts": [
+        {"term": "Vũ khí hóa tri thức & Quyền lực sản sinh", "def": "Khái niệm pháp lí không trung lập: cường quốc dùng quyền định nghĩa để miễn trừ 'khủng bố nhà nước' và dán nhãn phong trào giải phóng dân tộc.", "evidence": "định nghĩa \"khủng bố\" là vũ khí diễn ngôn của chủ nghĩa đế quốc nhằm hợp thức hóa bạo lực nhà nước của chính mình và phi chính danh hóa phong trào giải phóng dân tộc."},
+        {"term": "Sự mơ hồ có chủ đích", "def": "Cường quốc giữ định nghĩa chung mơ hồ để duy trì công cụ thực dụng (NQ 1373, FATF) và linh hoạt trừng phạt đối thủ theo tiêu chuẩn kép.", "evidence": "hưởng lợi từ \"sự mơ hồ có chủ đích\"."}
+      ]
+    },
+    "q9": {
+      "quiz": [
+        {"q": "Bản V4 vận dụng tư tưởng Hồ Chí Minh để vạch trần 'tiêu chuẩn kép đạo đức giả' nào của EU trong vấn đề án tử hình?",
+         "options": ["Cấm xuất khẩu thuốc tiêm tử hình sang Mỹ và rao giảng 'quyền sống' cho châu Á, nhưng tài trợ tuần tra biên giới khiến hàng nghìn người di cư chết đuối trên Địa Trung Hải", "EU duy trì án tử hình cho mọi tội danh trong nước", "EU không phải là thành viên của Hội đồng châu Âu", "EU xuất khẩu thuốc tiêm tử hình sang toàn bộ châu Phi"],
+         "answer": 0,
+         "why": "Sự đối lập giữa bảo vệ quyền sống trên văn bản với tước đoạt quyền sống của người di cư phương Nam phơi bày bản chất giai cấp của chuẩn mực phương Tây.",
+         "evidence": "chính các chính phủ EU lại rót hàng tỉ EUR tài trợ lực lượng tuần tra biên giới quân sự hóa (như cơ quan Frontex trên Địa Trung Hải) và thỏa thuận ngăn chặn người tị nạn, đẩy hàng nghìn người di cư"},
+        {"q": "Theo số liệu cuối năm 2025 trong V4, nghịch lí 'đa số quốc gia đối lập đa số dân số' thể hiện như thế nào?",
+         "options": ["145 nước đã bãi bỏ trên luật định hoặc thực tế, nhưng ~50 nước duy trì lại chiếm hơn một nửa dân số thế giới và ghi nhận 2.707 vụ hành quyết năm 2025", "Chỉ có 17 nước trên thế giới bãi bỏ án tử hình", "Số vụ hành quyết năm 2025 giảm 78% so với năm 2024", "Mọi quốc gia châu Á đều đã kí OP2-ICCPR"],
+         "answer": 0,
+         "why": "Các critical states đông dân (Mỹ, Trung Quốc, Ấn Độ, Nhật Bản, Iran...) đứng ngoài khiến chuẩn mực chưa thành jus cogens toàn cầu.",
+         "evidence": "Khoảng 50 quốc gia duy trì án tử hình (retentionist) chiếm hơn một nửa dân số thế giới và gồm các critical states hàng đầu"},
+        {"q": "Bốn cơ chế liên kết xuyên biên giới biến án tử hình từ phán quyết nội địa thành vấn đề quản trị toàn cầu gồm những gì?",
+         "options": ["Bế tắc dẫn độ (non-refoulement), bảo hộ lãnh sự (Điều 36 Công ước Viên 1963), kiểm soát chuỗi dược phẩm và điều kiện hóa đối ngoại", "Thuế quan hải quan, hạn ngạch thủy sản, bảo hộ bằng sáng chế và hiệp định số", "Quỹ Tiền tệ quốc tế, Ngân hàng Thế giới, G20 và G8", "Chủ quyền mạng, dữ liệu lớn, CBAM và DEPA"],
+         "answer": 0,
+         "why": "Án lệ Soering (1989), LaGrand (2001)/Avena (2004), lệnh cấm xuất khẩu sodium thiopental và điều kiện gia nhập EU kết nối xuyên biên giới.",
+         "evidence": "các cơ chế dẫn độ, bảo hộ lãnh sự, chuỗi cung ứng dược phẩm và điều kiện hóa đối ngoại đã biến một hình phạt tư pháp nội địa thành vấn đề quản trị xuyên biên giới thực chất"},
+        {"q": "Theo V4, dưới chủ nghĩa tư bản, các cường quốc phương Tây thường sử dụng chuẩn mực như thế nào đối với các nước đang phát triển?",
+         "options": ["Biến chuẩn mực của riêng mình thành 'chân lí phổ quát' và điều kiện tiếp cận thị trường, vốn vay để tạo đòn bẩy đối ngoại", "Áp dụng bình đẳng không phân biệt đồng minh hay đối thủ", "Để cho các nước phương Nam tự soạn thảo toàn bộ điều kiện gia nhập EU", "Loại bỏ hoàn toàn mọi điều kiện hóa trong thỏa thuận thương mại"],
+         "answer": 0,
+         "why": "Chuẩn mực nhân quyền được gắn với đòn bẩy thương mại và chính danh, nhưng luôn bị giới hạn bởi lợi ích địa chính trị (như với Mỹ, Nhật Bản).",
+         "evidence": "các cường quốc phương Tây thường biến chuẩn mực của riêng mình thành \"chân lí phổ quát\" và điều kiện tiếp cận thị trường, vốn vay để áp đặt lên các nước đang phát triển."},
+        {"q": "Vì sao EU không đánh đổi liên minh chiến lược với Mỹ hay Nhật Bản để cưỡng ép xóa bỏ án tử hình tức khắc?",
+         "options": ["Vì chi phí ngoại ứng vật chất thấp hơn khí hậu hay dịch bệnh và chuẩn mực bị giới hạn bởi lợi ích địa chính trị", "Vì Mỹ và Nhật Bản đã xóa bỏ hoàn toàn án tử hình từ năm 1989", "Vì EU không có quyền kiểm soát xuất khẩu hàng hóa", "Vì Tòa án Công lý quốc tế đã cấm mọi hình thức vận động nhân quyền"],
+         "answer": 0,
+         "why": "Xóa bỏ án tử hình nằm ở mức ưu tiên trung bình (ngách thể chế hóa) và chịu chi phối bởi tính toán liên minh của các nước tư bản.",
+         "evidence": "chi phí ngoại ứng vật chất về an ninh hay kinh tế mà án tử hình của một nước gây ra cho nước khác thấp hơn so với biến đổi khí hậu hay dịch bệnh, nên EU không đánh đổi liên minh chiến lược với Mỹ, Nhật Bản hay Ấn Độ"}
+      ],
+      "timeline": [
+        {"year": 1966, "label": "Công ước ICCPR (Điều 6)", "event": "Thể chế hóa quyền sống nhưng giữ ngoại lệ cho 'các tội ác nghiêm trọng nhất' tại Điều 6(2).", "evidence": "(Điều 6 ICCPR năm 1966, Nghị định thư OP2-ICCPR năm 1989"},
+        {"year": 1989, "label": "Án lệ Soering & OP2-ICCPR", "event": "ECtHR tạo nút thắt dẫn độ (non-refoulement) và thông qua Nghị định thư tùy chọn thứ hai.", "evidence": "Án lệ Soering v. United Kingdom (năm 1989) của Tòa án Nhân quyền châu Âu (ECtHR)"},
+        {"year": 2001, "label": "Vụ LaGrand tại ICJ", "event": "ICJ phán quyết về vi phạm quyền thông báo lãnh sự theo Điều 36 Công ước Viên 1963.", "evidence": "vụ LaGrand (Đức kiện Mỹ, năm 2001) và vụ Avena (Mexico kiện Mỹ, năm 2004)"},
+        {"year": 2024, "label": "Nghị quyết 79/179 Đại hội đồng UN", "event": "Đạt kỉ lục 130 phiếu thuận kêu gọi tạm hoãn thi hành án tử hình (tháng 12/2024).", "evidence": "Nghị quyết 79/179 của Đại hội đồng UN (tháng 12 năm 2024) kêu gọi tạm hoãn thi hành án đạt kỉ lục 130 phiếu thuận."},
+        {"year": 2025, "label": "145 nước bãi bỏ vs 2.707 vụ", "event": "Cuối 2025 có 145 nước bãi bỏ trên luật/thực tế nhưng vẫn ghi nhận ít nhất 2.707 vụ hành quyết (+78%).", "evidence": "Năm 2025 ghi nhận ít nhất 2.707 vụ hành quyết tại 17 quốc gia (tăng 78% so với năm 2024"}
+      ],
+      "numbers": [
+        {"value": "145 quốc gia", "meaning": "Số nước bãi bỏ án tử hình trên luật định hoặc thực tế đến cuối năm 2025 (hơn 2/3 thành viên UN).", "evidence": "dù 145 quốc gia đã bãi bỏ án tử hình trên luật định hoặc thực tế"},
+        {"value": "2.707 vụ", "meaning": "Số vụ hành quyết ít nhất năm 2025 tại 17 quốc gia (tăng 78%, cao nhất từ 1981).", "evidence": "vẫn ghi nhận ít nhất 2.707 vụ hành quyết (tăng 78% so với năm 2024, cao nhất từ năm 1981)"},
+        {"value": "130 phiếu", "meaning": "Kỉ lục số phiếu thuận cho Nghị quyết 79/179 (12/2024) kêu gọi tạm hoãn thi hành án.", "evidence": "Nghị quyết 79/179 của Đại hội đồng UN (tháng 12 năm 2024) kêu gọi tạm hoãn thi hành án đạt kỉ lục 130 phiếu thuận."}
+      ],
+      "concepts": [
+        {"term": "Tiêu chuẩn kép của 'Cường quốc chuẩn mực'", "def": "EU tự xưng là normative power cấm thuốc tiêm tử hình nhưng tài trợ tuần tra Frontex đẩy người di cư chết đuối trên Địa Trung Hải.", "evidence": "phơi bày bản chất giai cấp và tiêu chuẩn kép của chuẩn mực nhân quyền phương Tây."},
+        {"term": "Điểm bùng phát & Quốc gia chủ chốt", "def": "Tipping point cần cả 1/3 số nước lẫn sự tham gia của critical states (Finnemore & Sikkink 1998).", "evidence": "vượt điểm bùng phát (tipping point) khi đạt khoảng 1/3 số quốc gia và có sự tham gia của các quốc gia chủ chốt (critical states)."}
+      ]
+    },
+    "q10": {
+      "quiz": [
+        {"q": "Bản V4 giải mã bế tắc WTO Fish 2 thực chất là gì thay vì chỉ là 'song đề kĩ thuật giữa độ rộng và độ sâu'?",
+         "options": ["Sự vơ vét tài nguyên mang tính đế quốc của đội tàu công nghiệp EU, Nhật Bản, Mỹ ngụy trang dưới quy tắc xanh và khoa học", "Sự thiếu hụt hoàn toàn số liệu khoa học của FAO", "Việc Ấn Độ và SIDS chi 35,4 tỉ USD trợ cấp đánh bắt xa bờ", "Thỏa thuận Fish 1 đã cấm vĩnh viễn mọi đội tàu châu Âu"],
+         "answer": 0,
+         "why": "Nước giàu dùng viện nghiên cứu để tự cấp chứng nhận 'bền vững' cho đội tàu viễn dương khổng lồ trong khi tước miễn trừ SDT của ngư dân nhỏ lẻ.",
+         "evidence": "sự vơ vét tài nguyên mang tính đế quốc được ngụy trang dưới lớp vỏ quy tắc xanh và khoa học: EU, Nhật Bản và Mỹ dùng tiềm lực tài chính cùng các viện nghiên cứu biển để tự cấp giấy chứng nhận \"bền vững\""},
+        {"q": "Vì sao ngoại lệ 'quản lí bền vững sinh học' trong dự thảo W/414/Rev.2 lại bất công với các nước đang phát triển?",
+         "options": ["Nước giàu sẵn dữ liệu và viện nghiên cứu để tự chứng minh bền vững giữ trợ cấp viễn dương, còn ngư dân thủ công nước nghèo thiếu dữ liệu bị gạt ra", "Vì ngoại lệ này chỉ áp dụng riêng cho Ấn Độ và các đảo quốc nhỏ", "Vì FAO cấm các nước phát triển nộp báo cáo trữ lượng", "Vì ngoại lệ này xóa bỏ hoàn toàn trợ cấp ở EU và Nhật Bản"],
+         "answer": 0,
+         "why": "Đây là công cụ pháp lí hóa lợi thế khoa học – tài chính để tiếp tục trợ cấp OCOF cho đội tàu công nghiệp.",
+         "evidence": "các nước đang phát triển như Ấn Độ hay các đảo quốc nhỏ có hàng triệu ngư dân thủ công nhỏ lẻ thiếu dữ liệu quan trắc nên bị loại khỏi ngoại lệ này."},
+        {"q": "Theo V4, lập trường của Trung Quốc trong đàm phán WTO Fish 2 là gì?",
+         "options": ["Ủng hộ hoàn tất Fish 2 trên cơ sở cân bằng trách nhiệm lịch sử và bảo đảm không gian SDT hợp lí cho nước đang phát triển", "Phản đối hoàn toàn việc thông qua Fish 1 và Fish 2", "Đòi xóa bỏ mọi quyền miễn trừ SDT của các nước phương Nam", "Từ chối tham gia Nhóm đàm phán NGR tại WTO"],
+         "answer": 0,
+         "why": "Trung Quốc bảo vệ quyền lợi phát triển của các nước đang phát triển đồng thời điều chỉnh từng bước đội tàu theo hướng bền vững.",
+         "evidence": "Ủng hộ hoàn tất Fish 2 trên cơ sở cân bằng trách nhiệm lịch sử và bảo đảm không gian SDT hợp lí cho nước đang phát triển."},
+        {"q": "Khi nào tỉ lệ tuân thủ cao trong một thỏa thuận chính sách toàn cầu lại đáng lo ngại theo V4?",
+         "options": ["Khi văn bản bị cài nhiều ngoại lệ lỏng lẻo cho phép nước mạnh tiếp tục hành vi khai thác cũ (như trợ cấp xa bờ dưới mác khoa học)", "Khi tất cả các nước đã giải quyết triệt để tình trạng cạn kiệt cá", "Khi hiệp định có cơ chế kiểm tra độc lập chặt chẽ", "Khi điều khoản hoàng hôn bị loại bỏ hoàn toàn"],
+         "answer": 0,
+         "why": "Cam kết hình thức tạo tuân thủ cao nhưng tính hiệu quả giải quyết vấn đề ngoài thực tế bằng không.",
+         "evidence": "tỉ lệ tuân thủ cao chỉ phản ánh cam kết hình thức cho phép nước mạnh tiếp tục hành vi khai thác cũ (như trợ cấp đánh bắt xa bờ dưới mác khoa học)"},
+        {"q": "Theo V4, lối mở công bằng duy nhất trước hạn chót ngày 15 tháng 9 năm 2029 của Điều 12 Fish 1 là gì?",
+         "options": ["Cấm triệt để trợ cấp đánh bắt công nghiệp xa bờ và bảo đảm Đối xử đặc biệt và khác biệt (SDT) thực chất cho nước đang phát triển", "Kéo dài vô thời hạn trợ cấp OCOF cho đội tàu công nghiệp EU và Nhật Bản", "Loại bỏ hoàn toàn nghề cá thủ công ở các đảo quốc nhỏ SIDS", "Để Fish 1 tự hết hiệu lực và quay lại thời kì không có quy tắc"],
+         "answer": 0,
+         "why": "Phân bổ chi phí công bằng đòi hỏi siết đội tàu công nghiệp viễn dương thay vì ép ngư dân nhỏ lẻ phương Nam.",
+         "evidence": "Lối mở công bằng duy nhất trước mốc năm 2029 là cấm triệt để trợ cấp đánh bắt công nghiệp xa bờ và bảo đảm SDT thực chất cho nước đang phát triển."}
+      ],
+      "numbers": [
+        {"value": "35,4 tỉ USD", "meaning": "Tổng trợ cấp nghề cá toàn cầu mỗi năm theo FAO (trong đó 22,2 tỉ USD có hại OCOF).", "evidence": "thế giới chi 35,4 tỉ USD trợ cấp nghề cá mỗi năm (trong đó 22,2 tỉ USD là trợ cấp làm tăng năng lực đánh bắt có hại)"},
+        {"value": "37,6%", "meaning": "Tỉ lệ trữ lượng cá biển bị khai thác quá mức (tăng hơn 3 lần từ mức 10% năm 1974).", "evidence": "khiến 37,6% trữ lượng cá biển bị khai thác quá mức"},
+        {"value": "200 hải lí", "meaning": "Phạm vi vùng đặc quyền kinh tế (EEZ) nơi Ấn Độ đòi miễn trừ SDT cho ngư dân nhỏ lẻ.", "evidence": "còn Ấn Độ đòi chuyển tiếp 25 năm và miễn trừ hoàn toàn trong vùng EEZ 200 hải lí"}
+      ],
+      "concepts": [
+        {"term": "Quy tắc xanh ngụy trang", "def": "Nước giàu dùng viện nghiên cứu để tự cấp chứng nhận 'quản lí bền vững' cho đội tàu công nghiệp viễn dương tiếp tục nhận trợ cấp OCOF.", "evidence": "Đây chính là hình thức vơ vét tài nguyên đế quốc đội lốt quy tắc xanh."},
+        {"term": "Điều khoản hoàng hôn (Điều 12 Fish 1)", "def": "Nếu đến 15/9/2029 không thông qua được Fish 2, toàn bộ Hiệp định Fish 1 tự chấm dứt hiệu lực.", "evidence": "Điều khoản hoàng hôn (sunset clause) tại Điều 12 của Fish 1: nếu trong 4 năm từ khi Fish 1 có hiệu lực (hạn chót ngày 15 tháng 9 năm 2029)"}
+      ]
+    },
+    "q11": {
+      "quiz": [
+        {"q": "Bản V4 giải thích khủng hoảng Cơ quan Phúc thẩm (AB) WTO dựa trên quy luật nào của C. Mác và V.I. Lênin?",
+         "options": ["Quy luật cơ sở hạ tầng – kiến trúc thượng tầng và quy luật phát triển không đều về kinh tế, chính trị của chủ nghĩa tư bản", "Quy luật cạnh tranh hoàn hảo của thị trường tự do cổ điển", "Thuyết khế ước xã hội của chủ nghĩa tự do mới", "Thuyết phụ thuộc văn hóa thuần túy"],
+         "answer": 0,
+         "why": "Mỹ lập WTO khi đang độc tôn năm 1995; khi Trung Quốc XHCN bứt phá vượt Mỹ ở 5G, xe điện và sáng chế, Mỹ phá luật chơi đa phương.",
+         "evidence": "Vận dụng quy luật phát triển không đều về kinh tế và chính trị của chủ nghĩa tư bản (C. Mác và V.I. Lênin trong Chủ nghĩa đế quốc, giai đoạn tột cùng của chủ nghĩa tư bản, năm 1916)"},
+        {"q": "Theo V4, vì sao Washington tự tay làm tê liệt AB từ 2019 và tung thuế quan đơn phương năm 2018 và 2025?",
+         "options": ["Vì không còn giành phần thắng về sức cạnh tranh công nghiệp trước Trung Quốc ngay trên sân chơi WTO do chính Mỹ đặt ra", "Vì WTO từ chối cho Mỹ tham gia đàm phán nông nghiệp", "Vì Trung Quốc đã rút khỏi WTO vào năm 2017", "Vì Cơ quan Phúc thẩm chưa từng xử thắng vụ nào cho Mỹ"],
+         "answer": 0,
+         "why": "Khi tương quan lực lượng sản xuất dịch chuyển, thỏa thuận đa phương nhường chỗ cho chiến tranh thương mại và chia khối khu vực.",
+         "evidence": "Mỹ không còn giành phần thắng ngay trên sân chơi do chính mình đặt ra. Vì thế, Washington tự tay làm tê liệt Cơ quan Phúc thẩm và phát động chiến tranh thuế quan đơn phương năm 2018 và năm 2025"},
+        {"q": "V.I. Lênin đã chỉ rõ quy luật gì khi tương quan sức mạnh kinh tế giữa các khối tư bản thay đổi (dẫn chứng trong V4)?",
+         "options": ["Các thỏa thuận thương mại đa phương hòa bình tất yếu nhường chỗ cho chiến tranh thương mại và phân chia thế giới thành các khối đối địch", "Các tập đoàn tư bản tự nguyện giải thể để lập chính phủ thế giới", "Thương mại tự do tự động loại bỏ mọi xung đột thuế quan", "Mọi nước nhỏ đều được ưu tiên cao nhất trong các siêu RTA"],
+         "answer": 0,
+         "why": "437 RTA chồng lấn và làn sóng thuế quan 2025 minh họa trực tiếp sự phân chia khối kinh tế khi cán cân quyền lực đổi chiều.",
+         "evidence": "Đúng như V.I. Lênin chỉ rõ, khi tương quan sức mạnh kinh tế thay đổi dưới chủ nghĩa tư bản, các thỏa thuận thương mại đa phương hòa bình tất yếu nhường chỗ cho chiến tranh thương mại và sự phân chia thế giới thành các khối kinh tế đối địch."},
+        {"q": "Theo V4, nếu chỉ giải thích khủng hoảng WTO bằng 'lấn quyền tư pháp' hay 'đồng thuận bổ nhiệm' thì thiếu sót ở đâu?",
+         "options": ["Chỉ dừng ở bề mặt kiến trúc thượng tầng pháp lí mà bỏ qua cơ sở hạ tầng kinh tế đang dịch chuyển", "Thiếu sót vì không đếm đủ 437 hiệp định RTA", "Vì AB không có thẩm quyền giải quyết tranh chấp thuế quan", "Vì Điều 2.4 DSU quy định bỏ phiếu theo đa số giản đơn"],
+         "answer": 0,
+         "why": "Kẽ hở thủ tục chỉ là cái cớ trên kiến trúc thượng tầng; động lực thật nằm ở tương quan cạnh tranh công nghiệp.",
+         "evidence": "Giải thích đó chỉ dừng ở bề mặt kiến trúc thượng tầng pháp lí mà bỏ qua cơ sở hạ tầng kinh tế."},
+        {"q": "Vai trò của các siêu RTA và MPIA trong bức tranh 'hệ thống thương mại hai tầng' của Roberto Azevêdo là gì?",
+         "options": ["Bảo vệ chuỗi giá trị của các nền kinh tế lớn và tầm trung ở tầng trên, trong khi đẩy nước thu nhập thấp và LDC mắc kẹt ở tầng dưới", "Bảo đảm nước kém phát triển nhất có quyền phủ quyết mọi tranh chấp", "Xóa bỏ hoàn toàn mọi xung đột thẩm quyền với Điều 23 DSU", "Buộc Mỹ quay lại bổ nhiệm đủ 7 thẩm phán AB ngay lập tức"],
+         "answer": 0,
+         "why": "Phân mảnh thành các khối khu vực giúp nước lớn có trọng tài riêng nhưng tước lá chắn đa phương MFN của nước nhỏ.",
+         "evidence": "tầng trên gồm các nền kinh tế lớn và tầm trung được bảo vệ bởi luật chơi mới và trọng tài RTA hiệu lực, còn tầng dưới gồm các nước thu nhập thấp, trung bình thấp và nước kém phát triển nhất (LDC)"}
+      ],
+      "timeline": [
+        {"year": 1916, "label": "Tác phẩm Chủ nghĩa đế quốc (Lênin)", "event": "V.I. Lênin phân tích quy luật phát triển không đều làm phân chia thế giới thành các khối đối địch.", "evidence": "Chủ nghĩa đế quốc, giai đoạn tột cùng của chủ nghĩa tư bản, năm 1916"},
+        {"year": 1995, "label": "Thành lập WTO", "event": "Washington dựng luật chơi hai cấp khi tập đoàn phương Tây thống trị thị trường thế giới.", "evidence": "Mỹ dựng nên WTO năm 1995 khi các tập đoàn phương Tây thống trị tuyệt đối thị trường thế giới."},
+        {"year": 2014, "label": "Bước ngoặt sáng chế Trung Quốc", "event": "Trung Quốc đạt 837.817 đơn sáng chế (vượt Mỹ), báo hiệu dịch chuyển cơ sở hạ tầng công nghệ.", "evidence": "đạt 837.817 đơn sáng chế năm 2014 (vượt Mỹ) và đánh bại các tập đoàn phương Tây"},
+        {"year": 2019, "label": "AB WTO tê liệt (11/12/2019)", "event": "Mỹ chặn bổ nhiệm từ 2017 khiến AB mất túc số ngày 11/12/2019, làm treo hơn 32 phán quyết đến 2026.", "evidence": "đã bị tê liệt hoàn toàn từ ngày 11 tháng 12 năm 2019 đến nay."},
+        {"year": 2026, "label": "MC14 Yaoundé bế tắc", "event": "Mỹ tiếp tục phủ quyết đề xuất bổ nhiệm của hơn 130 thành viên tại MC14 tháng 3/2026.", "evidence": "tại MC14 Yaoundé (tháng 3 năm 2026), hồ sơ lại phải chuyển về Geneva tham vấn khi Mỹ tiếp tục phủ quyết"}
+      ],
+      "numbers": [
+        {"value": "437", "meaning": "Tổng số Hiệp định Thương mại khu vực (RTA) đang có hiệu lực (376 đã thông báo, 61 chưa thông báo).", "evidence": "mạng lưới 437 Hiệp định Thương mại khu vực (RTA) đang có hiệu lực (gồm 376 RTA đã thông báo và 61 RTA chưa thông báo với WTO)"},
+        {"value": "32 phán quyết", "meaning": "Số phán quyết sơ thẩm rơi vào trạng thái 'kháng cáo vào khoảng không' tính đến đầu năm 2026.", "evidence": "tính đến đầu năm 2026 có hơn 32 phán quyết sơ thẩm rơi vào trạng thái vô hiệu lực này."},
+        {"value": "61-62 thành viên", "meaning": "Số thành viên tham gia trọng tài phúc thẩm tạm thời MPIA đến tháng 3/2026.", "evidence": "(MPIA theo Điều 25 Quy tắc và Thủ tục Giải quyết tranh chấp DSU, đạt 61-62 thành viên tính đến tháng 3 năm 2026"}
+      ],
+      "concepts": [
+        {"term": "Quy luật phát triển không đều (Lênin 1916)", "def": "Khi Trung Quốc XHCN vượt lên về sáng chế, 5G, xe điện, Mỹ phá bỏ luật chơi WTO năm 1995 để chuyển sang chiến tranh thuế quan và chia khối.", "evidence": "khi tương quan sức mạnh kinh tế thay đổi dưới chủ nghĩa tư bản, các thỏa thuận thương mại đa phương hòa bình tất yếu nhường chỗ cho chiến tranh thương mại"},
+        {"term": "Khoảng trống ảo & Kháng cáo vào khoảng không", "def": "Bộ máy WTO vẫn còn nhưng AB mất túc số từ 11/12/2019, khiến bên thua kiện kháng cáo để treo vô thời hạn phán quyết sơ thẩm.", "evidence": "Khoảng trống nhiệm vụ và năng lực (\"khoảng trống ảo\") bộc lộ qua hiện tượng kháng cáo vào khoảng không (appealing into the void)"}
+      ]
+    },
+    "q12": {
+      "quiz": [
+        {"q": "Theo V4, việc Mỹ, EU, Anh và Thụy Sĩ chặn miễn trừ bằng sáng chế vắc xin COVID-19 tại MC12 (2022) nhằm phục vụ ai?",
+         "options": ["Bảo vệ lợi nhuận siêu ngạch độc quyền của các tập đoàn dược phẩm khổng lồ (Big Pharma), chứ không vì người lao động phương Tây", "Bảo vệ quyền tiếp cận thuốc giá rẻ của người lao động châu Âu", "Thực hiện nguyên tắc chia sẻ tri thức miễn phí của WHO", "Hỗ trợ các nước kém phát triển nhất tự sản xuất vắc xin"],
+         "answer": 0,
+         "why": "Nhân dân lao động toàn cầu đều cần vắc xin rẻ; nhà nước tư sản hành động vì giai cấp tư sản độc quyền giữ công nghệ từ vốn công.",
+         "evidence": "Hành động này không nhằm bảo vệ người lao động phương Tây (vì nhân dân lao động ở mọi quốc gia đều cần thuốc men và vắc xin giá rẻ), mà nhằm bảo vệ lợi nhuận siêu ngạch độc quyền (monopoly super-profits) của các tập đoàn dược phẩm khổng lồ"},
+        {"q": "Theo V4, bước chuyển của Trung Quốc sang tự nguyện siết chặt thực thi SHTT trong mảng 5G, xe điện, AI chứng minh quy luật gì?",
+         "options": ["Cơ sở hạ tầng kinh tế – công nghệ quyết định kiến trúc thượng tầng pháp lí: quốc gia chỉ siết bảo hộ khi tự chủ được sáng tạo nội địa", "Áp lực bêu tên từ Báo cáo Special 301 tự động thay đổi mọi quốc gia", "WIPO có quân đội cưỡng chế thành viên tuân thủ Công ước Paris", "Các nước đang phát triển không bao giờ phát minh được công nghệ mới"],
+         "answer": 0,
+         "why": "Đạt 837.817 đơn sáng chế năm 2014 (vượt Mỹ) khiến việc bảo hộ SHTT trở thành nhu cầu nội sinh bảo vệ LLSX trong nước.",
+         "evidence": "Chứng minh quy luật cơ sở hạ tầng kinh tế quyết định kiến trúc thượng tầng pháp lí: hành vi tuân thủ thay đổi không phải vì áp lực rao giảng chuẩn mực từ phương Tây, mà vì cơ sở sản xuất và năng lực công nghệ"},
+        {"q": "Chiến lược pháp lí của Ấn Độ trong án lệ Novartis v. Union of India (2013) dựa trên điều khoản nội địa nào?",
+         "options": ["Mục 3(d) Đạo luật Sáng chế năm 1970 đòi hỏi 'hiệu quả điều trị vượt trội' để ngăn tái xanh hóa bằng sáng chế", "Bác bỏ toàn bộ Hiệp định TRIPS và rời khỏi WTO", "Xóa bỏ hoàn toàn mọi bảo hộ dược phẩm", "Áp dụng chuẩn TRIPS-plus kéo dài độc quyền lên 40 năm"],
+         "answer": 0,
+         "why": "Tuân thủ tối thiểu có chiến lược khai thác khoảng trống định nghĩa 'tính sáng tạo' trong TRIPS để bảo vệ thuốc generic giá rẻ.",
+         "evidence": "Ấn Độ thiết lập Mục 3(d) Đạo luật Sáng chế năm 1970 đòi hỏi \"hiệu quả điều trị vượt trội\" (enhanced clinical efficacy), dẫn tới phán quyết lịch sử của Tòa án Tối cao Ấn Độ trong vụ Novartis v. Union of India (năm 2013)"},
+        {"q": "Trong 4 câu hỏi quyền lực về tuân thủ (Bài 7), việc Báo cáo Special 301 của Mỹ đưa Ấn Độ vào 'Priority Watch List' minh họa cho câu hỏi nào?",
+         "options": ["Ai bị gọi tên, ai bị cưỡng ép đơn phương ngoài khung đa phương và ai định nghĩa thế nào là tuân thủ", "Tổ chức WIPO thành lập vào năm nào", "Có bao nhiêu tòa án chuyên trách tại Úc", "Quốc gia nào tài trợ Quỹ Bằng sáng chế thuốc"],
+         "answer": 0,
+         "why": "Special 301 chịu chi phối vận động hành lang của các tập đoàn nắm SHTT để ép nước đang phát triển vượt chuẩn TRIPS.",
+         "evidence": "các chính phủ tư bản phương Tây dùng danh sách Special 301 do vận động hành lang của các tập đoàn nắm SHTT chi phối để trừng phạt Ấn Độ vì chính sách cấp phép bắt buộc"},
+        {"q": "Theo V4, 'lợi ích' chi phối tuân thủ trong logic hệ quả (Krasner 1999) dưới chủ nghĩa tư bản thực chất là lợi ích của ai?",
+         "options": ["Lợi ích của giai cấp tư sản độc quyền nắm giữ tư liệu sản xuất", "Lợi ích bình quân của toàn thể công dân lao động", "Lợi ích thuần túy của Ban Thư kí WTO", "Lợi ích của các tổ chức phi chính phủ nhân đạo"],
+         "answer": 0,
+         "why": "Phép phân tích Mác – Lênin bóc tách khái niệm 'lợi ích quốc gia' trừu tượng thành lợi ích giai cấp cầm quyền.",
+         "evidence": "phép phân tích Mác - Lênin chỉ rõ \"lợi ích\" chi phối tuân thủ dưới chủ nghĩa tư bản chính là lợi ích của giai cấp tư sản độc quyền nắm giữ tư liệu sản xuất."}
+      ],
+      "numbers": [
+        {"value": "837.817 đơn", "meaning": "Tổng số đơn sáng chế tại Trung Quốc năm 2014 (gấp 10 lần sau một thập kỉ, vượt Mỹ).", "evidence": "đến năm 2014 tổng số đơn sáng chế tại Trung Quốc đạt 837.817 đơn (tăng gấp 10 lần sau một thập kỉ và vượt xa mức 509.521 đơn của Mỹ)"},
+        {"value": "509.521 đơn", "meaning": "Số đơn sáng chế tại Mỹ năm 2014.", "evidence": "và vượt xa mức 509.521 đơn của Mỹ)"},
+        {"value": "100 nước", "meaning": "Hơn 100 nước đang phát triển phụ thuộc nguồn thuốc gốc giá rẻ (generic) được bảo vệ từ án lệ Novartis 2013.", "evidence": "bảo vệ nguồn cung thuốc gốc giá rẻ (generic) cho hơn 100 nước đang phát triển"}
+      ],
+      "concepts": [
+        {"term": "Lợi nhuận siêu ngạch độc quyền", "def": "Khoản siêu lợi nhuận Big Pharma thu từ độc quyền sáng chế (được nghiên cứu bằng vốn công) khi chính phủ phương Tây chặn miễn trừ TRIPS.", "evidence": "bảo vệ lợi nhuận siêu ngạch độc quyền (monopoly super-profits) của các tập đoàn dược phẩm khổng lồ (Big Pharma)."},
+        {"term": "Tuân thủ tối thiểu có chiến lược", "def": "Khai thác kẽ hở hợp pháp của Điều 27, 30, 31 TRIPS (như Mục 3(d) Ấn Độ) để chống tái xanh hóa bằng sáng chế.", "evidence": "chiến lược tuân thủ tối thiểu có chiến lược (strategic minimal compliance) thông qua khai thác các điều khoản linh hoạt tại Điều 27, 30 và 31 TRIPS"}
+      ]
+    },
+    "q13": {
+      "quiz": [
+        {"q": "Theo V4, vì sao coi nhà nước có chủ quyền là một 'chủ thể thống nhất thuần nhất' lại dẫn đến sai lầm khi phân tích quản trị toàn cầu?",
+         "options": ["Vì dưới CNTB, nhà nước là công cụ của giai cấp tư sản độc quyền; nhân danh 'chủ quyền' rút khỏi Kyoto/Paris hay chặn miễn trừ TRIPS là bảo vệ tập đoàn dầu mỏ và dược phẩm", "Vì nhà nước không có quyền kí kết điều ước quốc tế", "Vì không có bất kì sự khác biệt nào giữa nước giàu và nước nghèo", "Vì công dân mọi nước đều bỏ phiếu trực tiếp cho các hiệp định WTO"],
+         "answer": 0,
+         "why": "Người lao động ở chính nước tư bản cũng chịu thiệt do ô nhiễm và giá thuốc đắt khi chính phủ bảo hộ độc quyền tập đoàn.",
+         "evidence": "dưới chế độ tư bản chủ nghĩa, bộ máy nhà nước là công cụ thống trị của giai cấp tư sản độc quyền. Khi chính phủ tư bản viện dẫn \"chủ quyền quốc gia\" để từ chối cắt giảm khí thải"},
+        {"q": "V4 phân biệt như thế nào giữa chủ quyền của nước đang phát triển với chủ quyền của chủ nghĩa đế quốc?",
+         "options": ["Với nước đang phát triển, chủ quyền là lá chắn tự vệ bảo vệ độc lập và tự chủ LLSX; đế quốc tuyệt đối hóa chủ quyền mình nhưng xâm phạm chủ quyền nước khác", "Cả hai đều có năng lực miễn trừ trừng phạt ngang nhau", "Nước đang phát triển dùng chủ quyền để áp đặt trừng phạt đơn phương lên nước lớn", "Chủ quyền hoàn toàn không có tác dụng bảo vệ các nước phương Nam"],
+         "answer": 0,
+         "why": "Nguyên tắc bình đẳng chủ quyền trong Hiến chương UN là lá chắn pháp lí chính đáng cho các nước phương Nam.",
+         "evidence": "Đối với các nước đang phát triển và các nước xã hội chủ nghĩa, chủ quyền quốc gia là công cụ chính đáng để bảo vệ độc lập dân tộc, tài nguyên thiên nhiên và quyền tự chủ phát triển lực lượng sản xuất."},
+        {"q": "Ba thuận lợi của chủ quyền quốc gia đối với quản trị toàn cầu được nêu trong bảng V4 gồm những gì?",
+         "options": ["Nền tảng thực thi nội luật hóa, tính chính danh từ tự nguyện đồng ý và lá chắn trật tự ổn định – quyền tự quyết", "Quyền rút lui đơn phương, áp lực bầu cử ngắn hạn và giới hạn lãnh thổ", "Trừng phạt thứ cấp, chủ nghĩa dân tộc vắc xin và forum shopping", "Độc quyền vũ lực, lấn quyền tư pháp và chuẩn TRIPS-plus"],
+         "answer": 0,
+         "why": "Không có chính phủ thế giới, nhà nước vẫn là nền tảng cấu trúc để nội luật hóa cam kết và bảo vệ bình đẳng chủ quyền.",
+         "evidence": "Nhà nước là chủ thể duy nhất kí được điều ước quốc tế và nắm quyền cưỡng chế hợp pháp trong lãnh thổ để nội luật hóa, cấp ngân sách và vận hành bộ máy thực thi."},
+        {"q": "Khi nào việc tham gia nhiều tổ chức và kí kết điều ước mới thực sự làm 'xói mòn' chủ quyền của nước yếu theo V4?",
+         "options": ["Khi điều ước bị áp đặt bất bình đẳng (như chuẩn TRIPS-plus hay điều kiện hóa chính trị), khác với tự nguyện gộp chủ quyền bình đẳng", "Mỗi khi một quốc gia gia nhập Liên hợp quốc", "Khi quốc gia nội luật hóa Nghị định thư Montreal", "Khi quốc gia kí Công ước Viên về Quan hệ Lãnh sự"],
+         "answer": 0,
+         "why": "Tự nguyện chia sẻ (pooled sovereignty) trên cơ sở bình đẳng khác hoàn toàn với sự áp đặt điều kiện hóa bất đối xứng.",
+         "evidence": "nếu điều ước được áp đặt bất bình đẳng (như các điều khoản TRIPS-plus hay điều kiện hóa chính trị), chủ quyền của nước yếu mới thực sự bị xói mòn."},
+        {"q": "Mỹ rút khỏi Nghị định thư Kyoto (2001), Thỏa thuận Paris (2017, 2025) và JCPOA (2018) minh họa cho mặt trở ngại nào?",
+         "options": ["Cường quốc sử dụng chủ quyền làm lá chắn giai cấp trốn tránh trách nhiệm chung và rút lui bất đối xứng mà ít chịu chế tài", "Sự thất bại của Nghị định thư Montreal (1987)", "Việc chính phủ các nước nghèo rút khỏi mọi tổ chức khí hậu", "Quá trình gộp chủ quyền thành công ở châu Âu"],
+         "answer": 0,
+         "why": "Thể hiện rõ tính chất giai cấp của 'chủ quyền bá quyền' bảo vệ lợi ích tập đoàn nhiên liệu hóa thạch.",
+         "evidence": "Mỹ rút Nghị định thư Kyoto năm 2001 và Thỏa thuận Paris năm 2017, năm 2025) hoặc chặn miễn trừ bằng sáng chế vắc xin, chủ quyền đó thực chất bảo vệ lợi nhuận của các tập đoàn dầu mỏ và dược phẩm độc quyền"}
+      ],
+      "timeline": [
+        {"year": 1985, "label": "Công ước Viên (Ozone)", "event": "Khởi đầu cơ chế đi từng bước tôn trọng sự tự nguyện đồng ý của quốc gia.", "evidence": "Tiến trình đi từng bước từ Công ước Viên (năm 1985) lên Nghị định thư Montreal (năm 1987)"},
+        {"year": 1987, "label": "Nghị định thư Montreal", "event": "Đạt 198 bên tham gia và tỉ lệ tuân thủ cao nhờ tính chính danh tự nguyện và phân biệt hợp lí.", "evidence": "lên Nghị định thư Montreal (năm 1987) về bảo vệ tầng ozone đạt 198 bên tham gia"},
+        {"year": 2001, "label": "Mỹ rút Nghị định thư Kyoto", "event": "Chính phủ tư bản viện dẫn 'chủ quyền' để bảo vệ tập đoàn dầu mỏ trước nghĩa vụ khí hậu.", "evidence": "(Mỹ rút Nghị định thư Kyoto năm 2001 và Thỏa thuận Paris năm 2017, năm 2025)"},
+        {"year": 2018, "label": "Mỹ rút khỏi JCPOA", "event": "Cường quốc đế quốc đơn phương rút lui mà không chịu chế tài tương xứng.", "evidence": "Mỹ rút khỏi JCPOA (năm 2018) không chịu chế tài;"},
+        {"year": 2025, "label": "Rút Thỏa thuận Paris & Ottawa", "event": "Mỹ rút Thỏa thuận Paris lần nữa; Ba Lan, Phần Lan và ba nước Baltic thông báo rút Công ước Ottawa.", "evidence": "Ba Lan, Phần Lan và ba nước Baltic thông báo rút khỏi Công ước Ottawa cấm mìn sát thương (năm 2025)"}
+      ],
+      "concepts": [
+        {"term": "Chủ quyền tự vệ vs. Chủ quyền bá quyền", "def": "Với nước đang phát triển, chủ quyền là lá chắn tự quyết bảo vệ LLSX; đế quốc dùng 'chủ quyền' trốn trách nhiệm và bảo hộ tập đoàn độc quyền.", "evidence": "Phân biệt chủ quyền tự vệ của nước đang phát triển với chủ quyền bá quyền của chủ nghĩa đế quốc:"},
+        {"term": "Gộp chủ quyền (Pooled Sovereignty)", "def": "Tự nguyện chia sẻ quyền quyết định trên cơ sở bình đẳng để xử lí vấn đề xuyên biên giới vượt khả năng đơn lẻ.", "evidence": "tự nguyện chia sẻ hoặc gộp chủ quyền\" (pooled sovereignty) trên cơ sở bình đẳng"}
+      ]
+    },
+    "q14": {
+      "quiz": [
+        {"q": "Theo bản V4, khi giám khảo hỏi 'Vậy rốt cuộc quản trị toàn cầu phục vụ ai?', câu trả lời dứt khoát đúng tinh thần Mác – Lênin là gì?",
+         "options": ["Không dừng ở thế hòa nước đôi; khẳng định kiến trúc hiện hành về bản chất phục vụ giai cấp tư sản độc quyền xuyên quốc gia và cường quốc đế quốc", "Phục vụ bình đẳng tuyệt đối cho mọi công nhân và nước nghèo", "Chỉ phục vụ các tổ chức phi chính phủ nhân đạo", "Hoàn toàn trung lập đứng trên mọi lợi ích giai cấp"],
+         "answer": 0,
+         "why": "Các nước phương Tây dùng WTO, IMF bảo hộ lợi nhuận siêu ngạch (như chặn miễn trừ TRIPS 2022) và đẩy chi phí khủng hoảng sang người lao động và phương Nam.",
+         "evidence": "kiến trúc quản trị toàn cầu tư bản chủ nghĩa hiện nay phục vụ giai cấp tư sản độc quyền xuyên quốc gia và các cường quốc đế quốc."},
+        {"q": "Bản V4 giải mã 'Cấp độ I' (chính trị nội bộ) trong Trò chơi hai cấp độ của Robert Putnam như thế nào?",
+         "options": ["Không phải nền dân chủ trung tính đại diện đa số người lao động, mà bị chi phối bởi tư bản tài chính và vận động hành lang tập đoàn", "Là cuộc trưng cầu dân ý trực tiếp của toàn bộ công nhân", "Là nơi Liên hợp quốc trực tiếp ra lệnh cho nghị viện các nước", "Là cấp độ chỉ bàn về kĩ thuật sản xuất nông nghiệp"],
+         "answer": 0,
+         "why": "Chính tổ hợp dược phẩm, năng lượng, quân sự định nghĩa 'lợi ích quốc gia' buộc chính phủ bảo vệ trên bàn cờ quốc tế.",
+         "evidence": "Cấp độ I không phải sự tổng hợp trung tính ý chí của mọi cử tri, mà là đấu trường bị chi phối bởi sức mạnh tài chính và vận động hành lang của các tập đoàn tư bản độc quyền"},
+        {"q": "Tình trạng 'phân biệt vắc xin' (vaccine apartheid) trong đại dịch COVID-19 minh họa trở ngại nào trong bảng V4?",
+         "options": ["Các cường quốc tư bản đẩy chi phí khủng hoảng y tế, lạm phát nhập khẩu và nợ công sang các nước đang phát triển và tầng lớp lao động", "Tất cả các nước châu Phi đều nhận đủ vắc xin trước châu Âu", "Cơ chế COVAX đã vượt xa chỉ tiêu liều vắc xin cam kết", "Các hãng dược đã chuyển giao toàn bộ công nghệ mRNA miễn phí"],
+         "answer": 0,
+         "why": "Nước giàu mua gom trước và chặn miễn trừ sáng chế, khiến nước châu Phi chậm hơn cả năm và gánh chịu lạm phát, nợ công.",
+         "evidence": "Tình trạng \"phân biệt vắc xin\" (vaccine apartheid) khiến các nước châu Phi tiếp cận vắc xin chậm hơn nước giàu cả năm, đồng thời gánh chịu lạm phát nhập khẩu và khủng hoảng nợ."},
+        {"q": "V.I. Lênin chỉ rõ điều gì về khái niệm 'lợi ích quốc gia' trong xã hội có đối kháng giai cấp?",
+         "options": ["Không tồn tại một 'lợi ích quốc gia' trừu tượng chung cho cả nhà tư bản lẫn công nhân; dưới CNTB đó thực chất là lợi ích giai cấp tư sản độc quyền", "Lợi ích của nhà tư bản luôn đồng nhất 100% với lợi ích công nhân", "Lợi ích quốc gia chỉ tồn tại trong thời kì phong kiến", "Lợi ích quốc gia hoàn toàn do Liên hợp quốc quy định"],
+         "answer": 0,
+         "why": "Vì mục tiêu siêu lợi nhuận ngắn hạn, giai cấp tư sản cầm quyền đặt lợi ích độc quyền đối lập với lợi ích chung nhân loại.",
+         "evidence": "không tồn tại một \"lợi ích quốc gia\" trừu tượng chung cho cả nhà tư bản lẫn người công nhân: dưới chủ nghĩa tư bản, \"lợi ích quốc gia\" thực chất là lợi ích của giai cấp tư sản độc quyền cầm quyền."},
+        {"q": "Vì sao tăng cường cơ chế cưỡng chế vẫn không xóa bỏ được 'xung đột phân phối' giữa các quốc gia?",
+         "options": ["Vì xung đột phân phối bắt nguồn từ quan hệ sở hữu tư bản và chênh lệch lực lượng sản xuất chứ không chỉ do luật lỏng lẻo", "Vì không ai biết cách viết chế tài pháp lí", "Vì các nước đang phát triển không muốn tăng trưởng kinh tế", "Vì cưỡng chế luôn dẫn đến xóa bỏ sở hữu tư nhân"],
+         "answer": 0,
+         "why": "Cưỡng chế mạnh trên một luật chơi thiên lệch chỉ làm gia tăng phản kháng của các nước phương Nam.",
+         "evidence": "xung đột phân phối bắt nguồn từ quan hệ sở hữu tư bản và chênh lệch lực lượng sản xuất giữa các nước chứ không chỉ do luật lệ lỏng lẻo."}
+      ],
+      "concepts": [
+        {"term": "Giải mã Trò chơi hai cấp độ (Putnam)", "def": "Cấp độ I (nội bộ) ở nước tư bản bị chi phối bởi lobby của Big Pharma, dầu mỏ, tài chính định nghĩa 'lợi ích quốc gia'.", "evidence": "bị chi phối bởi sức mạnh tài chính và vận động hành lang của các tập đoàn tư bản độc quyền"},
+        {"term": "Phân biệt vắc xin (Vaccine Apartheid)", "def": "Cường quốc tích trữ vắc xin, làm hụt nguồn COVAX và chặn miễn trừ TRIPS 2022, đẩy gánh nặng dịch bệnh sang phương Nam.", "evidence": "Tình trạng \"phân biệt vắc xin\" (vaccine apartheid) khiến các nước châu Phi tiếp cận vắc xin chậm hơn nước giàu cả năm"}
+      ]
+    },
+    "q15": {
+      "quiz": [
+        {"q": "Theo logic duy vật lịch sử trong V4, ba yếu tố cấu trúc (nguồn lực, quyền lực, lợi ích) cộng hưởng từ cơ sở hạ tầng lên kiến trúc thượng tầng như thế nào?",
+         "options": ["Nguồn lực vật chất (tư bản, công nghệ) chuyển hóa thành quyền lực định hình nhận thức, chuẩn mực và luật chơi phục vụ lợi ích giai cấp cầm quyền", "Chuẩn mực đạo đức tự động sinh ra tư bản và công nghệ lõi", "Ba yếu tố vận hành hoàn toàn độc lập không liên quan nhau", "Quyền lực thể chế hoàn toàn tách rời khỏi sở hữu vật chất"],
+         "answer": 0,
+         "why": "Sở hữu tư liệu sản xuất và công nghệ ở cơ sở hạ tầng quy định quyền lực viết luật trên kiến trúc thượng tầng.",
+         "evidence": "Nguồn lực tài chính và công nghệ (cơ sở hạ tầng vật chất) chuyển hóa thành quyền lực định hình nhận thức và chuẩn mực"},
+        {"q": "Gói tài chính khí hậu khoảng 6 tỉ EUR/năm của Đức minh họa sự chuyển hóa từ nguồn lực vật chất thành quyền lực nào?",
+         "options": ["Quyền lực cấu trúc và sản sinh khi tài trợ gắn điều kiện tiêu chuẩn RFNBO và tiêu chí bền vững nhập khẩu có lợi cho doanh nghiệp EU", "Quyền lực quân sự đơn phương ngoài UN", "Quyền lực phủ quyết tại Cơ quan Phúc thẩm WTO", "Sự từ bỏ hoàn toàn chuẩn mực xanh của châu Âu"],
+         "answer": 0,
+         "why": "Tài trợ hỗ trợ chuyển đổi xanh nhưng đồng thời định hình luôn luật chơi thương mại toàn cầu có lợi cho tư bản châu Âu.",
+         "evidence": "khi tài trợ đi kèm điều kiện tuân thủ chuẩn đo lường, chuẩn RFNBO và tiêu chí bền vững nhập khẩu của EU, Đức và EU đồng thời định hình luôn luật chơi thương mại toàn cầu có lợi cho doanh nghiệp châu Âu"},
+        {"q": "Theo V4, vì sao thế giới huy động được hàng chục tỉ USD làm vắc xin COVID-19 chưa đầy một năm nhưng bế tắc hàng thập kỉ ở WTO AB hay TRIPS?",
+         "options": ["Nguồn lực có thể huy động rất nhanh khi phục vụ lợi ích nước lớn, nhưng xung đột lợi ích độc quyền kết hợp quyền phủ quyết sẽ gây bế tắc kéo dài", "Vì thế giới không có tiền đầu tư cho WTO", "Vì vắc xin COVID-19 không cần nghiên cứu khoa học", "Vì quyền lực hoàn toàn không phụ thuộc vào lợi ích kinh tế"],
+         "answer": 0,
+         "why": "Xét đến cùng, sở hữu vật chất quy định cấu trúc quyền lực và lợi ích giai cấp trực tiếp quyết định hành động chính trị.",
+         "evidence": "nguồn lực có thể huy động rất nhanh nếu phục vụ lợi ích nước lớn (như huy động hàng chục tỉ USD làm vắc xin COVID-19 trong chưa đầy một năm), còn khi xung đột lợi ích độc quyền kết hợp với quyền phủ quyết của cường quốc"},
+        {"q": "Nhóm G8 hứa 25 tỉ USD cho châu Phi (năm 2005) nhưng hai năm sau mới giải ngân khoảng 4 tỉ USD là bằng chứng cho loại khác biệt nào?",
+         "options": ["Mặt tiêu cực của khác biệt về nguồn lực vật chất khiến hàng hóa công thiếu kinh phí và tổ chức lệ thuộc nhà tài trợ", "Tác động tích cực của Thỏa thuận Mỹ – Trung năm 2014", "Sự thành công tuyệt đối của Nghị định thư Kyoto", "Cơ chế miễn trừ SDT 25 năm trong Fish 2"],
+         "answer": 0,
+         "why": "Khoảng cách giữa hứa hẹn ngoại giao và nguồn lực thực tế khiến nước nghèo thiếu cả dữ liệu lẫn năng lực thực thi.",
+         "evidence": "Nhóm G8 hứa 25 tỉ USD cho châu Phi (năm 2005) nhưng 2 năm sau mới giải ngân khoảng 4 tỉ USD; COVAX thiếu tiền và vắc xin."},
+        {"q": "Hướng thu hẹp 5 khoảng trống bền vững nhất được V4 đúc kết ở Câu 15 là gì?",
+         "options": ["Nước đang phát triển tự chủ LLSX kết hợp đấu tranh áp dụng thực chất CBDR, tách hỗ trợ kĩ thuật khỏi hàng rào bảo hộ và cải cách đại diện", "Phó mặc công nghệ cho MNC và thu hẹp quyền đại diện của phương Nam", "Từ bỏ nguyên tắc CBDR để áp đặt nghĩa vụ cào bằng cho mọi nước", "Chỉ trông chờ vào viện trợ có điều kiện của nhóm G8"],
+         "answer": 0,
+         "why": "Kết hợp tự chủ cơ sở hạ tầng sản xuất với đấu tranh cải cách công bằng trên kiến trúc thượng tầng.",
+         "evidence": "Các nước đang phát triển cần kiên trì xây dựng lực lượng sản xuất độc lập, tự chủ và đoàn kết đấu tranh đòi áp dụng thực chất nguyên tắc trách nhiệm chung nhưng có phân biệt (CBDR)"}
+      ],
+      "numbers": [
+        {"value": "25 tỉ USD", "meaning": "Cam kết của G8 cho châu Phi (2005) nhưng 2 năm sau mới giải ngân khoảng 4 tỉ USD.", "evidence": "lời hứa 25 tỉ USD của nhóm G8 năm 2005 nhưng sau hai năm chỉ giải ngân khoảng 4 tỉ USD"},
+        {"value": "6 tỉ EUR", "meaning": "Tài chính khí hậu hằng năm Đức cam kết qua IKI, KfW, GIZ gắn chuẩn RFNBO của EU.", "evidence": "đến gói 6 tỉ EUR tài chính khí hậu mỗi năm của Đức kèm điều kiện tiêu chuẩn xanh cao"}
+      ],
+      "concepts": [
+        {"term": "Cộng hưởng Lợi ích – Quyền lực – Nguồn lực", "def": "Vật chất (công nghệ, vốn) chuyển hóa thành quyền lực định hình chuẩn mực và viết luật chơi bảo vệ siêu lợi nhuận giai cấp cầm quyền.", "evidence": "Cơ chế cộng hưởng từ cơ sở hạ tầng lên kiến trúc thượng tầng: Ba khác biệt không vận hành tách rời mà củng cố nhau theo logic duy vật lịch sử."},
+        {"term": "CBDR thực chất & Chuyển giao không áp đặt", "def": "Trách nhiệm chung nhưng có phân biệt theo năng lực, tách hỗ trợ chuyển đổi xanh khỏi hàng rào bảo hộ thương mại.", "evidence": "tách bạch tài trợ nâng cao năng lực thực thi khỏi áp đặt điều kiện chính trị và hàng rào xanh bảo hộ"}
+      ]
+    }
+  },
+  "match_pairs": [
+    {"title": "Bóc tách diễn ngôn & Tiêu chuẩn kép đế quốc (V4 Phần II: Câu 8–9)", "pairs": [
+      {"left": "Loại trừ 'khủng bố nhà nước' tại CCIT", "right": "Miễn trừ xâm lược, không kích drone và bao vây cấm vận", "evidence": "kiên quyết bác bỏ khái niệm \"khủng bố nhà nước\" (state terrorism) để các cuộc chiến tranh xâm lược, lật đổ chế độ, bao vây cấm vận và không kích"},
+      {"left": "Nhãn 'phiến loạn' / 'khủng bố' (Hồ Chí Minh 1925)", "right": "Phi chính danh hóa phong trào giải phóng dân tộc (ANC, Palestine)", "evidence": "gọi mọi cuộc đấu tranh giành độc lập của nhân dân Việt Nam và Algeria là \"phiến loạn\" hay \"khủng bố\"."},
+      {"left": "Cấm xuất khẩu thuốc tiêm tử hình sang Mỹ", "right": "Xây dựng hình ảnh 'cường quốc chuẩn mực' EU", "evidence": "Xây dựng hình ảnh \"cường quốc chuẩn mực\" (normative power) để tạo ưu thế đạo đức"},
+      {"left": "Tài trợ tuần tra Frontex trên Địa Trung Hải", "right": "Đẩy hàng nghìn người di cư phương Nam chết đuối", "evidence": "tài trợ lực lượng tuần tra biên giới quân sự hóa (như cơ quan Frontex trên Địa Trung Hải) và thỏa thuận ngăn chặn người tị nạn"}
+    ]},
+    {"title": "Cơ sở kinh tế & Bản chất giai cấp của luật quốc tế (V4 Phần III: Câu 10–15)", "pairs": [
+      {"left": "Ngoại lệ 'quản lí bền vững' trong Fish 2", "right": "Quy tắc xanh ngụy trang bảo vệ đội tàu viễn dương nước giàu", "evidence": "Đây chính là hình thức vơ vét tài nguyên đế quốc đội lốt quy tắc xanh."},
+      {"left": "Tê liệt AB WTO & Làn sóng thuế quan 2025", "right": "Hệ quả quy luật phát triển không đều khi Trung Quốc XHCN bứt phá", "evidence": "hệ quả tất yếu của quy luật phát triển không đều trong cơ sở hạ tầng kinh tế thế giới"},
+      {"left": "Chặn miễn trừ sáng chế vắc xin tại MC12 (2022)", "right": "Bảo vệ lợi nhuận siêu ngạch độc quyền của Big Pharma", "evidence": "nhằm bảo vệ lợi nhuận siêu ngạch độc quyền (monopoly super-profits) của các tập đoàn dược phẩm khổng lồ"},
+      {"left": "Cấp độ I trong Trò chơi hai cấp độ (Putnam)", "right": "Đấu trường bị chi phối bởi lobby của tư bản tài chính & tập đoàn", "evidence": "Cấp độ I ở các nước tư bản không phải là nền dân chủ trung tính đại diện cho đa số người lao động"}
+    ]}
+  ]
+}
