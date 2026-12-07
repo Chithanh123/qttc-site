@@ -246,6 +246,7 @@
   }
 
   function plain(text) { return `<p class="rich">${esc(text)}</p>`; }
+  const stripMapNumber = (text) => String(text || "").replace(/^\s*(?:\d+[.)]\s*)+/u, "");
 
   /* ---------------- cloze drill ---------------- */
   const CLOZE_STOP_WORDS = new Set((
@@ -254,6 +255,9 @@
   const CLOZE_NOISE_WORDS = new Set((
     "trích dẫn giải thích trình bày nhấn mạnh kết hợp lựa chọn minh họa ví dụ câu hỏi học phần nội dung đánh giá nêu động bốn chặng vượt chững chia yếu sinh mốc giai đoạn trụ cột thể điểm luôn nhanh ngắn chậm trực tiếp sung"
   ).split(/\s+/).map((word) => word.toLocaleLowerCase("vi")));
+  const CLOZE_COMPOUND_PAIRS = new Set((
+    "cơ chế, cơ sở, cơ bản, tri thức, nhận thức, lí thuyết, lý thuyết, hệ thống, thế giới, trung lập, diễn ngôn, quy định, nguyên nhân, khoảng trống, liên kết, đặc tính, đặc điểm, hành vi, trung tâm, ngoại vi, cấu trúc, phân công, lao động, quốc tế, tích lũy, tích luỹ, tư bản, lợi thế, ban đầu, toàn cầu, hạ tầng, thượng tầng, kĩ năng, kỹ năng, kinh tế, công nghiệp, chính trị, xã hội, nhà nước, Hàn Quốc, định hướng, vai trò, lợi ích, quyền lực, nguồn lực, phát triển, công nghệ, hệ quả, lan truyền, tức thời, chuyển dịch, ô nhiễm, năng lực, nghĩa vụ, mô hình, hai tầng, sinh học, đánh bắt, xa bờ, quản lí, bền vững, trợ cấp, đội tàu, nghiên cứu, tác động, vận hành, chủ nghĩa, giai cấp, tư sản, công nhân, sản xuất, quan hệ, tương tác, tăng trưởng, chính sách, thể chế, chuẩn mực, cộng đồng, thỏa thuận, cường quốc, nước lớn, thu nhập, tài chính, đa chiều, thực tiễn, luận điểm, mở đầu, kết luận, dữ liệu, mâu thuẫn, bình đẳng, thực thi, tuân thủ, hiệu quả, trách nhiệm, tài nguyên, hành động tập thể"
+  ).split(/,\s*/).map((pair) => norm(pair)));
 
   function buildCloze(text) {
     const words = text.split(/\s+/);
@@ -271,6 +275,8 @@
         const keys = spanWords.map((word) => norm(word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")));
         const previousKey = words[start - 1] ? norm(words[start - 1].replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")) : "";
         const nextKey = words[end] ? norm(words[end].replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")) : "";
+        const splitsCompound = (previousKey && CLOZE_COMPOUND_PAIRS.has(`${previousKey} ${keys[0]}`)) ||
+          (nextKey && CLOZE_COMPOUND_PAIRS.has(`${keys.at(-1)} ${nextKey}`));
         const incompleteTerm = (keys[0] === "che" && previousKey === "the") ||
           (keys[0] === "qua" && previousKey === "he") ||
           (keys.at(-1) === "he" && nextKey === "qua") ||
@@ -291,7 +297,7 @@
           const compoundGlue = key === "độ" && norm(spanWords[offset - 1] || "") === "toc";
           return /^\(?\d+[.)]?\)?$/u.test(word) || !bare || (!compoundGlue && CLOZE_STOP_WORDS.has(key)) || CLOZE_NOISE_WORDS.has(key) || /[\p{L}]:/u.test(word);
         });
-        if (incompleteTerm || crossesSentence || openParens !== 0 || hasNoise) continue;
+        if (splitsCompound || incompleteTerm || crossesSentence || openParens !== 0 || hasNoise) continue;
         const contentWords = substantive.slice(start, end).filter((isSubstantive, i) => isSubstantive && /[\p{L}]/u.test(words[start + i])).length;
         if (contentWords < 2) continue;
         const contentLength = words.slice(start, end).reduce((sum, word, i) => {
@@ -359,7 +365,7 @@
 
     const mapHtml = q.map && q.map.length ? `
       <div class="smap">
-        <ol class="smap-list">${q.map.map((m) => `<li class="rich">${esc(m)}</li>`).join("")}</ol>
+        <ol class="smap-list">${q.map.map((m) => `<li class="rich">${esc(stripMapNumber(m))}</li>`).join("")}</ol>
         <div class="smap-player hidden">
           <div class="sp-step"></div>
           <div class="sp-nav">
@@ -395,7 +401,7 @@
 
     const media = mediaStripHtml(topics);
     const clozes = clozeHtml(q.id, q.thesis, "Luận điểm mở đầu")
-      + (q.map || []).map((m, i) => clozeHtml(q.id, m, `Ý ${i + 1} của sơ đồ nói`)).join("");
+      + (q.map || []).map((m, i) => clozeHtml(q.id, stripMapNumber(m), `Ý ${i + 1} của sơ đồ nói`)).join("");
     const suppHtml = supp ? supplementHtml(q.id, supp) : "";
     const practice = [suppHtml, clozes ? `<div class="drill-group"><div class="drill-hint">🧩 Che từ khóa — tự nhẩm lại rồi bấm từng ô để kiểm tra.</div>${clozes}</div>` : ""].join("");
 

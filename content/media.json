@@ -574,10 +574,10 @@
    ],
    "file": "q5_unga.jpg",
    "title_vi": "Diễn đàn Đại hội đồng LHQ",
-   "caption_vi": "Hội trường Đại hội đồng Liên hợp quốc — nơi đàm phán các chuẩn mực và nghị quyết toàn cầu gắn với khung 5 khoảng trống.",
-   "author": "内閣官房内閣広報室 (Cabinet Public Affairs Office, Japan)",
-   "license": "CC BY 4.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Fumio_Kishida_delivered_a_general_debate_speech_during_2022_UNGA_(7).jpg"
+   "caption_vi": "Hội trường Đại hội đồng Liên hợp quốc — nơi đàm phán các chuẩn mực và nghị quyết toàn cầu.",
+   "author": "UN Photo/J. Carrier",
+   "license": "",
+   "page": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/assets/2012/09/15602/image1170x530cropped.jpg"
   },
   {
    "key": "q6_who",
@@ -758,18 +758,6 @@
    "author": "Unknown author",
    "license": "Public domain",
    "page": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_1946_and_signature_(cropped).jpg"
-  },
-  {
-   "key": "q2_datacenter",
-   "topics": [
-    "q2"
-   ],
-   "file": "q2_datacenter.jpg",
-   "title_vi": "Trung tâm dữ liệu",
-   "caption_vi": "Hạ tầng số — nền tảng của số hóa, phi lãnh thổ hóa và dòng chảy dữ liệu xuyên biên giới trong 7 đặc điểm ở Câu 2.",
-   "author": "Carl Lender",
-   "license": "CC BY 2.0",
-   "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
   }
  ]
 }
