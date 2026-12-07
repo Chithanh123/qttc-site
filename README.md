@@ -1,7 +1,7 @@
-# QTTC · Ôn tập vấn đáp Quản trị Toàn cầu (IR.032.03)
+# QTTC · Tìm hiểu về Quản trị toàn cầu
 
-Web app ôn tập vấn đáp tương tác bằng Node.js thuần (không phụ thuộc gói ngoài),
-tích hợp cổng mã mời phân tầng (bản mặc định & bản Phê phán), phòng thi thử và bảng quản trị cấp mã.
+Website minh họa tương tác về quản trị toàn cầu, xây bằng Node.js thuần (không phụ thuộc gói ngoài),
+tích hợp mã truy cập phân tầng, các hoạt động tương tác và bảng quản trị mã.
 
 Cách chạy nhanh:
   node server.js                 Khởi động máy chủ (mặc định http://127.0.0.1:3000)
@@ -68,13 +68,13 @@ git push -u origin main
 ## Triển khai (Deploy) lên Internet
 
 > [!IMPORTANT]
-> Ứng dụng lưu mã mời và phiên trong `DATA_DIR/db.json`. Khi triển khai lên nền tảng cloud (Render, Railway, Fly.io), hãy **gắn ổ đĩa bền vững (Persistent Disk / Volume)** vào `DATA_DIR` (ví dụ `/data`) và đặt biến môi trường `ADMIN_PASSWORD` + `TRUST_PROXY=1`. Nếu không gắn disk, mã mời sẽ bị mất mỗi lần container khởi động lại.
+> Ứng dụng lưu mã mời và phiên trong `DATA_DIR/db.json`. Khi triển khai lên Railway, hãy **gắn Persistent Volume vào chính service** và đặt mount path là `/data` (hoặc để ứng dụng dùng đường dẫn Railway cung cấp tự động). Railway tạo `RAILWAY_VOLUME_MOUNT_PATH` khi Volume được gắn; ứng dụng ưu tiên đường dẫn này. Nếu không có Volume, dữ liệu trong container có thể mất khi khởi động lại hoặc triển khai bản mới. Database cũng giữ một bản `.bak` và từ chối khởi động nếu cả bản chính lẫn bản sao đều hỏng, thay vì âm thầm khởi tạo trắng.
 
 ### Lựa chọn 1: Railway / Render (kết nối trực tiếp GitHub)
-1. Tạo Web Service từ repo GitHub `qttc-site`.
+1. Tạo Web Service từ repo GitHub `qttc-site` và gắn một Persistent Volume vào service tại `/data`.
 2. Build command: *(để trống hoặc `npm test`)* · Start command: `npm start`.
 3. Gắn Volume/Disk vào `/data` và cấu hình biến môi trường:
-   - `DATA_DIR=/data`
+   - `DATA_DIR=/data` (tuỳ chọn; đường dẫn Volume do Railway cung cấp được ưu tiên)
    - `HOST=0.0.0.0`
    - `TRUST_PROXY=1`
    - `ADMIN_PASSWORD=<mật khẩu quản trị của bạn>`

@@ -7,6 +7,7 @@
 
   const state = {
     session: null,       // {authenticated, tier, isAdmin}
+    viewTier: null,      // active content view; a critical session may switch to core content
     doc: null,           // content bundle (core or critical)
     supp: null,          // supplements bundle (filtered server-side)
     media: null,         // {videos, photos}
@@ -26,7 +27,40 @@
   state.clozeDone = persisted.clozeDone || {};
 
   /* ---------------- helpers ---------------- */
-  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  function displayCopy(value) {
+    let text = String(value == null ? "" : value)
+      .replace(/IR\.\d+(?:\.\d+)+/giu, "")
+      .replace(/\s*\(Mã học phần:\s*\)/giu, "");
+    if (state.viewTier !== "core") return text;
+    return text
+      .replace(/Ôn tập vấn đáp/giu, "Tìm hiểu về Quản trị toàn cầu")
+      .replace(/Bảng tra cứu nhanh trước giờ thi vấn đáp/giu, "Tài liệu tham khảo nhanh về chủ đề")
+      .replace(/Ôn tập/giu, "Tìm hiểu")
+      .replace(/Thi vấn đáp/giu, "Trình bày về chủ đề")
+      .replace(/Thi cuối kỳ/giu, "nội dung")
+      .replace(/Phòng thi thử/giu, "Công cụ trình bày")
+      .replace(/Phòng thi/giu, "không gian trình bày")
+      .replace(/Luyện thi/giu, "Thực hành")
+      .replace(/Bài (?=\d)/giu, "Chủ đề ")
+      .replace(/bài giảng/giu, "tài liệu tham khảo")
+      .replace(/bài toán/giu, "vấn đề")
+      .replace(/mỗi bài/giu, "mỗi chủ đề")
+      .replace(/mỗi câu/giu, "mỗi chủ đề")
+      .replace(/bộ đề/giu, "nội dung tham khảo")
+      .replace(/\(giữ nguyên đánh số lược bỏ Câu 4 theo nội dung tham khảo gốc\)/giu, "")
+      .replace(/câu hỏi trọng tâm/giu, "vấn đề tìm hiểu")
+      .replace(/Trích định nghĩa học phần/giu, "Nêu định nghĩa trong tài liệu")
+      .replace(/Định nghĩa theo học phần/giu, "Định nghĩa theo tài liệu")
+      .replace(/khung lí thuyết chuẩn học phần/giu, "khung lí thuyết tham khảo")
+      .replace(/toàn học phần/giu, "toàn bộ chủ đề")
+      .replace(/của học phần/giu, "của website")
+      .replace(/theo học phần/giu, "theo tài liệu")
+      .replace(/trả lời vấn đáp/giu, "trình bày nội dung")
+      .replace(/học phần/giu, "tài liệu tham khảo")
+      .replace(/vấn đáp/giu, "trình bày")
+      .replace(/Câu (?=\d)/giu, "Vấn đề ");
+  }
+  const esc = (s) => displayCopy(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const norm = (s) => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
 
   /** runs [[text, bold, italic, href], ...] -> html */
@@ -288,7 +322,7 @@
     return out;
   }
 
-  const tierKey = (qid) => `${state.session && state.session.tier === "critical" ? "critical:" : ""}${qid}`;
+  const tierKey = (qid) => `${state.viewTier === "critical" ? "critical:" : ""}${qid}`;
 
   function clozeHtml(qid, source, label) {
     const key = `${tierKey(qid)}:${norm(label).slice(0, 24)}`;
@@ -319,7 +353,7 @@
     const thesis = `
       <div class="lead">
         ${plain(q.thesis)}
-        <button class="btn btn-ghost thesis-rehearse" data-q="${q.id}" style="margin-top:6px">🎙 Bấm giờ 30 giây tự nói</button>
+      <button class="btn btn-ghost thesis-rehearse" data-q="${q.id}" style="margin-top:6px">🎙 Bắt đầu 30 giây trình bày</button>
         <div class="sp-timer hidden" data-t30="${q.id}" style="font-size:1.4rem">0:30</div>
       </div>`;
 
@@ -336,6 +370,7 @@
             <span class="sp-count"></span>
           </div>
           <div class="sp-bar"><i></i></div>
+          <button class="btn btn-ghost smap-return">↩ Trở về nội dung ban đầu</button>
         </div>
         <div class="smap-tools">
           <button class="btn btn-violet smap-open">🎬 Vào chế độ tập nói</button>
@@ -369,23 +404,23 @@
     const label = (text) => `<div class="step-label"><span class="sn">${(step += 1)}</span>${text}</div>`;
     const steps = [
       media ? `${label("Hình ảnh & video thực tế minh họa")}${media}` : "",
-      `${label("Luận điểm mở đầu — chốt trong 30 giây")}${thesis}`,
-      mapHtml ? `${label("Sơ đồ ý nói nhanh (Speaking Map)")}${mapHtml}` : "",
-      `${label("Triển khai cơ chế và bằng chứng")}<div class="body-flow">${bodyHtml}</div>`,
-      `${label("Câu chốt và câu hỏi phụ phản biện")}${conclusion}${followups}${note}`,
+      `${label(state.viewTier === "core" ? "Khung mở đầu" : "Luận điểm mở đầu — chốt trong 30 giây")}${thesis}`,
+      mapHtml ? `${label(state.viewTier === "core" ? "Sơ đồ ý trình bày" : "Sơ đồ ý nói nhanh (Speaking Map)")}${mapHtml}` : "",
+      `${label(state.viewTier === "core" ? "Phân tích và minh chứng" : "Triển khai cơ chế và bằng chứng")}<div class="body-flow">${bodyHtml}</div>`,
+      `${label(state.viewTier === "core" ? "Kết luận và câu hỏi gợi mở" : "Câu chốt và câu hỏi phụ phản biện")}${conclusion}${followups}${note}`,
     ].join("");
 
     return `
       <article class="card q-card reveal" id="${q.id}" data-num="${q.num}">
         <div class="q-head">
-          <span class="q-tag">Câu ${q.num}</span>
+          <span class="q-tag">${state.viewTier === "core" ? "Vấn đề" : "Câu"} ${q.num}</span>
           ${part ? `<span class="chip">Phần ${q.part}</span>` : ""}
-          <label class="track ${done ? "done" : ""}"><input type="checkbox" class="trk" data-q="${q.id}" ${done ? "checked" : ""}> Đã thuộc</label>
+          <label class="track ${done ? "done" : ""}"><input type="checkbox" class="trk" data-q="${q.id}" ${done ? "checked" : ""}> ${state.viewTier === "core" ? "Đã tìm hiểu" : "Đã thuộc"}</label>
         </div>
         <h3>${esc(q.card.kicker)}</h3>
         <p class="q-prompt">${esc(q.card.prompt || "")}</p>
         ${steps}
-        ${practice ? `<div class="practice-head">🎯 Luyện tập — kiểm tra mức độ nhớ</div>${practice}` : ""}
+        ${practice ? `<div class="practice-head">${state.viewTier === "core" ? "✨ Hoạt động tương tác" : "🎯 Luyện tập — kiểm tra mức độ nhớ"}</div>${practice}` : ""}
       </article>`;
   }
 
@@ -503,32 +538,79 @@
   }
 
   /* ---------------- render app ---------------- */
+  const standardTips = [
+    { n: 1, title: "Bắt đầu từ khái niệm", text: "Nêu rõ khái niệm đang tìm hiểu và ranh giới của nó trước khi phân tích." },
+    { n: 2, title: "Lần theo cơ chế", text: "Kết nối tác nhân, động lực và hệ quả để cho thấy vì sao vấn đề hình thành." },
+    { n: 3, title: "Đối chiếu minh chứng", text: "Đặt các ý lí thuyết cạnh dữ kiện và tình huống cụ thể; nêu rõ điều gì được minh họa." },
+    { n: 4, title: "So sánh nhiều góc nhìn", text: "Cân nhắc lợi ích, quyền lực và nguồn lực của các chủ thể trước khi rút ra nhận xét." },
+  ];
+
   function renderDoc() {
     const d = state.doc;
-    const isCritical = state.session.tier === "critical";
+    const isCritical = state.viewTier === "critical";
+    const isStandard = !isCritical;
     document.body.classList.toggle("tier-critical", isCritical);
 
     // cover
-    $("#coverTitle").textContent = d.title;
-    $("#coverSub").textContent = d.subtitle + " — " + d.tagline;
+    $("#coverKicker").textContent = isStandard ? "GLOBAL GOVERNANCE · KHÁM PHÁ CHỦ ĐỀ" : "GLOBAL GOVERNANCE · BẢN PHÊ PHÁN";
+    $("#coverTitle").textContent = isStandard ? "Tìm hiểu về Quản trị toàn cầu" : displayCopy(d.title);
+    $("#coverSub").textContent = isStandard
+      ? "Nội dung chỉ mang tính chất minh họa, người tạo website không chịu trách nhiệm về nội dung"
+      : `${displayCopy(d.subtitle)} — ${displayCopy(d.tagline)}`;
+    $("#coverCta").textContent = isStandard ? "🌏 Khám phá các vấn đề" : "🌏 Khám phá nội dung";
     $("#coverBadges").innerHTML = (isCritical
-      ? ["Bản Phê phán · Duy vật biện chứng", "Thi vấn đáp · 3–5 phút/câu", `${d.questions.length} câu hỏi trọng tâm`]
-      : ["Thi vấn đáp · 3–5 phút/câu", `${d.questions.length} câu hỏi trọng tâm`, "5 nghiên cứu tình huống"]
+      ? ["Phân tích chuyên sâu", `${d.questions.length} chủ đề`, "Tình huống và minh chứng"]
+      : ["Quản trị toàn cầu", `${d.questions.length} vấn đề tìm hiểu`, "Tình huống và minh chứng"]
     ).map((b) => `<span class="badge">${esc(b)}</span>`).join("");
 
     // tier chip
     const chip = $("#tierChip");
-    chip.textContent = isCritical ? "🔓 Bản Phê phán (Critical)" : "🔓 Đã mở khóa";
+    chip.textContent = isCritical ? "🔓 Bản Phân tích chuyên sâu" : "🔓 Bản tiêu chuẩn";
     chip.classList.toggle("tier-critical", isCritical);
 
     // top nav
-    const nav = [
-      ["#intro", "Mở đầu"], ["#strategy", "Chiến lược"], ["#quickref", "Tra cứu"], ["#tools", "Phòng thi"],
-      ["#part1", "Phần I"], ["#part2", "Phần II"], ["#part3", "Phần III"], ["#appendix", "Phụ lục"], ["#practice", "Trò chơi"],
-    ];
+    const nav = isStandard
+      ? [["#intro", "Giới thiệu"], ["#strategy", "Bí quyết trình bày"], ["#quickref", "Tra cứu"], ["#tools", "Công cụ"],
+        ["#part1", "Phần I"], ["#part2", "Phần II"], ["#part3", "Phần III"], ["#appendix", "Tham khảo"], ["#practice", "Tương tác"]]
+      : [["#intro", "Mở đầu"], ["#strategy", "Chiến lược"], ["#quickref", "Tra cứu"], ["#tools", "Phòng thi"],
+        ["#part1", "Phần I"], ["#part2", "Phần II"], ["#part3", "Phần III"], ["#appendix", "Phụ lục"], ["#practice", "Trò chơi"]];
     $("#topNav").innerHTML = nav.map(([href, label]) => `<a href="${href}">${label}</a>`).join("");
 
+    $("#introKicker").textContent = isStandard ? "VỀ TRANG WEB" : "MỞ ĐẦU";
+    $("#introTitle").textContent = isStandard ? "Giới thiệu về website" : "Giới thiệu học phần";
+    $("#strategyKicker").textContent = isStandard ? "GỢI Ý TÌM HIỂU" : "PHƯƠNG PHÁP";
+    $("#strategyTitle").textContent = isStandard ? "Bí quyết trình bày về chủ đề" : "Chiến lược trả lời đạt điểm cao (4 bước trong 3–5 phút)";
+    $("#quickrefKicker").textContent = isStandard ? "TRA CỨU CHỦ ĐỀ" : "TRA CỨU NHANH";
+    $("#quickrefTitle").textContent = isStandard ? "Vấn đề tìm hiểu và tình huống minh họa" : "14 câu hỏi và nghiên cứu tình huống";
+    $("#quickrefIntro").textContent = isStandard
+      ? "Chọn một dòng để mở trực tiếp phần nội dung tương ứng. Có thể lọc theo chủ đề, tình huống hoặc dẫn chứng."
+      : "Gõ từ khóa để lọc (ví dụ: TRIPS, WTO, khủng bố). Dấu ✅ đánh dấu nội dung đã thuộc.";
+    $("#qFilter").placeholder = isStandard
+      ? "🔍 Lọc theo chủ đề, tình huống hoặc dẫn chứng… (Esc để xóa)"
+      : "🔍 Lọc theo câu hỏi, case study hoặc dẫn chứng… (Esc để xóa)";
+    const tableHeaders = $$("#qTable thead th");
+    if (tableHeaders.length === 3) {
+      tableHeaders[0].textContent = isStandard ? "Mục" : "Câu";
+      tableHeaders[1].textContent = isStandard ? "Vấn đề tìm hiểu" : "Nội dung trọng tâm";
+      tableHeaders[2].textContent = isStandard ? "Tình huống / minh chứng" : "Case study / dẫn chứng chính";
+    }
+    $("#toolsKicker").textContent = isStandard ? "CÔNG CỤ" : "LUYỆN THI";
+    $("#toolsTitle").textContent = isStandard ? "Công cụ trình bày" : "Phòng thi thử";
+    $("#randomToolTitle").textContent = isStandard ? "🎲 Chọn một vấn đề" : "🎲 Câu hỏi ngẫu nhiên";
+    $("#rndBtn").textContent = isStandard ? "Chọn vấn đề" : "Rút một câu";
+    $("#fRnd").title = isStandard ? "Chọn vấn đề ngẫu nhiên" : "Rút câu ngẫu nhiên";
+    $("#fRnd").setAttribute("aria-label", $("#fRnd").title);
+    $("#rndOut").textContent = isStandard
+      ? "Chọn ngẫu nhiên một vấn đề để xem các luận điểm và minh chứng liên quan."
+      : "Bấm để rút ngẫu nhiên một trong 14 câu, tự trình bày rồi đối chiếu đáp án.";
+    $("#onlyNew").nextSibling.textContent = isStandard ? " Chỉ chọn vấn đề chưa tìm hiểu" : " Chỉ rút câu chưa thuộc";
+    $("#autoStart").nextSibling.textContent = isStandard ? " Tự bật đồng hồ khi chọn" : " Tự bật đồng hồ 4 phút";
+    $("#timerToolTitle").textContent = isStandard ? "⏱ Đồng hồ trình bày" : "⏱ Đồng hồ vấn đáp";
+    $("#practiceKicker").textContent = isStandard ? "TƯƠNG TÁC" : "ÔN NHANH";
+    $("#practiceTitle").textContent = isStandard ? "Hoạt động tương tác" : "Kho trò chơi ôn tập";
+
     // stats
+    $("#statStrip").classList.toggle("hidden", isStandard);
     $("#statStrip").innerHTML = [
       { n: d.questions.length, l: "Câu hỏi trọng tâm" },
       { n: 5, l: "Nghiên cứu tình huống" },
@@ -537,44 +619,58 @@
     ].map((s) => `<div class="stat"><div class="n">${esc(String(s.n))}</div><div class="l">${esc(s.l)}</div></div>`).join("");
 
     // info cards
-    $("#infoCards").innerHTML = `<div class="tools">${d.info.map((x) => `
+    $("#infoCards").innerHTML = isStandard
+      ? `<div class="card site-intro"><h4 style="margin-top:0">Một không gian tìm hiểu về quản trị toàn cầu</h4><p class="rich">Website tập hợp khái niệm, các vấn đề tìm hiểu, tình huống và minh chứng để minh họa cách thức vận hành của quản trị toàn cầu.</p></div>`
+      : `<div class="tools">${d.info.map((x) => `
       <div class="card" style="margin:0"><h4 style="margin-top:0">${esc(x.label)}</h4><div class="rich">${esc(x.text)}</div></div>`).join("")}</div>`;
 
     // criteria
+    $("#criteriaCard").classList.toggle("hidden", isStandard);
     $("#criteriaCard").innerHTML = `<h4 style="margin-top:0">${esc(d.criteria.title)}</h4><ol>
       ${d.criteria.items.map((it) => `<li class="rich" style="margin:8px 0">${it.lead ? `<b>${esc(it.lead)}:</b> ` : ""}${esc(it.text)}</li>`).join("")}</ol>`;
 
     // strategy
-    $("#strategySteps").innerHTML = d.strategy.map((s) => `
+    $("#strategySteps").innerHTML = (isStandard ? standardTips : d.strategy).map((s) => `
       <div class="card reveal" style="display:flex;gap:16px;align-items:flex-start">
         <div style="flex:0 0 40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--pink),var(--pink-dark));color:#fff;display:flex;align-items:center;justify-content:center;font-family:'Baloo 2';font-weight:800;font-size:1.1rem">${s.n}</div>
         <div><b>${esc(s.title)}</b><div class="rich" style="color:var(--muted);font-size:.92rem">${esc(s.text)}</div></div>
       </div>`).join("");
 
     // propositions
-    $("#propositions").innerHTML = `<h4 style="margin-top:0">${esc(d.propositions.title)}</h4><ol>
+    $("#propositions").innerHTML = `<h4 style="margin-top:0">${esc(isStandard ? "Năm ý chính về Quản trị toàn cầu" : d.propositions.title)}</h4><ol>
       ${d.propositions.items.map((it) => `<li class="rich" style="margin:8px 0">${it.lead ? `<b>${esc(it.lead)}:</b> ` : ""}${esc(it.text)}</li>`).join("")}</ol>`;
 
     // quickref
-    $("#qTableBody").innerHTML = d.quickref.map((r) => {
+    const quickrefRows = isStandard ? d.quickref.filter((r) => {
+      const match = String(r.num || "").match(/\d+/);
+      return !match || d.questions.some((q) => String(q.num) === match[0]);
+    }) : d.quickref;
+    $("#qTableBody").innerHTML = quickrefRows.map((r) => {
       const num = (r.num || "").match(/\d+/);
-      const qid = num ? "q" + num[0] : "";
+      const target = num ? d.questions.find((q) => String(q.num) === num[0]) : null;
+      const qid = target ? target.id : "";
       const mastered = qid && state.mastered.has(qid);
-      return `<tr data-search="${esc(norm(r.num + " " + r.focus + " " + r.case))}" class="${mastered ? "mastered" : ""}">
-        <td><b>${esc(r.num)}</b></td><td>${esc(r.focus)}</td><td>${esc(r.case)}</td></tr>`;
+      const visibleNum = isStandard && num ? `Vấn đề ${num[0]}` : r.num;
+      return `<tr data-search="${esc(norm(r.num + " " + visibleNum + " " + r.focus + " " + r.case))}" class="${mastered ? "mastered" : ""}">
+        <td>${target ? `<a class="qtable-link" href="#${esc(qid)}">${esc(visibleNum)}</a>` : `<b>${esc(visibleNum)}</b>`}</td><td>${esc(r.focus)}</td><td>${esc(r.case)}</td></tr>`;
     }).join("");
 
-    // Critical banner
+    // Version switch banner; core-only sessions never see Critical access here.
     $("#criticalBannerSlot").innerHTML = isCritical ? `
       <div class="critical-banner reveal" id="part-critical">
         <div class="critical-gate-teaser">
           <div>
-            <h3>⚖️ Bản Phê phán (Critical) đã mở — Phân tích duy vật biện chứng</h3>
+            <h3>⚖️ Bạn đang xem bản phân tích chuyên sâu</h3>
             <div class="rich">Toàn bộ 14 câu bên dưới là nội dung phân tích phê phán: mỗi câu được đọc lại qua <b>cơ sở hạ tầng – kiến trúc thượng tầng</b>,
             <b>bản chất giai cấp của nhà nước</b> và <b>tiêu chuẩn kép của chủ nghĩa đế quốc</b>, kèm flashcard khái niệm riêng.</div>
           </div>
+          <button class="btn btn-ghost" id="switchToStandard">↩ Chuyển về nội dung tiêu chuẩn</button>
         </div>
         ${mediaStripHtml(["critical"])}
+      </div>` : state.session.tier === "critical" ? `
+      <div class="version-switch-banner reveal">
+        <div><b>Đang xem nội dung tiêu chuẩn.</b><span class="rich"> Phiên này có thể chuyển lại sang bản phân tích chuyên sâu bất cứ lúc nào.</span></div>
+        <button class="btn btn-violet" id="switchToCritical">Chuyển sang bản phân tích chuyên sâu →</button>
       </div>` : "";
 
     // part dividers + questions
@@ -600,11 +696,13 @@
 
     // footer
     $("#docFoot").innerHTML = `
-      Tài liệu ôn tập vấn đáp · Quản trị Toàn cầu (IR.032.03) · Bộ câu hỏi QTTC-CK<br>
-      Nội dung gốc: bản hiệu đính của học phần · Trang này tôn trọng bản quyền: ảnh theo giấy phép mở (CC BY/CC BY-SA/PD), video nhúng từ YouTube của chủ sở hữu.
+      ${isStandard ? "Tìm hiểu về Quản trị toàn cầu" : "Tài liệu tham khảo · Quản trị toàn cầu"}<br>
+      Nội dung chỉ mang tính minh họa · Ảnh theo giấy phép mở (CC BY/CC BY-SA/PD), video nhúng từ chủ sở hữu.
       ${state.session.isAdmin ? '<br><a href="/admin">→ Trang quản trị</a>' : ""}`;
 
     bindAll();
+    $("#switchToStandard")?.addEventListener("click", () => switchViewTier("core"));
+    $("#switchToCritical")?.addEventListener("click", () => switchViewTier("critical"));
     updateProgressChip();
     requestAnimationFrame(observeReveals);
   }
@@ -624,9 +722,10 @@
 
   function updateProgressChip() {
     const total = state.doc ? state.doc.questions.length : 14;
-    $("#progressChip").textContent = `${state.mastered.size}/${total} đã thuộc`;
+    $("#progressChip").textContent = `${state.mastered.size}/${total} ${state.viewTier === "core" ? "đã tìm hiểu" : "đã thuộc"}`;
     $$("tr[data-search]").forEach((tr) => {
-      const m = tr.querySelector("td b").textContent.match(/\d+/);
+      const label = tr.querySelector(".qtable-link, td b");
+      const m = label && label.textContent.match(/\d+/);
       tr.classList.toggle("mastered", !!(m && state.mastered.has("q" + m[0])));
     });
   }
@@ -644,8 +743,10 @@
         save();
         updateProgressChip();
         if (c.checked) {
+          const isStandard = state.viewTier === "core";
           cheer(state.mastered.size === state.doc.questions.length
-            ? "🎉 Xuất sắc! Bạn đã thuộc cả 14 câu!" : `✨ ${state.mastered.size}/${state.doc.questions.length} câu đã thuộc — tiếp tục nào!`);
+            ? (isStandard ? "🎉 Bạn đã khám phá toàn bộ chủ đề!" : "🎉 Xuất sắc! Bạn đã thuộc cả 14 câu!")
+            : (isStandard ? `✨ ${state.mastered.size}/${state.doc.questions.length} vấn đề đã tìm hiểu.` : `✨ ${state.mastered.size}/${state.doc.questions.length} câu đã thuộc — tiếp tục nào!`));
         }
       });
     });
@@ -665,11 +766,11 @@
     // thesis 30s rehearse
     $$(".thesis-rehearse").forEach((btn) => {
       if (btn.dataset.bound) return; btn.dataset.bound = "1";
-      btn.addEventListener("click", () => {
-        const t30 = $(`[data-t30="${btn.dataset.q}"]`);
-        t30.classList.remove("hidden");
-        startCountdown(t30, 30, () => { t30.classList.add("over"); t30.textContent = "Hết giờ!"; });
+      const t30 = $(`[data-t30="${btn.dataset.q}"]`);
+      const controller = countdownController(t30, btn, 30, () => { t30.classList.add("over"); t30.textContent = "Hết giờ!"; }, {
+        start: "🎙 Bắt đầu 30 giây trình bày", pause: "⏸ Tạm dừng", resume: "▶ Tiếp tục", restart: "↻ Làm lại 30 giây",
       });
+      btn.addEventListener("click", controller.toggle);
     });
 
     // speaking-map player
@@ -678,6 +779,10 @@
       const list = $(".smap-list", box), player = $(".smap-player", box);
       const stepEl = $(".sp-step", box), count = $(".sp-count", box);
       const items = $$(".smap-list li", box);
+      const t = $(".sp-timer", box), timerButton = $(".sp-timer-btn", box);
+      const timerController = countdownController(t, timerButton, 45, () => { t.classList.add("over"); t.textContent = "Hết giờ!"; }, {
+        start: "▶ Tập ý này (45s)", pause: "⏸ Tạm dừng", resume: "▶ Tiếp tục", restart: "↻ Tập lại (45s)",
+      });
       let i = 0;
       const show = (n) => {
         i = Math.max(0, Math.min(items.length - 1, n));
@@ -691,13 +796,13 @@
         show(0);
         player.scrollIntoView({ behavior: "smooth", block: "center" });
       });
-      $(".sp-prev", box).addEventListener("click", () => show(i - 1));
-      $(".sp-next", box).addEventListener("click", () => show(i + 1));
-      $(".sp-timer-btn", box).addEventListener("click", (e) => {
-        const t = $(".sp-timer", box);
-        t.classList.remove("hidden", "over");
-        startCountdown(t, 45, () => { t.classList.add("over"); t.textContent = "Hết giờ!"; });
-        e.target.textContent = "▶ Tập lại (45s)";
+      $(".sp-prev", box).addEventListener("click", () => { timerController.reset(); show(i - 1); });
+      $(".sp-next", box).addEventListener("click", () => { timerController.reset(); show(i + 1); });
+      timerButton.addEventListener("click", timerController.toggle);
+      $(".smap-return", box).addEventListener("click", () => {
+        timerController.reset();
+        player.classList.add("hidden");
+        list.classList.remove("hidden");
       });
     });
 
@@ -869,7 +974,9 @@
     const card = document.getElementById(q.id);
     card.scrollIntoView({ behavior: "smooth", block: "start" });
     card.classList.add("reveal", "in");
-    $("#rndOut").innerHTML = `Câu được chọn: <b>Câu ${q.num} — ${esc(q.card.kicker)}</b><br>Bật đồng hồ và trình bày nhé!`;
+    $("#rndOut").textContent = state.viewTier === "core"
+      ? `Vấn đề được chọn: Vấn đề ${q.num} — ${displayCopy(q.card.kicker)}`
+      : `Câu được chọn: Câu ${q.num} — ${displayCopy(q.card.kicker)}`;
     if ($("#autoStart").checked) { setTimer(timer.total); startTimer(); }
   }
 
@@ -889,15 +996,42 @@
   }
 
   /* ---------------- countdown utilities ---------------- */
-  function startCountdown(el, seconds, onEnd) {
-    if (el._int) clearInterval(el._int);
-    let left = seconds;
-    el.textContent = fmt(left);
-    el._int = setInterval(() => {
-      left -= 1;
-      if (left <= 0) { clearInterval(el._int); el._int = null; onEnd && onEnd(); return; }
+  function countdownController(el, button, seconds, onEnd, labels) {
+    let left = seconds, int = null, complete = false;
+    const setButton = (text, pressed) => {
+      button.textContent = text;
+      button.setAttribute("aria-pressed", pressed ? "true" : "false");
+    };
+    const reset = () => {
+      if (int) clearInterval(int);
+      int = null; left = seconds; complete = false;
+      el.classList.add("hidden");
+      el.classList.remove("over");
       el.textContent = fmt(left);
-    }, 1000);
+      setButton(labels.start, false);
+    };
+    const toggle = () => {
+      if (int) {
+        clearInterval(int); int = null;
+        setButton(labels.resume, false);
+        return;
+      }
+      if (complete || left <= 0) { left = seconds; complete = false; el.classList.remove("over"); }
+      el.classList.remove("hidden", "over");
+      el.textContent = fmt(left);
+      setButton(labels.pause, true);
+      int = setInterval(() => {
+        left -= 1;
+        if (left <= 0) {
+          clearInterval(int); int = null; complete = true;
+          onEnd && onEnd();
+          setButton(labels.restart, false);
+          return;
+        }
+        el.textContent = fmt(left);
+      }, 1000);
+    };
+    return { toggle, reset };
   }
 
   /* ---------------- timer tool ---------------- */
@@ -907,15 +1041,19 @@
     disp.textContent = timer.left <= 0 && !timer.int ? "Hết giờ!" : fmt(timer.left);
     disp.classList.toggle("warn", timer.int && timer.left <= 60);
     $("#tmrBar").style.width = `${(timer.left / timer.total) * 100}%`;
+    const startButton = $("#tStart");
+    startButton.textContent = timer.int ? "⏸ Tạm dừng" : timer.left <= 0 ? "↻ Bắt đầu lại" : timer.left < timer.total ? "▶ Tiếp tục" : "▶ Bắt đầu";
+    startButton.setAttribute("aria-pressed", timer.int ? "true" : "false");
   }
   function setTimer(t) {
     timer.total = t; timer.left = t;
+    $("#tmrDisplay").classList.remove("over");
     $$(".t-presets button").forEach((b) => b.classList.toggle("on", Number(b.dataset.t) === t));
     renderTimer();
   }
   function startTimer() {
     if (timer.int) return;
-    if (timer.left <= 0) timer.left = timer.total;
+    if (timer.left <= 0) { timer.left = timer.total; $("#tmrDisplay").classList.remove("over"); }
     timer.int = setInterval(() => {
       timer.left -= 1;
       renderTimer();
@@ -923,10 +1061,16 @@
         clearInterval(timer.int); timer.int = null;
         $("#tmrDisplay").classList.add("over");
         $("#tmrDisplay").textContent = "Hết giờ!";
-        cheer("⏰ Hết giờ! Bạn vừa trình bày xong một câu — đối chiếu đáp án ngay nhé.");
+        cheer(state.viewTier === "core"
+          ? "⏰ Hết giờ! Bạn vừa kết thúc lượt trình bày."
+          : "⏰ Hết giờ! Bạn vừa trình bày xong một câu — đối chiếu đáp án ngay nhé.");
       }
     }, 1000);
     renderTimer();
+  }
+  function toggleTimer() {
+    if (timer.int) { clearInterval(timer.int); timer.int = null; renderTimer(); }
+    else startTimer();
   }
 
   /* ---------------- theme ---------------- */
@@ -943,19 +1087,37 @@
     const sess = await api("GET", "/api/session").catch(() => null);
     if (!sess || !sess.authenticated) { showGate(""); return; }
     state.session = sess;
-    const bundleName = sess.tier === "critical" ? "critical" : "core";
-    const [doc, supp, media] = await Promise.all([
-      api("GET", `/api/content/${bundleName}`),
-      api("GET", "/api/content/supplements").catch(() => ({})),
-      api("GET", "/api/media").catch(() => ({ videos: [], photos: [] })),
-    ]);
-    state.doc = doc;
-    const bucket = (supp && (supp[sess.tier] || supp.core)) || {};
-    state.supp = Object.assign({}, bucket.questions || {}, { match_pairs: bucket.match_pairs || [] });
-    state.media = media;
+    const initialTier = sess.tier === "critical" ? "critical" : "core";
+    await loadViewTier(initialTier);
     showApp();
     renderDoc();
     if (state.justUpgraded) { state.justUpgraded = false; }
+  }
+
+  async function loadViewTier(tier) {
+    const [doc, supp, media] = await Promise.all([
+      api("GET", `/api/content/${tier}`),
+      api("GET", "/api/content/supplements").catch(() => ({})),
+      api("GET", "/api/media").catch(() => ({ videos: [], photos: [] })),
+    ]);
+    state.viewTier = tier;
+    state.doc = doc;
+    const bucket = (supp && (supp[tier] || supp.core)) || {};
+    state.supp = Object.assign({}, bucket.questions || {}, { match_pairs: bucket.match_pairs || [] });
+    const keepForView = (items) => (items || []).filter((item) => tier === "critical" || !(item.topics || []).includes("critical"));
+    state.media = { videos: keepForView(media.videos), photos: keepForView(media.photos) };
+  }
+
+  async function switchViewTier(tier) {
+    if (!state.session || !["core", "critical"].includes(tier) || tier === state.viewTier) return;
+    if (tier === "critical" && state.session.tier !== "critical") return;
+    try {
+      await loadViewTier(tier);
+      renderDoc();
+      scrollTo({ top: 0, behavior: "smooth" });
+    } catch (e) {
+      toastErr(`Không thể chuyển nội dung: ${e.message}`);
+    }
   }
 
   function init() {
@@ -981,8 +1143,7 @@
     });
 
     // timer controls
-    $("#tStart").addEventListener("click", startTimer);
-    $("#tPause").addEventListener("click", () => { clearInterval(timer.int); timer.int = null; renderTimer(); });
+    $("#tStart").addEventListener("click", toggleTimer);
     $("#tReset").addEventListener("click", () => { clearInterval(timer.int); timer.int = null; setTimer(timer.total); });
     $$(".t-presets button").forEach((b) => b.addEventListener("click", () => { clearInterval(timer.int); timer.int = null; setTimer(Number(b.dataset.t)); }));
     setTimer(240);

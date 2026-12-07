@@ -18,7 +18,9 @@ const { Store } = require("./lib/store");
 
 const root = __dirname;
 const args = process.argv.slice(2);
-const dataDir = process.env.DATA_DIR || path.join(root, "data");
+const railwayVolumePath = process.env.RAILWAY_VOLUME_MOUNT_PATH;
+const isRailwayRuntime = !!(process.env.RAILWAY_ENVIRONMENT || process.env.RAILWAY_PROJECT_ID || process.env.RAILWAY_SERVICE_ID);
+const dataDir = railwayVolumePath || process.env.DATA_DIR || path.join(root, "data");
 
 if (args.includes("-h") || args.includes("--help")) {
   console.log(require("fs").readFileSync(path.join(root, "README.md"), "utf8").split("\n").slice(0, 40).join("\n"));
@@ -26,6 +28,9 @@ if (args.includes("-h") || args.includes("--help")) {
 }
 
 (async () => {
+  if (isRailwayRuntime && !railwayVolumePath) {
+    console.error("CẢNH BÁO: Railway chưa gắn Volume cho dữ liệu. Mã truy cập và phiên có thể mất sau khi khởi động lại hoặc triển khai.");
+  }
   if (args[0] === "reset-admin") {
     const store = new Store(path.join(dataDir, "db.json"), null);
     await store.update((db) => {
@@ -53,7 +58,7 @@ if (args.includes("-h") || args.includes("--help")) {
     const shown = host === "0.0.0.0" || host === "::" ? "localhost" : host;
     console.log("");
     console.log("  ┌──────────────────────────────────────────────────────────────");
-    console.log("  │  QTTC · Ôn tập vấn đáp Quản trị Toàn cầu");
+    console.log("  │  QTTC · Tìm hiểu về Quản trị toàn cầu");
     console.log(`  │  Trang học : http://${shown}:${port}/`);
     console.log(`  │  Quản trị  : http://${shown}:${port}/admin`);
     console.log(`  │  Dữ liệu   : ${dataDir}`);

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#F23E96">
 <meta name="robots" content="noindex">
-<title>Ôn tập vấn đáp — Quản trị Toàn cầu (IR.032.03)</title>
+<title>Tìm hiểu về Quản trị toàn cầu</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='44' fill='%23F23E96'/%3E%3Ctext x='50' y='62' font-size='40' text-anchor='middle' fill='%23FFF3A6' font-family='sans-serif' font-weight='bold'%3EQ%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,15 +17,15 @@
 <!-- Cổng mã mời (không thu thập dữ liệu cá nhân) -->
 <div id="gate" class="hidden">
   <div class="gate-card">
-    <div class="gate-emoji">🎈</div>
-    <h1>Ôn tập vấn đáp — Quản trị Toàn cầu</h1>
-    <p class="gate-sub">Nhập <b>mã mời</b> để mở tài liệu ôn tập.<br>Bản phân tích phê phán (Critical) cần một mã mời riêng.</p>
+    <div class="gate-emoji">🌏</div>
+    <h1>Tìm hiểu về Quản trị toàn cầu</h1>
+    <p class="gate-sub">Nhập <b>mã truy cập</b> để khám phá nội dung website.</p>
     <form id="gateForm">
       <input id="gateCode" type="text" autocomplete="off" spellcheck="false" placeholder="QTTC-XXXX-XXXX" aria-label="Mã mời">
       <div class="gate-err" id="gateErr" role="alert"></div>
       <button class="btn btn-pink" type="submit" id="gateBtn">Mở tài liệu →</button>
     </form>
-    <p class="gate-note">Site chỉ dùng mã mời để mở nội dung — không cần tên, email hay bất kỳ thông tin cá nhân nào.<br>Mỗi mã có số lượt dùng và thời hạn do người cấp mã đặt ra.</p>
+    <p class="gate-note">Website chỉ dùng mã truy cập — không cần tên, email hay thông tin cá nhân.</p>
     <div class="admin-link"><a href="/admin">Quản trị (dành cho người cấp mã)</a></div>
   </div>
 </div>
@@ -34,9 +34,9 @@
 <div id="app" class="hidden">
   <header class="topbar">
     <div class="topbar-inner">
-      <span class="brand">QTTC · IR.032.03</span>
+      <span class="brand">Quản trị toàn cầu</span>
       <span class="chip" id="tierChip">…</span>
-      <span class="chip" id="progressChip">0/14 đã thuộc</span>
+      <span class="chip" id="progressChip">0/14 đã tìm hiểu</span>
       <nav id="topNav" aria-label="Mục lục nhanh"></nav>
       <button class="iconbtn" id="themeBtn" title="Sáng / tối" aria-label="Đổi chế độ sáng tối">🌙</button>
       <button class="iconbtn" id="logoutBtn" title="Đăng xuất" aria-label="Đăng xuất">⏏</button>
@@ -44,17 +44,17 @@
   </header>
 
   <section class="cover" id="cover">
-    <span class="kicker">Global Governance · Ôn tập vấn đáp</span>
+    <span class="kicker" id="coverKicker">GLOBAL GOVERNANCE · KHÁM PHÁ CHỦ ĐỀ</span>
     <h1 id="coverTitle">…</h1>
     <p class="sub" id="coverSub">…</p>
     <div class="badges" id="coverBadges"></div>
-    <button class="cta" id="coverCta">🎯 Bắt đầu ôn theo câu</button>
+    <button class="cta" id="coverCta">🌏 Khám phá các vấn đề</button>
   </section>
 
   <main class="page">
     <section id="intro">
-      <span class="kicker">Mở đầu</span>
-      <h2 class="sec">Giới thiệu học phần</h2>
+      <span class="kicker" id="introKicker">VỀ TRANG WEB</span>
+      <h2 class="sec" id="introTitle">Giới thiệu về website</h2>
       <div class="rule"></div>
       <div class="stat-strip" id="statStrip"></div>
       <div id="infoCards"></div>
@@ -62,8 +62,8 @@
     </section>
 
     <section id="strategy">
-      <span class="kicker">Phương pháp</span>
-      <h2 class="sec">Chiến lược trả lời đạt điểm cao <span style="font-size:.95rem;color:var(--muted)">(4 bước trong 3–5 phút)</span></h2>
+      <span class="kicker" id="strategyKicker">GỢI Ý TÌM HIỂU</span>
+      <h2 class="sec" id="strategyTitle">Bí quyết trình bày về chủ đề</h2>
       <div class="rule"></div>
       <div id="strategySteps"></div>
       <div class="card" id="propositions"></div>
@@ -82,31 +82,31 @@
     </section>
 
     <section id="quickref">
-      <span class="kicker">Tra cứu nhanh</span>
-      <h2 class="sec">14 câu hỏi và nghiên cứu tình huống</h2>
+      <span class="kicker" id="quickrefKicker">TRA CỨU CHỦ ĐỀ</span>
+      <h2 class="sec" id="quickrefTitle">Vấn đề tìm hiểu và tình huống minh họa</h2>
       <div class="rule"></div>
-      <p class="sec-intro">Gõ từ khóa để lọc (ví dụ: "TRIPS", "WTO", "khủng bố"). Dấu ✅ đánh dấu câu bạn đã thuộc.</p>
+      <p class="sec-intro" id="quickrefIntro">Chọn một dòng để mở trực tiếp phần nội dung tương ứng.</p>
       <div class="search-row"><input id="qFilter" type="text" placeholder="🔍 Lọc theo câu hỏi, case study hoặc dẫn chứng… (Esc để xóa)"></div>
-      <div class="tbl-wrap"><table id="qTable"><thead><tr><th style="width:80px">Câu</th><th>Nội dung trọng tâm</th><th>Case study / dẫn chứng chính</th></tr></thead><tbody id="qTableBody"></tbody></table></div>
+      <div class="tbl-wrap"><table id="qTable"><thead><tr><th style="width:80px">Mục</th><th>Vấn đề tìm hiểu</th><th>Tình huống / minh chứng</th></tr></thead><tbody id="qTableBody"></tbody></table></div>
       <div id="noRes">🫧 Không tìm thấy kết quả — thử từ khóa khác nhé!</div>
     </section>
 
     <section id="tools">
-      <span class="kicker">Luyện thi</span>
-      <h2 class="sec">Phòng thi thử</h2>
+      <span class="kicker" id="toolsKicker">CÔNG CỤ</span>
+      <h2 class="sec" id="toolsTitle">Công cụ trình bày</h2>
       <div class="rule"></div>
       <div class="tools">
         <div class="tool-box">
-          <h5>🎲 Câu hỏi ngẫu nhiên</h5>
-          <button class="btn btn-pink" id="rndBtn" style="box-shadow:0 4px 0 var(--deep)">Rút một câu</button>
-          <div class="tb-out" id="rndOut">Bấm để rút ngẫu nhiên một trong 14 câu, tự trình bày rồi đối chiếu đáp án.</div>
+          <h5 id="randomToolTitle">🎲 Chọn một vấn đề</h5>
+          <button class="btn btn-pink" id="rndBtn" style="box-shadow:0 4px 0 var(--deep)">Chọn vấn đề</button>
+          <div class="tb-out" id="rndOut">Chọn ngẫu nhiên một vấn đề để xem các luận điểm và minh chứng liên quan.</div>
           <div class="opt-row">
-            <label><input type="checkbox" id="onlyNew"> Chỉ rút câu chưa thuộc</label>
+            <label><input type="checkbox" id="onlyNew"> Chỉ chọn vấn đề chưa tìm hiểu</label>
             <label><input type="checkbox" id="autoStart"> Tự bật đồng hồ 4 phút</label>
           </div>
         </div>
         <div class="tool-box">
-          <h5>⏱ Đồng hồ vấn đáp</h5>
+          <h5 id="timerToolTitle">⏱ Đồng hồ trình bày</h5>
           <div class="timer-display" id="tmrDisplay">04:00</div>
           <div class="t-bar"><i id="tmrBar"></i></div>
           <div class="t-presets">
@@ -116,7 +116,6 @@
           </div>
           <div class="t-ctrl">
             <button id="tStart">▶ Bắt đầu</button>
-            <button id="tPause">⏸ Dừng</button>
             <button id="tReset">↺ Đặt lại</button>
           </div>
         </div>
@@ -129,8 +128,8 @@
     <section id="appendix"></section>
 
     <section id="practice">
-      <span class="kicker">Ôn nhanh</span>
-      <h2 class="sec">Kho trò chơi ôn tập</h2>
+      <span class="kicker" id="practiceKicker">TƯƠNG TÁC</span>
+      <h2 class="sec" id="practiceTitle">Hoạt động tương tác</h2>
       <div class="rule"></div>
       <div id="games"></div>
     </section>
