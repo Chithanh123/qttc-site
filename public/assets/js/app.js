@@ -213,22 +213,79 @@
 
   function plain(text) { return `<p class="rich">${esc(text)}</p>`; }
 
-  /* ---------------- cloze drill (auto from bold runs) ---------------- */
+  /* ---------------- cloze drill ---------------- */
+  const CLOZE_STOP_WORDS = new Set((
+    "a ai ấy à ạ bởi cả các cái cho chỉ chính cũng của cùng cứ đã đang đây đó để đến điều dù được dưới do giữa khi không là lại làm lắm mà mỗi một mọi nếu như những nên này nó nữa ở hoặc rất sau sẽ theo thì trong trên từ từng tuy với vào và vẫn về vì trước bằng bị năm nào nằm khởi"
+  ).split(/\s+/).map((word) => word.toLocaleLowerCase("vi")));
+  const CLOZE_NOISE_WORDS = new Set((
+    "trích dẫn giải thích trình bày nhấn mạnh kết hợp lựa chọn minh họa ví dụ câu hỏi học phần nội dung đánh giá nêu động bốn chặng vượt chững chia yếu sinh mốc giai đoạn trụ cột thể điểm luôn nhanh ngắn chậm trực tiếp sung"
+  ).split(/\s+/).map((word) => word.toLocaleLowerCase("vi")));
+
   function buildCloze(text) {
-    // split plain text into segments, masking up to 4 "key terms" (long words or numbers)
     const words = text.split(/\s+/);
-    const candidates = [];
-    words.forEach((w, i) => {
-      const bare = w.replace(/[^\p{L}\p{N}.,%:]/gu, "");
-      if ((/^\d[\d.,:%/\-–]+$/.test(bare) && bare.length >= 3) || (/[\p{L}]{5,}/u.test(bare) && i > 2)) candidates.push(i);
+    const substantive = words.map((word) => {
+      const bare = word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+      const key = bare.toLocaleLowerCase("vi");
+      if (/^\(?\d+[.)]?\)?$/u.test(word)) return false;
+      if (/^\d[\d.,:%/\-–]*$/.test(bare)) return true;
+      return (key === "hệ" || /^[\p{L}]{3,}$/u.test(bare)) && !CLOZE_STOP_WORDS.has(key);
     });
+    const candidates = [];
+    for (let start = 0; start < words.length; start++) {
+      for (let end = start + 2; end <= Math.min(words.length, start + 6); end++) {
+        const spanWords = words.slice(start, end);
+        const keys = spanWords.map((word) => norm(word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")));
+        const previousKey = words[start - 1] ? norm(words[start - 1].replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")) : "";
+        const nextKey = words[end] ? norm(words[end].replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "")) : "";
+        const incompleteTerm = (keys[0] === "che" && previousKey === "the") ||
+          (keys[0] === "qua" && previousKey === "he") ||
+          (keys.at(-1) === "he" && nextKey === "qua") ||
+          (keys.at(-1) === "bat" && ["binh", "doi"].includes(nextKey)) ||
+          (keys.at(-1) === "binh" && keys.at(-2) === "bat") ||
+          (keys.at(-1) === "doi" && keys.at(-2) === "bat" && nextKey === "xung") ||
+          (keys.at(-1) === "toan" && nextKey === "cau") ||
+          (keys.at(-1) === "viet" && nextKey === "nam") ||
+          (keys.at(-1) === "tri" && nextKey === "toan") ||
+          (keys.at(-1) === "truyen" && nextKey === "tuc") ||
+          (["cong", "giao", "tac", "tan", "thay", "tho", "mang"].includes(keys.at(-1)) &&
+            ({ cong: ["cu", "nghe", "bang"], giao: ["dich"], tac: ["dong"], tan: ["dung"], thay: ["the"], tho: ["hoa"], mang: ["tinh"] })[keys.at(-1)].includes(nextKey));
+        const crossesSentence = spanWords.slice(0, -1).some((word) => /[.!?;:]["'’”\])}]*$/u.test(word));
+        const openParens = spanWords.reduce((n, word) => n + (word.match(/[([{]/g) || []).length - (word.match(/[)\]}]/g) || []).length, 0);
+        const hasNoise = spanWords.some((word, offset) => {
+          const bare = word.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, "");
+          const key = bare.toLocaleLowerCase("vi");
+          const compoundGlue = key === "độ" && norm(spanWords[offset - 1] || "") === "toc";
+          return /^\(?\d+[.)]?\)?$/u.test(word) || !bare || (!compoundGlue && CLOZE_STOP_WORDS.has(key)) || CLOZE_NOISE_WORDS.has(key) || /[\p{L}]:/u.test(word);
+        });
+        if (incompleteTerm || crossesSentence || openParens !== 0 || hasNoise) continue;
+        const contentWords = substantive.slice(start, end).filter((isSubstantive, i) => isSubstantive && /[\p{L}]/u.test(words[start + i])).length;
+        if (contentWords < 2) continue;
+        const contentLength = words.slice(start, end).reduce((sum, word, i) => {
+          return sum + (substantive[start + i] ? word.replace(/[^\p{L}\p{N}]/gu, "").length : 0);
+        }, 0);
+        const phraseWords = end - start;
+        candidates.push({ start, end, score: contentWords * 8 + Math.min(contentLength, 22) - (phraseWords - contentWords) * 3 - Math.max(0, phraseWords - 5) * 8 });
+      }
+    }
+    candidates.sort((a, b) => b.score - a.score || a.start - b.start || b.end - a.end);
     const picks = [];
-    let lastPick = -8;
-    for (const i of candidates) {
-      if (i - lastPick > 6 && picks.length < 4) { picks.push(i); lastPick = i; }
+    for (const candidate of candidates) {
+      if (picks.length >= 3) break;
+      const separated = picks.every((pick) => candidate.end + 2 <= pick.start || pick.end + 2 <= candidate.start);
+      if (separated) picks.push(candidate);
     }
     if (!picks.length) return null;
-    return words.map((w, i) => (picks.includes(i) ? `⟦${w}⟧` : w)).join(" ");
+    picks.sort((a, b) => a.start - b.start);
+    let out = "";
+    let cursor = 0;
+    for (const pick of picks) {
+      out += words.slice(cursor, pick.start).join(" ");
+      if (out) out += " ";
+      out += `⟦${words.slice(pick.start, pick.end).join(" ")}⟧`;
+      cursor = pick.end;
+    }
+    if (cursor < words.length) out += ` ${words.slice(cursor).join(" ")}`;
+    return out;
   }
 
   const tierKey = (qid) => `${state.session && state.session.tier === "critical" ? "critical:" : ""}${qid}`;
@@ -518,17 +575,7 @@
           </div>
         </div>
         ${mediaStripHtml(["critical"])}
-      </div>` : `
-      <div class="critical-banner reveal">
-        <div class="critical-gate-teaser">
-          <div>
-            <h3>⚖️ Đã có bản Phê phán (Critical) — phân tích duy vật biện chứng?</h3>
-            <p>Bản Phê phán đọc lại toàn bộ 14 câu qua lăng kính kinh tế chính trị Mác – Lênin và tư tưởng Hồ Chí Minh.
-            Để mở bản Phê phán cần một mã mời riêng.</p>
-          </div>
-          <button class="btn btn-pink critical-btn" id="criticalOpenBtn">🔓 Nhập mã mời Critical</button>
-        </div>
-      </div>`;
+      </div>` : "";
 
     // part dividers + questions
     const partsHtml = ["I", "II", "III"].map((k, i) => {
@@ -914,9 +961,16 @@
   function init() {
     applyTheme(persisted.dark != null ? persisted.dark : matchMedia("(prefers-color-scheme: dark)").matches);
     $("#themeBtn").addEventListener("click", () => applyTheme(!document.body.classList.contains("dark")));
-    $("#logoutBtn").addEventListener("click", async () => {
-      await api("DELETE", "/api/session").catch(() => {});
-      location.reload();
+    $("#logoutBtn").addEventListener("click", async (event) => {
+      const button = event.currentTarget;
+      button.disabled = true;
+      try {
+        await api("DELETE", "/api/session");
+        location.replace("/");
+      } catch (e) {
+        button.disabled = false;
+        toastErr(`Không thể đăng xuất: ${e.message}`);
+      }
     });
     $("#topBtn").addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
     $("#coverCta").addEventListener("click", () => $("#quickref").scrollIntoView({ behavior: "smooth" }));

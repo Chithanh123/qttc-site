@@ -141,7 +141,8 @@ body.dark .rich i{color:#C9B8FF}
 /* ---------- tables ---------- */
 .tbl-wrap{overflow-x:auto;margin:18px 0;border:3px solid var(--line);border-radius:16px;box-shadow:var(--pop);background:var(--card)}
 table{border-collapse:collapse;width:100%;font-size:.87rem;min-width:560px}
-thead th{background:linear-gradient(120deg,var(--deep),var(--pink));color:#fff;text-align:left;padding:11px 14px;font-weight:600;font-size:.8rem}
+thead th{background:linear-gradient(120deg,var(--deep),var(--violet-dark));color:#fff;text-align:left;padding:11px 14px;font-weight:600;font-size:.8rem}
+thead th .rich,thead th .rich b,thead th .rich i{color:#fff}
 tbody td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
 tbody tr:nth-child(even){background:rgba(242,62,150,.045)}
 tbody tr:hover{background:rgba(242,62,150,.1)}
@@ -367,12 +368,14 @@ body.dark footer.doc-foot a{color:#C9B8FF}
 .spark i{flex:1;background:linear-gradient(180deg,var(--pink),#FF9CCB);border-radius:3px 3px 0 0;min-height:2px;position:relative}
 .spark i.f{background:linear-gradient(180deg,#D6321F,#FF9C8B)}
 .spark-cap{display:flex;justify-content:space-between;font-size:.68rem;color:var(--muted)}
-.admin-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;align-items:end}
-.field{display:grid;gap:4px}
+.admin-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;align-items:start}
+.admin-form .field{min-width:0}
 .field label{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .field input,.field select{padding:9px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);outline:none}
+.admin-form .field input,.admin-form .field select{width:100%;min-width:0;max-width:100%}
+.admin-form .field:last-child .btn{width:100%}
 .field input:focus,.field select:focus{border-color:var(--pink)}
-.field .hint{font-size:.68rem;color:var(--muted)}
+.field .hint{font-size:.68rem;color:var(--muted);overflow-wrap:anywhere}
 .codes-tbl{min-width:760px}
 .badge-st{display:inline-block;font-size:.66rem;font-weight:800;padding:3px 9px;border-radius:99px}
 .badge-st.active{background:rgba(30,158,106,.14);color:#1E9E6A}

@@ -145,6 +145,21 @@ test("device limit kicks the oldest session; unlimited uses", async () => {
   assert.equal(rec.uses, 2); assert.equal(rec.remaining, null); assert.equal(rec.activeSessions, 1);
 });
 
+test("critical-mode session logs out cleanly", async () => {
+  const gen = await call("POST", "/api/admin/codes", { cookie: adminCookie,
+    body: { tier: "critical", maxUses: 1, maxSessions: 1 } });
+  const signedIn = await call("POST", "/api/session", { body: { code: gen.json.codes[0].code } });
+  assert.equal(signedIn.status, 200);
+  assert.equal(signedIn.json.tier, "critical");
+  assert.equal((await call("GET", "/api/content/critical", { cookie: signedIn.cookie })).status, 200);
+
+  const loggedOut = await call("DELETE", "/api/session", { cookie: signedIn.cookie });
+  assert.equal(loggedOut.status, 200);
+  assert.equal(loggedOut.json.ok, true);
+  assert.equal((await call("GET", "/api/session", { cookie: signedIn.cookie })).json.authenticated, false);
+  assert.equal((await call("GET", "/api/content/critical", { cookie: signedIn.cookie })).status, 401);
+});
+
 test("upgrade from core to critical with a critical code; downgrade is refused without burning a use", async () => {
   const core = (await call("POST", "/api/admin/codes", { cookie: adminCookie, body: { tier: "core", maxUses: 5 } })).json.codes[0].code;
   const crit = (await call("POST", "/api/admin/codes", { cookie: adminCookie, body: { tier: "critical", maxUses: 5 } })).json.codes[0].code;
