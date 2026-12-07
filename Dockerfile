@@ -12,7 +12,7 @@ ENV NODE_ENV=production \
     DATA_DIR=/data \
     CONTENT_DIR=/app/content
 
-VOLUME ["/data"]
+RUN mkdir -p /data
 EXPOSE 3000
 
 HEALTHCHECK --interval=30s --timeout=5s --start-period=5s \
