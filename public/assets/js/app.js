@@ -38,7 +38,7 @@
       .replace(/Ôn tập/giu, "Tìm hiểu")
       .replace(/Thi vấn đáp/giu, "Trình bày về chủ đề")
       .replace(/Thi cuối kỳ/giu, "nội dung")
-      .replace(/Phòng thi thử/giu, "Công cụ trình bày")
+      .replace(/Phòng thi thử/giu, "Công cụ luyện tập trình bày")
       .replace(/Phòng thi/giu, "không gian trình bày")
       .replace(/Luyện thi/giu, "Thực hành")
       .replace(/Bài (?=\d)/giu, "Chủ đề ")
@@ -256,7 +256,7 @@
     "trích dẫn giải thích trình bày nhấn mạnh kết hợp lựa chọn minh họa ví dụ câu hỏi học phần nội dung đánh giá nêu động bốn chặng vượt chững chia yếu sinh mốc giai đoạn trụ cột thể điểm luôn nhanh ngắn chậm trực tiếp sung"
   ).split(/\s+/).map((word) => word.toLocaleLowerCase("vi")));
   const CLOZE_COMPOUND_PAIRS = new Set((
-    "cơ chế, cơ sở, cơ bản, tri thức, nhận thức, lí thuyết, lý thuyết, hệ thống, thế giới, trung lập, diễn ngôn, quy định, nguyên nhân, khoảng trống, liên kết, đặc tính, đặc điểm, hành vi, trung tâm, ngoại vi, cấu trúc, phân công, lao động, quốc tế, tích lũy, tích luỹ, tư bản, lợi thế, ban đầu, toàn cầu, hạ tầng, thượng tầng, kĩ năng, kỹ năng, kinh tế, công nghiệp, chính trị, xã hội, nhà nước, Hàn Quốc, định hướng, vai trò, lợi ích, quyền lực, nguồn lực, phát triển, công nghệ, hệ quả, lan truyền, tức thời, chuyển dịch, ô nhiễm, năng lực, nghĩa vụ, mô hình, hai tầng, sinh học, đánh bắt, xa bờ, quản lí, bền vững, trợ cấp, đội tàu, nghiên cứu, tác động, vận hành, chủ nghĩa, giai cấp, tư sản, công nhân, sản xuất, quan hệ, tương tác, tăng trưởng, chính sách, thể chế, chuẩn mực, cộng đồng, thỏa thuận, cường quốc, nước lớn, thu nhập, tài chính, đa chiều, thực tiễn, luận điểm, mở đầu, kết luận, dữ liệu, mâu thuẫn, bình đẳng, thực thi, tuân thủ, hiệu quả, trách nhiệm, tài nguyên, hành động tập thể"
+    "cơ chế, cơ sở, cơ bản, tri thức, nhận thức, lí thuyết, lý thuyết, hệ thống, thế giới, trung lập, diễn ngôn, quy định, nguyên nhân, khoảng trống, liên kết, đặc tính, đặc điểm, hành vi, trung tâm, ngoại vi, cấu trúc, phân công, lao động, quốc tế, tích lũy, tích luỹ, tư bản, lợi thế, ban đầu, toàn cầu, hạ tầng, thượng tầng, kĩ năng, kỹ năng, kinh tế, công nghiệp, chính trị, xã hội, nhà nước, Hàn Quốc, định hướng, vị trí, trụ cột, chủ thể, độc quyền, chủ quyền, pháp lý, hợp pháp, cưỡng chế, ủy quyền, thẩm quyền, chuyên môn, nguyên tắc, vai trò, bổ trợ, thúc đẩy, giám sát, thay thế, lực lượng, lợi ích, quyền lực, nguồn lực, phát triển, công nghệ, hệ quả, lan truyền, tức thời, chuyển dịch, ô nhiễm, năng lực, nghĩa vụ, mô hình, hai tầng, sinh học, đánh bắt, xa bờ, quản lí, bền vững, trợ cấp, đội tàu, nghiên cứu, tác động, vận hành, chủ nghĩa, giai cấp, tư sản, công nhân, sản xuất, quan hệ, tương tác, tăng trưởng, chính sách, thể chế, chuẩn mực, cộng đồng, thỏa thuận, cường quốc, nước lớn, thu nhập, tài chính, đa chiều, thực tiễn, luận điểm, mở đầu, kết luận, dữ liệu, mâu thuẫn, bình đẳng, thực thi, tuân thủ, hiệu quả, trách nhiệm, tài nguyên, hành động tập thể"
   ).split(/,\s*/).map((pair) => norm(pair)));
 
   function buildCloze(text) {
@@ -421,7 +421,7 @@
         <div class="q-head">
           <span class="q-tag">${state.viewTier === "core" ? "Vấn đề" : "Câu"} ${q.num}</span>
           ${part ? `<span class="chip">Phần ${q.part}</span>` : ""}
-          <label class="track ${done ? "done" : ""}"><input type="checkbox" class="trk" data-q="${q.id}" ${done ? "checked" : ""}> ${state.viewTier === "core" ? "Đã tìm hiểu" : "Đã thuộc"}</label>
+          <label class="track ${done ? "done" : ""}"><input type="checkbox" class="trk" data-q="${q.id}" ${done ? "checked" : ""}> ${state.viewTier === "core" ? "Đã ghi nhận và có thể phân tích" : "Đã thuộc"}</label>
         </div>
         <h3>${esc(q.card.kicker)}</h3>
         <p class="q-prompt">${esc(q.card.prompt || "")}</p>
@@ -571,7 +571,7 @@
 
     // tier chip
     const chip = $("#tierChip");
-    chip.textContent = isCritical ? "🔓 Bản Phân tích chuyên sâu" : "🔓 Bản tiêu chuẩn";
+    chip.textContent = isCritical ? "🔓 Bản Phân tích chuyên sâu" : "🔓 Đã mở khoá";
     chip.classList.toggle("tier-critical", isCritical);
 
     // top nav
@@ -601,7 +601,7 @@
       tableHeaders[2].textContent = isStandard ? "Tình huống / minh chứng" : "Case study / dẫn chứng chính";
     }
     $("#toolsKicker").textContent = isStandard ? "CÔNG CỤ" : "LUYỆN THI";
-    $("#toolsTitle").textContent = isStandard ? "Công cụ trình bày" : "Phòng thi thử";
+    $("#toolsTitle").textContent = isStandard ? "Công cụ luyện tập trình bày" : "Phòng thi thử";
     $("#randomToolTitle").textContent = isStandard ? "🎲 Chọn một vấn đề" : "🎲 Câu hỏi ngẫu nhiên";
     $("#rndBtn").textContent = isStandard ? "Chọn vấn đề" : "Rút một câu";
     $("#fRnd").title = isStandard ? "Chọn vấn đề ngẫu nhiên" : "Rút câu ngẫu nhiên";
@@ -609,7 +609,7 @@
     $("#rndOut").textContent = isStandard
       ? "Chọn ngẫu nhiên một vấn đề để xem các luận điểm và minh chứng liên quan."
       : "Bấm để rút ngẫu nhiên một trong 14 câu, tự trình bày rồi đối chiếu đáp án.";
-    $("#onlyNew").nextSibling.textContent = isStandard ? " Chỉ chọn vấn đề chưa tìm hiểu" : " Chỉ rút câu chưa thuộc";
+    $("#onlyNew").nextSibling.textContent = isStandard ? " Chỉ chọn vấn đề chưa ghi nhận" : " Chỉ rút câu chưa thuộc";
     $("#autoStart").nextSibling.textContent = isStandard ? " Tự bật đồng hồ khi chọn" : " Tự bật đồng hồ 4 phút";
     $("#timerToolTitle").textContent = isStandard ? "⏱ Đồng hồ trình bày" : "⏱ Đồng hồ vấn đáp";
     $("#practiceKicker").textContent = isStandard ? "TƯƠNG TÁC" : "ÔN NHANH";
@@ -657,8 +657,9 @@
       const qid = target ? target.id : "";
       const mastered = qid && state.mastered.has(qid);
       const visibleNum = isStandard && num ? `Vấn đề ${num[0]}` : r.num;
-      return `<tr data-search="${esc(norm(r.num + " " + visibleNum + " " + r.focus + " " + r.case))}" class="${mastered ? "mastered" : ""}">
-        <td>${target ? `<a class="qtable-link" href="#${esc(qid)}">${esc(visibleNum)}</a>` : `<b>${esc(visibleNum)}</b>`}</td><td>${esc(r.focus)}</td><td>${esc(r.case)}</td></tr>`;
+      const focus = isStandard ? String(r.focus || "").replace(/\s*\(Nâng cấp V2\)/giu, "") : r.focus;
+      return `<tr data-search="${esc(norm(r.num + " " + visibleNum + " " + focus + " " + r.case))}" class="${mastered ? "mastered" : ""}">
+        <td>${target ? `<a class="qtable-link" href="#${esc(qid)}">${esc(visibleNum)}</a>` : `<b>${esc(visibleNum)}</b>`}</td><td>${esc(focus)}</td><td>${esc(r.case)}</td></tr>`;
     }).join("");
 
     // Version switch banner; core-only sessions never see Critical access here.
@@ -722,13 +723,13 @@
           io.unobserve(e.target);
         }
       });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.01, rootMargin: "0px 0px 220px 0px" });
     $$(".reveal").forEach((el) => io.observe(el));
   }
 
   function updateProgressChip() {
     const total = state.doc ? state.doc.questions.length : 14;
-    $("#progressChip").textContent = `${state.mastered.size}/${total} ${state.viewTier === "core" ? "đã tìm hiểu" : "đã thuộc"}`;
+    $("#progressChip").textContent = `${state.mastered.size}/${total} ${state.viewTier === "core" ? "đã ghi nhận và có thể phân tích" : "đã thuộc"}`;
     $$("tr[data-search]").forEach((tr) => {
       const label = tr.querySelector(".qtable-link, td b");
       const m = label && label.textContent.match(/\d+/);
@@ -738,6 +739,21 @@
 
   function bindAll() {
     bindVideoThumbs(document);
+
+    for (const container of [$("#topNav"), $("#qTableBody")]) {
+      if (!container || container.dataset.jumpRevealBound) continue;
+      container.dataset.jumpRevealBound = "1";
+      container.addEventListener("click", (event) => {
+        const link = event.target.closest('a[href^="#"]');
+        const target = link && document.getElementById(decodeURIComponent(link.hash.slice(1)));
+        if (!target) return;
+        event.preventDefault();
+        target.classList.add("in");
+        target.querySelectorAll(".reveal").forEach((item) => item.classList.add("in"));
+        history.replaceState(null, "", `#${target.id}`);
+        target.scrollIntoView({ behavior: "instant", block: "start" });
+      });
+    }
 
     // mastered checkboxes
     $$(".trk").forEach((c) => {
@@ -752,7 +768,7 @@
           const isStandard = state.viewTier === "core";
           cheer(state.mastered.size === state.doc.questions.length
             ? (isStandard ? "🎉 Bạn đã khám phá toàn bộ chủ đề!" : "🎉 Xuất sắc! Bạn đã thuộc cả 14 câu!")
-            : (isStandard ? `✨ ${state.mastered.size}/${state.doc.questions.length} vấn đề đã tìm hiểu.` : `✨ ${state.mastered.size}/${state.doc.questions.length} câu đã thuộc — tiếp tục nào!`));
+            : (isStandard ? `✨ ${state.mastered.size}/${state.doc.questions.length} vấn đề đã ghi nhận và có thể phân tích.` : `✨ ${state.mastered.size}/${state.doc.questions.length} câu đã thuộc — tiếp tục nào!`));
         }
       });
     });

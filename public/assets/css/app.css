@@ -79,8 +79,9 @@ h2.sec{font-size:1.75rem;color:var(--deep);margin:6px 0 12px}
 body.dark h2.sec{color:#FFB3DC}
 .rule{height:3px;width:70px;background:linear-gradient(90deg,var(--violet),var(--pink));border-radius:2px;margin-bottom:22px}
 .sec-intro{color:var(--muted);font-style:italic;max-width:760px;margin-bottom:24px}
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.reveal{opacity:0;transform:translateY(8px);transition:opacity .18s ease,transform .18s ease}
 .reveal.in{opacity:1;transform:none}
+.q-card{scroll-margin-top:88px}
 
 /* ---------- cover ---------- */
 .cover{position:relative;overflow:hidden;color:#fff;background:linear-gradient(160deg,#FF8CC6 0%,#F23E96 48%,#9B7BFF 100%);
