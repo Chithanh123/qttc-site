@@ -15,16 +15,19 @@
     answers: {},         // quiz answer memory {qid_key: chosenIndex}
     clozeDone: {},
     matchDone: {},
+    viewPref: null,      // last edition a critical session chose ("core" | "critical"); null = the session's own tier
   };
 
   const load = () => { try { return JSON.parse(localStorage.getItem(LS_KEY)) || {}; } catch (e) { return {}; } };
   const save = () => { try { localStorage.setItem(LS_KEY, JSON.stringify({
     dark: state.dark, mastered: [...state.mastered], answers: state.answers, clozeDone: state.clozeDone,
+    viewTier: state.viewPref,
   })); } catch (e) { /* storage may be unavailable */ } };
   const persisted = load();
   state.mastered = new Set(persisted.mastered || []);
   state.answers = persisted.answers || {};
   state.clozeDone = persisted.clozeDone || {};
+  if (persisted.viewTier === "core" || persisted.viewTier === "critical") state.viewPref = persisted.viewTier;
 
   /* ---------------- helpers ---------------- */
   function displayCopy(value) {
@@ -126,7 +129,9 @@
     $("#gateErr").textContent = "";
     try {
       const out = await api("POST", "/api/session", { code });
-      if (out.tier === "critical") { state.justUpgraded = true; }
+      // A freshly redeemed code opens its own edition; the saved choice only applies to restored sessions.
+      state.viewPref = null;
+      save();
       await boot();
     } catch (e) {
       $("#gateErr").textContent = e.message;
@@ -134,47 +139,6 @@
       btn.disabled = false;
       $("#gateCode").focus();
     }
-  }
-
-  /* ---------------- Critical wall modal ---------------- */
-  function criticalWall() {
-    const slot = $("#modalSlot");
-    slot.innerHTML = `
-      <div class="modal" role="dialog" aria-modal="true">
-        <div class="modal-card">
-          <h3>🔒 Bản Phê phán (Critical) — Phân tích duy vật biện chứng</h3>
-          <p>Bản <b>Phê phán (Critical)</b> hiệu đính lại toàn diện 14 câu theo phép biện chứng duy vật và kinh tế chính trị
-          (cơ sở hạ tầng – kiến trúc thượng tầng, bản chất giai cấp của nhà nước, tiêu chuẩn kép đế quốc…).
-          Bạn cần <b>một mã mời Critical</b> riêng để mở. Mã mời mặc định sẽ không mở được bản này.</p>
-          <form id="criticalForm">
-            <input id="criticalCode" type="text" autocomplete="off" spellcheck="false" placeholder="Mã mời bản Phê phán" aria-label="Mã mời bản Phê phán">
-            <div class="modal-err" id="criticalErr" role="alert"></div>
-            <div class="modal-actions">
-              <button type="button" class="btn btn-ghost" id="criticalCancel">Để sau</button>
-              <button type="submit" class="btn btn-pink" id="criticalBtn">Mở bản Phê phán</button>
-            </div>
-          </form>
-        </div>
-      </div>`;
-    $("#criticalCancel").onclick = () => { slot.innerHTML = ""; };
-    slot.querySelector(".modal").addEventListener("click", (e) => { if (e.target.classList.contains("modal")) slot.innerHTML = ""; });
-    $("#criticalForm").onsubmit = async (ev) => {
-      ev.preventDefault();
-      const btn = $("#criticalBtn");
-      btn.disabled = true;
-      $("#criticalErr").textContent = "";
-      try {
-        const out = await api("POST", "/api/session", { code: $("#criticalCode").value.trim() });
-        slot.innerHTML = "";
-        if (out.tier === "critical") { state.justUpgraded = true; await boot(); cheer("🎉 Đã mở bản Phê phán — phân tích duy vật biện chứng!"); }
-        else { $("#criticalErr").textContent = "Mã này không mở được bản Phê phán. Hãy kiểm tra lại."; }
-      } catch (e) {
-        $("#criticalErr").textContent = e.message;
-      } finally {
-        btn.disabled = false;
-      }
-    };
-    $("#criticalCode").focus();
   }
 
   /* ---------------- media lookup ---------------- */
@@ -569,10 +533,18 @@
       : ["Quản trị toàn cầu", `${d.questions.length} vấn đề tìm hiểu`, "Tình huống và minh chứng"]
     ).map((b) => `<span class="badge">${esc(b)}</span>`).join("");
 
-    // tier chip
-    const chip = $("#tierChip");
-    chip.textContent = isCritical ? "🔓 Bản Phân tích chuyên sâu" : "🔓 Đã mở khoá";
-    chip.classList.toggle("tier-critical", isCritical);
+    // topbar: only a session that holds the Critical edition gets an edition switch;
+    // a standard session just sees the plain "unlocked" chip.
+    const canSwitch = !!state.session && state.session.tier === "critical";
+    $("#tierChip").textContent = "🔓 Đã mở khoá";
+    $("#tierChip").classList.toggle("hidden", canSwitch);
+    const viewSwitch = $("#viewSwitch");
+    viewSwitch.classList.toggle("hidden", !canSwitch);
+    $$("#viewSwitch button").forEach((b) => {
+      const on = b.dataset.view === state.viewTier;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
 
     // top nav
     const nav = isStandard
@@ -662,7 +634,8 @@
         <td>${target ? `<a class="qtable-link" href="#${esc(qid)}">${esc(visibleNum)}</a>` : `<b>${esc(visibleNum)}</b>`}</td><td>${esc(focus)}</td><td>${esc(r.case)}</td></tr>`;
     }).join("");
 
-    // Version switch banner; core-only sessions never see Critical access here.
+    // Edition banner. Standard-only sessions get nothing here: no hint that another edition exists.
+    // Critical sessions get a way to the standard edition and back.
     $("#criticalBannerSlot").innerHTML = isCritical ? `
       <div class="critical-banner reveal" id="part-critical">
         <div class="critical-gate-teaser">
@@ -674,7 +647,7 @@
           <button class="btn btn-ghost" id="switchToStandard">↩ Chuyển về nội dung tiêu chuẩn</button>
         </div>
         ${mediaStripHtml(["critical"])}
-      </div>` : state.session.tier === "critical" ? `
+      </div>` : canSwitch ? `
       <div class="version-switch-banner reveal">
         <div><b>Đang xem nội dung tiêu chuẩn.</b><span class="rich"> Phiên này có thể chuyển lại sang bản phân tích chuyên sâu bất cứ lúc nào.</span></div>
         <button class="btn btn-violet" id="switchToCritical">Chuyển sang bản phân tích chuyên sâu →</button>
@@ -964,10 +937,6 @@
     $("#rndBtn").onclick = pickRandom;
     $("#fRnd").onclick = pickRandom;
 
-    // Critical button
-    const criticalOpen = $("#criticalOpenBtn");
-    if (criticalOpen) criticalOpen.onclick = criticalWall;
-
     // nav spy
     spyLinks();
   }
@@ -1109,11 +1078,11 @@
     const sess = await api("GET", "/api/session").catch(() => null);
     if (!sess || !sess.authenticated) { showGate(""); return; }
     state.session = sess;
-    const initialTier = sess.tier === "critical" ? "critical" : "core";
+    // A critical session reopens the edition last chosen on this device; anything else opens its own tier.
+    const initialTier = sess.tier === "critical" && state.viewPref === "core" ? "core" : sess.tier === "critical" ? "critical" : "core";
     await loadViewTier(initialTier);
     showApp();
     renderDoc();
-    if (state.justUpgraded) { state.justUpgraded = false; }
   }
 
   async function loadViewTier(tier) {
@@ -1130,21 +1099,53 @@
     state.media = { videos: keepForView(media.videos), photos: keepForView(media.photos) };
   }
 
+  /** The section or question card the reader is on, so an edition switch can land on the same spot. */
+  function readingAnchor() {
+    const cards = $$("#questions .q-card[id]");
+    const inList = cards.length && cards[0].getBoundingClientRect().top <= 120
+      && cards[cards.length - 1].getBoundingClientRect().bottom > 120;
+    if (inList) {
+      const card = cards.find((el) => el.getBoundingClientRect().bottom > 120);
+      if (card) return card.id;
+    }
+    let cur = "cover";
+    ["intro", "strategy", "quickref", "tools", "part1", "part2", "part3", "appendix", "practice"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el && el.getBoundingClientRect().top <= 140) cur = id;
+    });
+    return cur;
+  }
+
   async function switchViewTier(tier) {
-    if (!state.session || !["core", "critical"].includes(tier) || tier === state.viewTier) return;
+    if (!state.session || state.switching || !["core", "critical"].includes(tier) || tier === state.viewTier) return;
     if (tier === "critical" && state.session.tier !== "critical") return;
+    state.switching = true;
+    const anchor = readingAnchor();
     try {
       await loadViewTier(tier);
+      state.viewPref = tier;
+      save();
       renderDoc();
-      scrollTo({ top: 0, behavior: "smooth" });
+      const target = document.getElementById(anchor);
+      const top = target ? target.getBoundingClientRect().top + scrollY - 84 : 0;
+      // html { scroll-behavior: smooth } would animate a long jump across the page, so move instantly.
+      document.documentElement.style.scrollBehavior = "auto";
+      scrollTo(0, Math.max(0, top));
+      requestAnimationFrame(() => { document.documentElement.style.scrollBehavior = ""; });
     } catch (e) {
       toastErr(`Không thể chuyển nội dung: ${e.message}`);
+    } finally {
+      state.switching = false;
     }
   }
 
   function init() {
     applyTheme(persisted.dark != null ? persisted.dark : matchMedia("(prefers-color-scheme: dark)").matches);
     $("#themeBtn").addEventListener("click", () => applyTheme(!document.body.classList.contains("dark")));
+    $("#viewSwitch").addEventListener("click", (e) => {
+      const button = e.target.closest("button[data-view]");
+      if (button) switchViewTier(button.dataset.view);
+    });
     $("#logoutBtn").addEventListener("click", async (event) => {
       const button = event.currentTarget;
       button.disabled = true;

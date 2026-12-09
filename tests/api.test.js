@@ -250,3 +250,45 @@ test("admin routes need an admin session; password change works", async () => {
   assert.equal((await call("POST", "/api/admin/logout", { cookie: adminCookie })).status, 200);
   assert.equal((await call("GET", "/api/admin/codes", { cookie: adminCookie })).status, 401);
 });
+
+test("trusted proxy: forged forwarding headers cannot dodge the limit; HTTPS gives Secure cookies", async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "qttc-proxy-"));
+  const proxied = await createApp({ dataDir: path.join(dir, "data"), contentDir: path.join(tmp, "content"),
+    publicDir: path.join(tmp, "public"), adminPassword: ADMIN_PW, trustProxy: true, log: () => {} });
+  const proxiedServer = http.createServer(proxied.handle);
+  await new Promise((r) => proxiedServer.listen(0, "127.0.0.1", r));
+  const url = `http://127.0.0.1:${proxiedServer.address().port}`;
+  const post = (headers, body) => fetch(url + "/api/session", {
+    method: "POST", headers: Object.assign({ "Content-Type": "application/json" }, headers), body: JSON.stringify(body),
+  });
+  try {
+    // Only the LAST X-Forwarded-For entry (appended by the proxy) counts; a client-made prefix does not.
+    let last;
+    for (let i = 0; i < 14; i++) last = await post({ "X-Forwarded-For": `10.${i}.0.1, 198.51.100.7` }, { code: "NOPE-000" + i });
+    assert.equal(last.status, 429);
+    assert.equal((await post({ "X-Forwarded-For": "10.99.0.1, 198.51.100.8" }, { code: "NOPE-000x" })).status, 404);
+    // X-Real-IP, which the edge sets fresh, identifies the client even when X-Forwarded-For says otherwise.
+    for (let i = 0; i < 14; i++) last = await post({ "X-Real-IP": "198.51.100.9", "X-Forwarded-For": "198.51.100.8" }, { code: "NOPE-111" + i });
+    assert.equal(last.status, 429);
+    assert.equal((await post({ "X-Real-IP": "198.51.100.9", "X-Forwarded-For": "198.51.100.77" }, { code: "NOPE-111x" })).status, 429);
+
+    const https = { "X-Forwarded-Proto": "https", "X-Real-IP": "198.51.100.20" };
+    const login = await fetch(url + "/api/admin/login", { method: "POST", headers: Object.assign({ "Content-Type": "application/json" }, https),
+      body: JSON.stringify({ password: ADMIN_PW }) });
+    assert.equal(login.status, 200);
+    assert.match(login.headers.getSetCookie().join(";"), /HttpOnly.*Secure|Secure.*HttpOnly/);
+    const admin = login.headers.getSetCookie().map((c) => c.split(";")[0]).join("; ");
+    const made = await (await fetch(url + "/api/admin/codes", { method: "POST",
+      headers: Object.assign({ "Content-Type": "application/json", Cookie: admin }, https), body: JSON.stringify({ tier: "core", count: 1, maxUses: 0 }) })).json();
+    const opened = await post(https, { code: made.codes[0].code });
+    assert.equal(opened.status, 200);
+    assert.match(opened.headers.getSetCookie().join(";"), /Secure/);
+    // Plain HTTP through the proxy (no forwarded proto) must not get a Secure-only cookie.
+    const plain = await post({ "X-Real-IP": "198.51.100.21" }, { code: made.codes[0].code });
+    assert.equal(plain.status, 200);
+    assert.doesNotMatch(plain.headers.getSetCookie().join(";"), /Secure/);
+  } finally {
+    await new Promise((r) => proxiedServer.close(r));
+    proxied.close();
+  }
+});

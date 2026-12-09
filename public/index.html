@@ -36,6 +36,10 @@
     <div class="topbar-inner">
       <span class="brand">Quản trị toàn cầu</span>
       <span class="chip" id="tierChip">…</span>
+      <div class="view-switch hidden" id="viewSwitch" role="group" aria-label="Chọn bản nội dung">
+        <button type="button" data-view="critical" aria-pressed="false">Chuyên sâu</button>
+        <button type="button" data-view="core" aria-pressed="false">Tiêu chuẩn</button>
+      </div>
       <span class="chip" id="progressChip">0/14 đã ghi nhận và có thể phân tích</span>
       <nav id="topNav" aria-label="Mục lục nhanh"></nav>
       <button class="iconbtn" id="themeBtn" title="Sáng / tối" aria-label="Đổi chế độ sáng tối">🌙</button>
@@ -142,7 +146,6 @@
     <button class="f-rand" id="fRnd" title="Rút câu ngẫu nhiên" aria-label="Rút câu ngẫu nhiên">🎲</button>
   </div>
   <div id="cheer" role="status"></div>
-  <div id="modalSlot"></div>
 </div>
 
 <script src="/assets/js/app.js"></script>
